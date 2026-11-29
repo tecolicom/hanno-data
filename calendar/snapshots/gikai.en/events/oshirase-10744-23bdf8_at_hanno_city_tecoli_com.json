@@ -1,0 +1,34 @@
+{
+  "created": "2026-11-29T23:39:25.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🔄 Content updated (Published: November 29, 2026 / Previous update: November 26, 2026)\n\nTove Jansson Akebono Children's Forest Park is surrounded by metasequoia (dawn redwood) trees and is a popular spot for viewing autumn foliage. Peak foliage typically occurs in late November.\n\nFoliage updates will be shared on this page as well as the park's official social media (Instagram, X, Facebook).\n\nSource (Japanese): https://www.city.hanno.lg.jp/akebono/oshirase/10744.html",
+  "end": {
+    "date": "2026-12-01"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2MHJqOGQxZDY4cG00cDM2NzEwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiNmYzNmUxOTc1MWMwNWNjZTk5ZmEwMDgyOGU0MjlmNDBmNmRiMTAwZTJkYmU0NDJiYzI2MjJhMjVkYTk3MzE2QGc",
+  "iCalUID": "oshirase-10744-23bdf8@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h60rj8d1d68pm4p367106gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/akebono/oshirase/10744.html"
+  },
+  "start": {
+    "date": "2026-11-30"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ Metasequoia (Dawn Redwood) Fall Foliage Report",
+  "updated": "2026-11-29T23:39:25.808Z"
+}
