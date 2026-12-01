@@ -3,7 +3,7 @@
   "creator": {
     "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
   },
-  "description": "Automated translation (refer to source for accuracy)\n\nVenue: Small Hall (Hanno City Civic Hall)\n\nHost: Hanno City Civic Hall\n\nFor details and registration, visit: https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminkaikan/5889.html",
+  "description": "Automated translation (refer to source for accuracy)\n\nVenue: Hanno Civic Hall, Small Hall\n\nHost: Hanno Civic Hall\n\nFor more information, visit: https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminkaikan/5889.html",
   "end": {
     "date": "2026-01-29"
   },
@@ -30,6 +30,6 @@
     "date": "2026-01-28"
   },
   "status": "confirmed",
-  "summary": "Try playing a grand piano in our hall",
-  "updated": "2026-11-17T01:29:54.130Z"
+  "summary": "Try playing the grand piano in our hall",
+  "updated": "2026-12-01T08:19:44.938Z"
 }

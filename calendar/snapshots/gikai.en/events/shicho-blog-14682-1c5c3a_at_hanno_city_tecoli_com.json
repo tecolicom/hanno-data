@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-01T08:19:50.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n📝 Mayor's blog update (Published: November 25, 2026)\n\nWe received a generous donation from Nippon Life Insurance Mutual Company through the Corporate Hometown Tax program.\n\nIn response, we held a thank-you certificate ceremony on Wednesday, November 25, 2026 (Reiwa 8).\n\nThe donated funds will be used to support childcare facility operations, helping children grow up healthy in both body and spirit.\n\nPhoto: https://www.city.hanno.lg.jp/material/images/group/79/081125nihonseimeihokensougokaisyasamakansyajyouzouteishiki.JPG\n\nSource (Japanese): https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14682.html",
+  "end": {
+    "date": "2026-12-03"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2VkazZpb3I4ZHNtbTRyM2Zjc21qMmQxbTcwcDJxY2IzNmxoajZvYTBkMWdtc3JqZjVwaG1pdDNwNXBxNmFvcmZkaGtpc29yZmRrIGI2ZjM2ZTE5NzUxYzA1Y2NlOTlmYTAwODI4ZTQyOWY0MGY2ZGIxMDBlMmRiZTQ0MmJjMjYyMmEyNWRhOTczMTZAZw",
+  "iCalUID": "shicho-blog-14682-1c5c3a@hanno.city.tecoli.com",
+  "id": "_edk6ior8dsmm4r3fcsmj2d1m70p2qcb36lhj6oa0d1gmsrjf5phmit3p5pq6aorfdhkisorfdk",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14682.html"
+  },
+  "start": {
+    "date": "2026-12-02"
+  },
+  "status": "confirmed",
+  "summary": "📝 Mayor: Thank-you ceremony for Nippon Life Insurance Mutual Company donation",
+  "updated": "2026-12-01T08:19:50.930Z"
+}

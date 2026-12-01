@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-01T08:19:52.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n📝 Mayor's Blog Update (Published: November 19, 2026)\n\nOn Thursday, November 19 (Reiwa 8), a business briefing on the Disability Discrimination Prevention Law and prefectural ordinance was held at Surugadai University, which I attended.\n\nThis briefing was co-hosted with Saitama Prefecture to deepen understanding of the Disability Discrimination Prevention Law, the responses required of businesses, and the concept of reasonable accommodation.\n\nDuring the briefing, Saitama Prefecture staff explained the Disability Discrimination Prevention Law, and participants engaged in group work with Yuichi Ueno, a disability equality training instructor. Through these activities, we deepened our learning about the rights and protection of people with disabilities.\n\nPhoto: https://www.city.hanno.lg.jp/material/images/group/79/081119syougaisyasabetsukaisyouhoutousetsumeikai.jpeg\n\nSource (Japanese): https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14697.html",
+  "end": {
+    "date": "2026-12-03"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2VkazZpb3I4ZHNtbTRyM2Zjc21qMmQxbTc0cmlxZTM1YzRybTRkaTBkMWdtc3JqZjVwaG1pdDNwNXBxNmFvcmZkaGtpc29yZmRrIGI2ZjM2ZTE5NzUxYzA1Y2NlOTlmYTAwODI4ZTQyOWY0MGY2ZGIxMDBlMmRiZTQ0MmJjMjYyMmEyNWRhOTczMTZAZw",
+  "iCalUID": "shicho-blog-14697-8ea7b6@hanno.city.tecoli.com",
+  "id": "_edk6ior8dsmm4r3fcsmj2d1m74riqe35c4rm4di0d1gmsrjf5phmit3p5pq6aorfdhkisorfdk",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14697.html"
+  },
+  "start": {
+    "date": "2026-12-02"
+  },
+  "status": "confirmed",
+  "summary": "📝 Mayor: Business Briefing on Disability Discrimination Prevention Law and Prefectural Ordinance",
+  "updated": "2026-12-01T08:19:52.818Z"
+}

@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-01T08:18:37.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🔄 内容更新 (公開日: 2026-12-01 / 前回掲載: 2026-08-29)\n主な変更: 利用期限を過ぎた商品券は全額失効となり返金できないことが明記されました。\n\nAI による要約 (正確な情報は元記事をご確認ください)\n\n飯能市プレミアム付デジタル商品券事業について、以下の通りお知らせします。\n\n【購入申込及び販売状況】\n購入申込及び販売は終了しました。購入申込期間は令和8年7月1日から7月31日、販売期間は令和8年8月3日から8月31日でした。\n\n【利用期限】\n購入したデジタル商品券は令和8年12月25日（金曜日）までにご利用ください。利用期限を過ぎた商品券は失効となり、返金は一切できません。\n\n【商品券の内容（参考）】\n1口あたり7,500円分使える商品券を5,000円で販売していました。申込上限は1人15口でした。\n\n【対象者】\n12歳以上の飯能市在住で、PayPayアプリ内で本人確認完了済の方が対象でした。\n\n【利用可能店舗】\n市内のPayPay加盟店のうち、市とPayPayが対象とした店舗で利用できます。対象店舗はPayPayアプリで確認できます。\n\n飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/sangyoshinkoka/13410.html",
+  "end": {
+    "date": "2026-12-03"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Y3EzMmMxZDYwcWoybzlvNnQwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSA2NzQ1OTE0YjI0MzIzMTEyYTE1ZjQzZGMyMGIzYTBmNGE0ODE3YWZkODAwYzhkMTY4N2QwYmYwYjdmODkwYzYxQGc",
+  "iCalUID": "oshirase-13410-051a87@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6cq32c1d60qj2o9o6t06gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所",
+    "email": "6745914b24323112a15f43dc20b3a0f4a4817afd800c8d1687d0bf0b7f890c61@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/sangyoshinkoka/13410.html"
+  },
+  "start": {
+    "date": "2026-12-02"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ 飯能市プレミアム付デジタル商品券事業について",
+  "updated": "2026-12-01T08:18:37.370Z"
+}

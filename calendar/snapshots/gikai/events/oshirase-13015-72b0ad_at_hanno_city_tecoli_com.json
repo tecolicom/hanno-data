@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-01T08:18:36.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🔄 内容更新 (公開日: 2026-12-01 / 前回掲載: 2026-03-19)\n主な変更: 利用料金が実施場所により異なることが明記されました。\n\nAI による要約 (正確な情報は元記事をご確認ください)\n\n生後6か月以上満3歳未満で、保育所等に在籍していないこどもを対象に、月10時間までの範囲で保育所等を利用できる制度です。利用には市の認定申請が必要です。\n\n【実施施設】\n・あかり保育園飯能（柳町23-6、定員9名、柔軟利用）\n・学校法人さゆり学園（緑町2-5、定員12名、定期利用）\n\n【利用料金】\nこども1人につき1時間あたり300円。生活困窮家庭などは減額あります。給食代やおやつ代は別途実費です。\n\n【利用形態】\n・定期利用：同じ事業所を固定した曜日・時間帯で利用\n・柔軟利用：複数施設を曜日・時間帯を固定せず利用\n\n【利用までの流れ】\n1．総合支援システムまたは保育課で認定申請\n2．認定後、メールアドレスに利用アカウント情報を受取りパスワード登録\n3．システムで施設選択後、事業所で初回面談を予約・実施\n4．受入確定後、利用予約\n5．利用開始\n\n初回面談は親子の同席が基本で、利用時間には含まれません。各事業所に定員があり、希望者多数の場合は利用できないことがあります。月10時間を超える利用はできず、未利用時間の翌月繰越もできません。\n\n飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/kodomoshienbu/hoikuka/ninteikyufu/13015.html",
+  "end": {
+    "date": "2026-12-03"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Y28zMmQ5ZDZzcDY0YzMxY2gwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSA2NzQ1OTE0YjI0MzIzMTEyYTE1ZjQzZGMyMGIzYTBmNGE0ODE3YWZkODAwYzhkMTY4N2QwYmYwYjdmODkwYzYxQGc",
+  "iCalUID": "oshirase-13015-72b0ad@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6co32d9d6sp64c31ch06gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所",
+    "email": "6745914b24323112a15f43dc20b3a0f4a4817afd800c8d1687d0bf0b7f890c61@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/kodomoshienbu/hoikuka/ninteikyufu/13015.html"
+  },
+  "start": {
+    "date": "2026-12-02"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ こども誰でも通園制度（乳児等通園支援事業）の利用について",
+  "updated": "2026-12-01T08:18:36.749Z"
+}

@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-01T08:19:51.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n📝 Mayor's Blog Update (Published: November 25, 2026)\n\nOn Wednesday, November 25, I visited the Hanno Police Station to express my gratitude for their ongoing efforts in traffic safety measures for our city.\n\nThe Hanno Police Station conducts traffic violation enforcement and street campaigns on major roads throughout the city, including National Route 299. These efforts have shown some effect in deterring traffic violations by speeding vehicles and reducing noise complaints. However, primarily on weekends, we continue to see speeding, reckless driving, and illegally modified vehicles on the roads, and residents have expressed concerns about these issues.\n\nIn response, I submitted a written request asking for continued enforcement and measures on National Route 299 and other roads. Hanno City will continue to work with the Hanno Police and related organizations to ensure traffic safety and protect the living environment of residents along these routes.\n\nPhoto: https://www.city.hanno.lg.jp/material/images/group/79/081125hannokeisatsusyocyouhoumon.jpg\n\nSource (Japanese): https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14684.html",
+  "end": {
+    "date": "2026-12-03"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2VkazZpb3I4ZHNtbTRyM2Zjc21qMmQxbTcwcTJxb2o2NzFobWFwMjBkMWdtc3JqZjVwaG1pdDNwNXBxNmFvcmZkaGtpc29yZmRrIGI2ZjM2ZTE5NzUxYzA1Y2NlOTlmYTAwODI4ZTQyOWY0MGY2ZGIxMDBlMmRiZTQ0MmJjMjYyMmEyNWRhOTczMTZAZw",
+  "iCalUID": "shicho-blog-14684-bf8ced@hanno.city.tecoli.com",
+  "id": "_edk6ior8dsmm4r3fcsmj2d1m70q2qoj671hmap20d1gmsrjf5phmit3p5pq6aorfdhkisorfdk",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14684.html"
+  },
+  "start": {
+    "date": "2026-12-02"
+  },
+  "status": "confirmed",
+  "summary": "📝 Mayor: Visit to Hanno Police Station",
+  "updated": "2026-12-01T08:19:51.544Z"
+}

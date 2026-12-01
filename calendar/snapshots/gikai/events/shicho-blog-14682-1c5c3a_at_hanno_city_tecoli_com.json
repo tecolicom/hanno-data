@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-01T08:18:38.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "📝 市長ブログ更新 (公開日: 2026-11-25)\n\n日本生命保険相互会社様から企業版ふるさと納税による御寄附をいただきました。\n\nこれを受け、11月25日（水曜日）に感謝状贈呈式を執り行いました。\n\nいただいた寄附金は、こどもたちが心身ともに健やかに成長できるよう、保育所の運営資金として活用させていただきます。\n\n写真: https://www.city.hanno.lg.jp/material/images/group/79/081125nihonseimeihokensougokaisyasamakansyajyouzouteishiki.JPG\n\n市長ブログ「市政一直線」: https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14682.html",
+  "end": {
+    "date": "2026-12-03"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2VkazZpb3I4ZHNtbTRyM2Zjc21qMmQxbTcwcDJxY2IzNmxoajZvYTBkMWdtc3JqZjVwaG1pdDNwNXBxNmFvcmZkaGtpc29yZmRrIDY3NDU5MTRiMjQzMjMxMTJhMTVmNDNkYzIwYjNhMGY0YTQ4MTdhZmQ4MDBjOGQxNjg3ZDBiZjBiN2Y4OTBjNjFAZw",
+  "iCalUID": "shicho-blog-14682-1c5c3a@hanno.city.tecoli.com",
+  "id": "_edk6ior8dsmm4r3fcsmj2d1m70p2qcb36lhj6oa0d1gmsrjf5phmit3p5pq6aorfdhkisorfdk",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所",
+    "email": "6745914b24323112a15f43dc20b3a0f4a4817afd800c8d1687d0bf0b7f890c61@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14682.html"
+  },
+  "start": {
+    "date": "2026-12-02"
+  },
+  "status": "confirmed",
+  "summary": "📝 市長：日本生命保険相互会社様 感謝状贈呈式",
+  "updated": "2026-12-01T08:18:38.400Z"
+}

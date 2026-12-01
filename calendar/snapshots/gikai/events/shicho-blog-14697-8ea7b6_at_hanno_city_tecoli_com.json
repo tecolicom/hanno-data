@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-01T08:18:39.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "📝 市長ブログ更新 (公開日: 2026-11-19)\n\n11月19日（木曜日）、駿河台大学を会場に、障害者差別解消法及び県条例に係る事業者向け説明会が開催され、出席してまいりました。\n\nこの説明会は、埼玉県との共催で、障害者差別解消法の概要や、事業者に求められている対応や合理的配慮の考え方について理解を深めることを目的に実施しました。\n\n説明会では、埼玉県職員による障害者差別解消法の説明や、障害平等研修の講師である上野優一様と参加者同士のグループワークが行われ、障害のある人の権利擁護について学びを深めました。\n\n写真: https://www.city.hanno.lg.jp/material/images/group/79/081119syougaisyasabetsukaisyouhoutousetsumeikai.jpeg\n\n市長ブログ「市政一直線」: https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14697.html",
+  "end": {
+    "date": "2026-12-03"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2VkazZpb3I4ZHNtbTRyM2Zjc21qMmQxbTc0cmlxZTM1YzRybTRkaTBkMWdtc3JqZjVwaG1pdDNwNXBxNmFvcmZkaGtpc29yZmRrIDY3NDU5MTRiMjQzMjMxMTJhMTVmNDNkYzIwYjNhMGY0YTQ4MTdhZmQ4MDBjOGQxNjg3ZDBiZjBiN2Y4OTBjNjFAZw",
+  "iCalUID": "shicho-blog-14697-8ea7b6@hanno.city.tecoli.com",
+  "id": "_edk6ior8dsmm4r3fcsmj2d1m74riqe35c4rm4di0d1gmsrjf5phmit3p5pq6aorfdhkisorfdk",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所",
+    "email": "6745914b24323112a15f43dc20b3a0f4a4817afd800c8d1687d0bf0b7f890c61@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14697.html"
+  },
+  "start": {
+    "date": "2026-12-02"
+  },
+  "status": "confirmed",
+  "summary": "📝 市長：障害者差別解消法及び県条例に係る事業者向け説明会",
+  "updated": "2026-12-01T08:18:40.011Z"
+}
