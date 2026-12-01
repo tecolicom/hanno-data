@@ -1,0 +1,29 @@
+uid: "shicho-blog-14697-8ea7b6@hanno.city.tecoli.com"
+summary: "📝 市長：障害者差別解消法及び県条例に係る事業者向け説明会"
+url: "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14697.html"
+dtstart: "2026-12-02"
+dtend: "2026-12-02"
+description: |-
+  📝 市長ブログ更新 (公開日: 2026-11-19)
+  
+  11月19日（木曜日）、駿河台大学を会場に、障害者差別解消法及び県条例に係る事業者向け説明会が開催され、出席してまいりました。
+  
+  この説明会は、埼玉県との共催で、障害者差別解消法の概要や、事業者に求められている対応や合理的配慮の考え方について理解を深めることを目的に実施しました。
+  
+  説明会では、埼玉県職員による障害者差別解消法の説明や、障害平等研修の講師である上野優一様と参加者同士のグループワークが行われ、障害のある人の権利擁護について学びを深めました。
+  
+  写真: https://www.city.hanno.lg.jp/material/images/group/79/081119syougaisyasabetsukaisyouhoutousetsumeikai.jpeg
+  
+  市長ブログ「市政一直線」: https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14697.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-shicho-blog
+  id: "14697"
+  url: "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14697.html"
+  fetched_at: "2026-12-01T08:17:04.106177Z"
+  content_hash: "sha256-8ea7b6a45125bc87"
+  publish_date: "2026-11-19"

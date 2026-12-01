@@ -1,0 +1,29 @@
+uid: "shicho-blog-14682-1c5c3a@hanno.city.tecoli.com"
+summary: "📝 市長：日本生命保険相互会社様 感謝状贈呈式"
+url: "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14682.html"
+dtstart: "2026-12-02"
+dtend: "2026-12-02"
+description: |-
+  📝 市長ブログ更新 (公開日: 2026-11-25)
+  
+  日本生命保険相互会社様から企業版ふるさと納税による御寄附をいただきました。
+  
+  これを受け、11月25日（水曜日）に感謝状贈呈式を執り行いました。
+  
+  いただいた寄附金は、こどもたちが心身ともに健やかに成長できるよう、保育所の運営資金として活用させていただきます。
+  
+  写真: https://www.city.hanno.lg.jp/material/images/group/79/081125nihonseimeihokensougokaisyasamakansyajyouzouteishiki.JPG
+  
+  市長ブログ「市政一直線」: https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14682.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-shicho-blog
+  id: "14682"
+  url: "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14682.html"
+  fetched_at: "2026-12-01T08:17:03.560547Z"
+  content_hash: "sha256-1c5c3a05bd77685d"
+  publish_date: "2026-11-25"

@@ -1,0 +1,27 @@
+uid: "shicho-blog-14688-cde97c@hanno.city.tecoli.com"
+summary: "📝 市長：令和8年第4回飯能市議会定例会"
+url: "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14688.html"
+dtstart: "2026-12-02"
+dtend: "2026-12-02"
+description: |-
+  📝 市長ブログ更新 (公開日: 2026-11-27)
+  
+  11月27日（金曜日）、令和8年第4回飯能市議会定例会が開会されました。
+  
+  会期は11月27日から12月15日までで、条例案、補正予算案、道路議案など計24件の議案についてご審議いただく予定です。
+  
+  写真: https://www.city.hanno.lg.jp/material/images/group/79/081127reiwa8nendai4kaihannoshigikaiteireikai.JPG
+  
+  市長ブログ「市政一直線」: https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14688.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-shicho-blog
+  id: "14688"
+  url: "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14688.html"
+  fetched_at: "2026-12-01T08:17:02.299335Z"
+  content_hash: "sha256-cde97c4a8d56bf2d"
+  publish_date: "2026-11-27"

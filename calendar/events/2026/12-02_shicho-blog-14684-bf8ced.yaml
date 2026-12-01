@@ -1,0 +1,29 @@
+uid: "shicho-blog-14684-bf8ced@hanno.city.tecoli.com"
+summary: "📝 市長：飯能警察署長訪問"
+url: "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14684.html"
+dtstart: "2026-12-02"
+dtend: "2026-12-02"
+description: |-
+  📝 市長ブログ更新 (公開日: 2026-11-25)
+  
+  11月25日（水曜日）、飯能警察署長を訪問し、日頃から本市の交通安全対策にご尽力いただいていることに、感謝を申し上げました。
+  
+  飯能警察署では、国道299号をはじめとする市内幹線道路において、交通違反の取締りや街頭キャンペーンなどを実施していただいています。これらの取組により、暴走車両による交通違反や騒音被害の抑止に一定の効果が見られる一方、週末を中心に、速度超過や暴走行為、不正改造車両による走行が続いており、市民の皆さまから不安の声が寄せられています。
+  
+  そこで、国道299号等における取締りや対策を引き続き講じていただくよう、要望書を提出しました。市といたしましても、飯能警察をはじめ関係機関と連携し、交通安全の確保と沿線住民の生活環境の保全に取り組んでまいります。
+  
+  写真: https://www.city.hanno.lg.jp/material/images/group/79/081125hannokeisatsusyocyouhoumon.jpg
+  
+  市長ブログ「市政一直線」: https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14684.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-shicho-blog
+  id: "14684"
+  url: "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14684.html"
+  fetched_at: "2026-12-01T08:17:02.974470Z"
+  content_hash: "sha256-bf8cedbd6e34cafe"
+  publish_date: "2026-11-25"

@@ -1,0 +1,43 @@
+uid: "oshirase-13410-051a87@hanno.city.tecoli.com"
+summary: "ℹ️ 飯能市プレミアム付デジタル商品券事業について"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/sangyoshinkoka/13410.html"
+dtstart: "2026-12-02"
+dtend: "2026-12-02"
+description: |-
+  🔄 内容更新 (公開日: 2026-12-01 / 前回掲載: 2026-08-29)
+  主な変更: 利用期限を過ぎた商品券は全額失効となり返金できないことが明記されました。
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  飯能市プレミアム付デジタル商品券事業について、以下の通りお知らせします。
+  
+  【購入申込及び販売状況】
+  購入申込及び販売は終了しました。購入申込期間は令和8年7月1日から7月31日、販売期間は令和8年8月3日から8月31日でした。
+  
+  【利用期限】
+  購入したデジタル商品券は令和8年12月25日（金曜日）までにご利用ください。利用期限を過ぎた商品券は失効となり、返金は一切できません。
+  
+  【商品券の内容（参考）】
+  1口あたり7,500円分使える商品券を5,000円で販売していました。申込上限は1人15口でした。
+  
+  【対象者】
+  12歳以上の飯能市在住で、PayPayアプリ内で本人確認完了済の方が対象でした。
+  
+  【利用可能店舗】
+  市内のPayPay加盟店のうち、市とPayPayが対象とした店舗で利用できます。対象店舗はPayPayアプリで確認できます。
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/sangyoshinkoka/13410.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "13410"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/sangyoshinkoka/13410.html"
+  fetched_at: "2026-12-01T08:17:26.201057Z"
+  content_hash: "sha256-051a879d10c096d7"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-01"
+  supersedes: "oshirase-13410-b12013@hanno.city.tecoli.com"

@@ -1,0 +1,30 @@
+uid: "oshirase-14693-35a940@hanno.city.tecoli.com"
+summary: "ℹ️ 令和9年度「広報はんのう」及び「飯能市ホームページ」有料広告受託事業者を募集"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14693.html"
+dtstart: "2026-12-02"
+dtend: "2026-12-02"
+description: |-
+  🆕 新着掲載 (公開日: 2026-12-01)
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  飯能市では令和9年度の「広報はんのう」及び「飯能市ホームページ」の有料広告掲載枠の一部を1年間分一括して買い取り、広告募集業務を受託する事業者を募集します。
+  
+  募集期間は令和8年12月1日(火曜日)から令和8年12月22日(火曜日)、午前9時から午後4時30分までです。
+  
+  応募に必要な書類は募集要領、仕様書、申込書、見積書で、いずれも飯能市ホームページからダウンロード可能です。詳細は募集要領及び仕様書をご確認ください。
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14693.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "14693"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14693.html"
+  fetched_at: "2026-12-01T08:17:12.783000Z"
+  content_hash: "sha256-35a94053914b451e"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-01"

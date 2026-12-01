@@ -1,0 +1,22 @@
+uid: "shiminkaikan-20260221-01@hanno.city.tecoli.com"
+summary: "飯能市郷土芸能フェスティバル"
+location: "飯能市民会館 大ホール"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminkaikan/5889.html"
+dtstart: "2026-02-21"
+dtend: "2026-02-21"
+description: |-
+  飯能市民会館: https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminkaikan/5889.html
+  
+  【会場】大ホール
+  【主催】飯能市立博物館
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-shiminkaikan
+  id: "20260221-01"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminkaikan/5889.html"
+  fetched_at: "2026-12-01T08:15:55.977332Z"
+  content_hash: "sha256-f3527c7102134998"

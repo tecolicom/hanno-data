@@ -1,0 +1,48 @@
+uid: "oshirase-13015-72b0ad@hanno.city.tecoli.com"
+summary: "ℹ️ こども誰でも通園制度（乳児等通園支援事業）の利用について"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kodomoshienbu/hoikuka/ninteikyufu/13015.html"
+dtstart: "2026-12-02"
+dtend: "2026-12-02"
+description: |-
+  🔄 内容更新 (公開日: 2026-12-01 / 前回掲載: 2026-03-19)
+  主な変更: 利用料金が実施場所により異なることが明記されました。
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  生後6か月以上満3歳未満で、保育所等に在籍していないこどもを対象に、月10時間までの範囲で保育所等を利用できる制度です。利用には市の認定申請が必要です。
+  
+  【実施施設】
+  ・あかり保育園飯能（柳町23-6、定員9名、柔軟利用）
+  ・学校法人さゆり学園（緑町2-5、定員12名、定期利用）
+  
+  【利用料金】
+  こども1人につき1時間あたり300円。生活困窮家庭などは減額あります。給食代やおやつ代は別途実費です。
+  
+  【利用形態】
+  ・定期利用：同じ事業所を固定した曜日・時間帯で利用
+  ・柔軟利用：複数施設を曜日・時間帯を固定せず利用
+  
+  【利用までの流れ】
+  1．総合支援システムまたは保育課で認定申請
+  2．認定後、メールアドレスに利用アカウント情報を受取りパスワード登録
+  3．システムで施設選択後、事業所で初回面談を予約・実施
+  4．受入確定後、利用予約
+  5．利用開始
+  
+  初回面談は親子の同席が基本で、利用時間には含まれません。各事業所に定員があり、希望者多数の場合は利用できないことがあります。月10時間を超える利用はできず、未利用時間の翌月繰越もできません。
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/kodomoshienbu/hoikuka/ninteikyufu/13015.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "13015"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kodomoshienbu/hoikuka/ninteikyufu/13015.html"
+  fetched_at: "2026-12-01T08:17:19.860158Z"
+  content_hash: "sha256-72b0ad44e42290cb"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-01"
+  supersedes: "oshirase-13015@hanno.city.tecoli.com"
