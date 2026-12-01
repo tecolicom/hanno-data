@@ -20,3 +20,18 @@ source:
   url: "https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminkaikan/5889.html"
   fetched_at: "2026-12-01T08:15:55.976963Z"
   content_hash: "sha256-f3527c7102134998"
+translations:
+  en:
+    summary: "Try playing the grand piano in our hall"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Venue: Hanno Civic Hall, Small Hall
+      
+      Host: Hanno Civic Hall
+      
+      For more information, visit: https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminkaikan/5889.html
+    translation_hash: "sha256-23e893056c531e67"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-01T08:18:57.810453Z"
+    format_version: 3

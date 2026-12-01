@@ -27,3 +27,24 @@ source:
   fetched_at: "2026-12-01T08:17:03.560547Z"
   content_hash: "sha256-1c5c3a05bd77685d"
   publish_date: "2026-11-25"
+translations:
+  en:
+    summary: "📝 Mayor: Thank-you ceremony for Nippon Life Insurance Mutual Company donation"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      📝 Mayor's blog update (Published: November 25, 2026)
+      
+      We received a generous donation from Nippon Life Insurance Mutual Company through the Corporate Hometown Tax program.
+      
+      In response, we held a thank-you certificate ceremony on Wednesday, November 25, 2026 (Reiwa 8).
+      
+      The donated funds will be used to support childcare facility operations, helping children grow up healthy in both body and spirit.
+      
+      Photo: https://www.city.hanno.lg.jp/material/images/group/79/081125nihonseimeihokensougokaisyasamakansyajyouzouteishiki.JPG
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14682.html
+    translation_hash: "sha256-71dc7cbc0fb89e57"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-01T08:19:22.861351Z"
+    format_version: 3

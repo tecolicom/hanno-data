@@ -27,3 +27,24 @@ source:
   fetched_at: "2026-12-01T08:17:02.974470Z"
   content_hash: "sha256-bf8cedbd6e34cafe"
   publish_date: "2026-11-25"
+translations:
+  en:
+    summary: "📝 Mayor: Visit to Hanno Police Station"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      📝 Mayor's Blog Update (Published: November 25, 2026)
+      
+      On Wednesday, November 25, I visited the Hanno Police Station to express my gratitude for their ongoing efforts in traffic safety measures for our city.
+      
+      The Hanno Police Station conducts traffic violation enforcement and street campaigns on major roads throughout the city, including National Route 299. These efforts have shown some effect in deterring traffic violations by speeding vehicles and reducing noise complaints. However, primarily on weekends, we continue to see speeding, reckless driving, and illegally modified vehicles on the roads, and residents have expressed concerns about these issues.
+      
+      In response, I submitted a written request asking for continued enforcement and measures on National Route 299 and other roads. Hanno City will continue to work with the Hanno Police and related organizations to ensure traffic safety and protect the living environment of residents along these routes.
+      
+      Photo: https://www.city.hanno.lg.jp/material/images/group/79/081125hannokeisatsusyocyouhoumon.jpg
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14684.html
+    translation_hash: "sha256-f9cd03c472261f05"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-01T08:19:26.271438Z"
+    format_version: 3

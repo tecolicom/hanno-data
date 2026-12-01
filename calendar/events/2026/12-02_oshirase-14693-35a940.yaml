@@ -28,3 +28,22 @@ source:
   content_hash: "sha256-35a94053914b451e"
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-01"
+translations:
+  en:
+    summary: "ℹ️ Hanno City Seeks Contractor for Paid Advertising in 2027 Municipal Newsletter and Website"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 New posting (published: December 1, 2026)
+      
+      Hanno City is recruiting a contractor to purchase advertising space in its 2027 municipal newsletter "Kohō Hanno" and on the Hanno City website for one year and to manage the advertising recruitment process.
+      
+      Application period: December 1, 2026 (Tuesday) to December 22, 2026 (Tuesday), 9:00 AM to 4:30 PM.
+      
+      Required documents: recruitment guidelines, specifications, application form, and quote. All are available for download from the Hanno City website. For details, see the recruitment guidelines and specifications.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14693.html
+    translation_hash: "sha256-6e59f237e0db7765"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-01T08:19:20.237927Z"
+    format_version: 3

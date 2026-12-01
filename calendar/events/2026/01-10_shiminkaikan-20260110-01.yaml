@@ -21,3 +21,18 @@ source:
   url: "https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminkaikan/5889.html"
   fetched_at: "2026-12-01T08:15:55.976388Z"
   content_hash: "sha256-f3527c7102134998"
+translations:
+  en:
+    summary: "Hanno City Coming-of-Age Ceremony 2027 ~ Celebrating Twenty Years ~"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Venue: Hanno Civic Hall, Grand Hall
+      
+      Hosted by: Hanno City Board of Education, Lifelong Learning and Sports Division
+      
+      For more details, visit: https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminkaikan/5889.html
+    translation_hash: "sha256-9f80a9bea51d8e5e"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-01T08:18:48.738350Z"
+    format_version: 3

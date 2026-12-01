@@ -46,3 +46,39 @@ source:
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-01"
   supersedes: "oshirase-13015@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Using the Universal Childcare Access Program (Infant and Young Child Childcare Support Project)"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content Update (Published: December 1, 2026 / Previous: March 19, 2026)
+      Main Change: Usage fees now clearly stated as varying by facility.
+      
+      This program allows children aged 6 months to under 3 years who are not enrolled in daycare to use childcare facilities for up to 10 hours per month. City approval is required to use the program.
+      
+      【Participating Facilities】
+      • Akari Nursery Hanno (Yanagi-cho 23-6, capacity 9, flexible-use option)
+      • Sayuri Gakuen School Corporation (Midori-cho 2-5, capacity 12, regular-use option)
+      
+      【Usage Fees】
+      300 yen per child per hour. Reduced rates available for low-income families. Meals and snacks are paid separately.
+      
+      【Usage Options】
+      • Regular use: Same facility on fixed days and times
+      • Flexible use: Multiple facilities with no fixed days or times
+      
+      【Steps to Get Started】
+      1. Apply for approval through the Integrated Support System or the Childcare Division
+      2. After approval, receive account information and password registration via email
+      3. Choose a facility in the system, then book and attend an initial meeting at the facility
+      4. Once acceptance is confirmed, make usage reservations
+      5. Begin using the program
+      
+      The initial meeting requires both parent and child to attend and is not counted toward usage hours. Each facility has a capacity limit; if many people apply, you may not be able to use the program. Monthly usage cannot exceed 10 hours, and unused hours do not carry over to the next month.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kodomoshienbu/hoikuka/ninteikyufu/13015.html
+    translation_hash: "sha256-5544513e06a39bc5"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-01T08:19:13.676010Z"
+    format_version: 3

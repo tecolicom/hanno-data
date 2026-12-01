@@ -21,3 +21,18 @@ source:
   url: "https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminkaikan/5889.html"
   fetched_at: "2026-12-01T08:15:55.977092Z"
   content_hash: "sha256-f3527c7102134998"
+translations:
+  en:
+    summary: "Three-Part Joint Presentation"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Venue: Hanno Civic Hall
+      
+      Location: Main Hall
+      
+      Organizer: Mori no Jiyū Gakuen (Forest of Freedom Academy)
+    translation_hash: "sha256-946e9b4723855714"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-01T08:18:59.848435Z"
+    format_version: 3

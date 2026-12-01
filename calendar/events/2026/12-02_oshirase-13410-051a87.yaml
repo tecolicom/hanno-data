@@ -41,3 +41,34 @@ source:
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-01"
   supersedes: "oshirase-13410-b12013@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Hanno City Premium Digital Voucher Program"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content Update (Published: December 1, 2026 / Previous: August 29, 2026)
+      Key change: Clarified that vouchers past their expiration date are completely forfeited with no refunds.
+      
+      About the Hanno City Premium Digital Voucher Program:
+      
+      【Purchase Application and Sales Status】
+      Purchase applications and sales have ended. The application period was July 1–31, 2026 (Reiwa 8), and the sales period was August 3–31, 2026.
+      
+      【Usage Deadline】
+      Use your digital vouchers by December 25, 2026 (Friday). Vouchers used after this date are forfeited. No refunds are available under any circumstances.
+      
+      【Voucher Details (Reference)】
+      Each voucher was worth 7,500 yen in purchasing power and sold for 5,000 yen. The limit was 15 vouchers per person.
+      
+      【Eligibility】
+      Residents of Hanno City age 12 or older who had completed identity verification in the PayPay app were eligible.
+      
+      【Participating Stores】
+      Vouchers can be used at PayPay partner stores in the city that were designated by Hanno City and PayPay. Check the PayPay app for the list of eligible stores.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/sangyoshinkoka/13410.html
+    translation_hash: "sha256-4251eaaf40e5eb29"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-01T08:19:17.038502Z"
+    format_version: 3

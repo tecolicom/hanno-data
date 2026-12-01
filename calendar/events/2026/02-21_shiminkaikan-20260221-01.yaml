@@ -20,3 +20,17 @@ source:
   url: "https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminkaikan/5889.html"
   fetched_at: "2026-12-01T08:15:55.977332Z"
   content_hash: "sha256-f3527c7102134998"
+translations:
+  en:
+    summary: "Hanno City Local Performing Arts Festival"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      【Venue】Grand Hall
+      【Organizer】Hanno City Museum
+      
+      For more details, visit the Hanno Citizens' Hall website: https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminkaikan/5889.html
+    translation_hash: "sha256-e5874861aec50671"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-01T08:19:03.742565Z"
+    format_version: 3

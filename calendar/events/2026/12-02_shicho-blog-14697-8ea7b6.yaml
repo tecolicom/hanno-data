@@ -27,3 +27,24 @@ source:
   fetched_at: "2026-12-01T08:17:04.106177Z"
   content_hash: "sha256-8ea7b6a45125bc87"
   publish_date: "2026-11-19"
+translations:
+  en:
+    summary: "📝 Mayor: Business Briefing on Disability Discrimination Prevention Law and Prefectural Ordinance"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      📝 Mayor's Blog Update (Published: November 19, 2026)
+      
+      On Thursday, November 19 (Reiwa 8), a business briefing on the Disability Discrimination Prevention Law and prefectural ordinance was held at Surugadai University, which I attended.
+      
+      This briefing was co-hosted with Saitama Prefecture to deepen understanding of the Disability Discrimination Prevention Law, the responses required of businesses, and the concept of reasonable accommodation.
+      
+      During the briefing, Saitama Prefecture staff explained the Disability Discrimination Prevention Law, and participants engaged in group work with Yuichi Ueno, a disability equality training instructor. Through these activities, we deepened our learning about the rights and protection of people with disabilities.
+      
+      Photo: https://www.city.hanno.lg.jp/material/images/group/79/081119syougaisyasabetsukaisyouhoutousetsumeikai.jpeg
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14697.html
+    translation_hash: "sha256-bcf71ba45e2d0212"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-01T08:19:32.380669Z"
+    format_version: 3
