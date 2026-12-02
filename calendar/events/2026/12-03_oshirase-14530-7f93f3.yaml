@@ -1,0 +1,36 @@
+uid: "oshirase-14530-7f93f3@hanno.city.tecoli.com"
+summary: "ℹ️ 12月3日から12月9日は障害者週間です"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/shogaifukushika/s-kyufu/14530.html"
+dtstart: "2026-12-03"
+dtend: "2026-12-03"
+description: |-
+  🆕 新着掲載 (公開日: 2026-12-01)
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  12月3日から12月9日は「障害者週間」です。障害や障害のある方、障害福祉についての理解を深め、障害のある方の社会参加の意欲を高めることを目的として障害者基本法で定められています。
+  
+  飯能市では以下の取り組みを行います。
+  
+  【令和8年度ふれあいアート展】
+  病気や障害により生活のしづらさを抱えている方や福祉作業所、特別支援学校、病院などでアート活動をしている方たちの作品展です。
+  
+  【障害者週間特別展示】
+  飯能市立図書館にて、障害を理解するための本およびユニバーサルデザインの本を展示します。
+  ・期間：令和8年11月28日（土曜日）から令和8年12月27日（日曜日）
+  ・開館時間：火曜日から日曜日、9時30分から18時まで（令和8年12月25日は休館）
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/shogaifukushika/s-kyufu/14530.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "14530"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/shogaifukushika/s-kyufu/14530.html"
+  fetched_at: "2026-12-02T14:47:23.842534Z"
+  content_hash: "sha256-7f93f3dab9eccf00"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-01"

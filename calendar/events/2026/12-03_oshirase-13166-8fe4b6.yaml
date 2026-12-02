@@ -1,0 +1,38 @@
+uid: "oshirase-13166-8fe4b6@hanno.city.tecoli.com"
+summary: "ℹ️ 証明書等コンビニ交付サービスを停止します。"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13166.html"
+dtstart: "2026-12-03"
+dtend: "2026-12-03"
+description: |-
+  🔄 内容更新 (公開日: 2026-11-27 / 前回掲載: 2026-11-11)
+  主な変更: システムメンテナンスのため、2026年12月28日23時から2027年1月4日6時30分まで全証明書のコンビニ交付サービスが停止します。
+  
+  ## 証明書等コンビニ交付サービスを停止します。
+  
+  システムメンテナンスのため、以下の日程でコンビニ交付サービスを停止します。
+  
+  ご迷惑をおかけいたしますが、ご理解のほどよろしくお願いいたします。
+  
+  停止期間：2026年12月28日(月曜日)23時から2027年1月4日(月曜日)6時30分まで
+  
+  停止する証明書：全証明書
+  
+  証明書等コンビニ交付サービスについて
+  
+  課税(非課税)・所得証明書[コンビニ交付サービス]
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13166.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "13166"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13166.html"
+  fetched_at: "2026-12-02T14:47:26.340506Z"
+  content_hash: "sha256-8fe4b6db99fc497d"
+  summary_method: "full"
+  publish_date: "2026-11-27"
+  supersedes: "oshirase-13166-956799@hanno.city.tecoli.com"
