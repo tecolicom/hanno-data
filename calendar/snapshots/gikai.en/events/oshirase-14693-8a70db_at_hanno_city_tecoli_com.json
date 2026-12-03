@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-03T19:16:14.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\nContent updated (published: December 1, 2026 / previously posted: December 2, 2026)\nMain changes: No changes found.\n\nHanno City is recruiting a contractor to purchase advertising space on the \"Koho Hanno\" (City Newsletter) and Hanno City Website for the 2027 fiscal year (Reiwa 9). The contractor will handle advertising sales and business operations. This project supports the city's stable financial resources.\n\nApplication period: December 1–22, 2026 (Tuesday to Tuesday), 9:00 AM to 4:30 PM.\n\nThe recruitment guidelines, specifications, application form, and quote template are posted on the Hanno City Website. Please review the recruitment guidelines and specifications for detailed job duties and eligibility requirements.\n\nSource (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14693.html",
+  "end": {
+    "date": "2026-12-04"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Z3IzaWNwZDcxZ2plYzM0YzkwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiNmYzNmUxOTc1MWMwNWNjZTk5ZmEwMDgyOGU0MjlmNDBmNmRiMTAwZTJkYmU0NDJiYzI2MjJhMjVkYTk3MzE2QGc",
+  "iCalUID": "oshirase-14693-8a70db@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6gr3icpd71gjec34c906gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14693.html"
+  },
+  "start": {
+    "date": "2026-12-03"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ Hanno City recruiting advertising contractor for 2027 \"Koho Hanno\" newsletter and city website",
+  "updated": "2026-12-03T19:16:14.807Z"
+}

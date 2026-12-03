@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-03T19:16:13.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🆕 New (Posted: December 1, 2026)\n\nDecember 3–9 is \"Disability Awareness Week.\" Established under the Disability Basics Law to deepen understanding of disability, people with disabilities, and disability welfare services, and to encourage people with disabilities to participate in society.\n\nHanno City will hold the following events:\n\n【Reiwa 8 Fureai Art Exhibition】\nAn exhibition of artwork by people facing difficulties in daily life due to illness or disability, and by participants in welfare workshops, special support schools, hospitals, and similar facilities.\n\n【Disability Awareness Week Special Display】\nHanno City Library will display books on understanding disability and books on universal design.\n• Period: Saturday, November 28, 2026 (Reiwa 8) through Sunday, December 27, 2026 (Reiwa 8)\n• Hours: Tuesday–Sunday, 9:30 a.m. to 6:00 p.m. (Closed December 25, 2026)\n\nSource (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/shogaifukushika/s-kyufu/14530.html",
+  "end": {
+    "date": "2026-12-04"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Z3FqNmMxZDZ0ajNpY3I2NmQwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiNmYzNmUxOTc1MWMwNWNjZTk5ZmEwMDgyOGU0MjlmNDBmNmRiMTAwZTJkYmU0NDJiYzI2MjJhMjVkYTk3MzE2QGc",
+  "iCalUID": "oshirase-14530-7f93f3@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6gqj6c1d6tj3icr66d06gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/shogaifukushika/s-kyufu/14530.html"
+  },
+  "start": {
+    "date": "2026-12-03"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ December 3–9 is Disability Awareness Week",
+  "updated": "2026-12-03T19:16:13.990Z"
+}

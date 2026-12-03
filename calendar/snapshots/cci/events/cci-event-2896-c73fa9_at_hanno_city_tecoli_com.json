@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-02T14:48:33.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "飯能市社会協議会と飯能市子供支援課主催により「こどもの居場所づくり活動団体交流会」を開催します。\n\n市内のこどもの居場所づくりに取組む団体と企業・事業者がお互いの活動を知り、情報交換をする機会となります。\n\n関心のある事業者様は是非ご参加ください。\n\nhttps://www.hanno-cci.or.jp/xo_event/xo_event-2896/",
+  "end": {
+    "date": "2026-12-03"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2NkaG1pYmI1ZXBpbXN0MWQ2OHMzaWRoZGNjcmo2cGoxNzUwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiMGE1NmM4ZTFmNTI0NmNkYTQxZTJmZGIzYzQ0OWIyMGM1MGJiMzY1YWFjOTIzMzNhNGE5MjkwYTIxZTdlZGNmQGc",
+  "iCalUID": "cci-event-2896-c73fa9@hanno.city.tecoli.com",
+  "id": "_cdhmibb5epimst1d68s3idhdccrj6pj17506gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "location": "飯能商工会議所",
+  "organizer": {
+    "displayName": "商工会議所からのお知らせ",
+    "email": "b0a56c8e1f5246cda41e2fdb3c449b20c50bb365aac92333a4a9290a21e7edcf@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.hanno-cci.or.jp",
+    "url": "https://www.hanno-cci.or.jp/xo_event/xo_event-2896/"
+  },
+  "start": {
+    "date": "2026-12-02"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ 飯能市よりお知らせ",
+  "updated": "2026-12-02T14:48:33.217Z"
+}

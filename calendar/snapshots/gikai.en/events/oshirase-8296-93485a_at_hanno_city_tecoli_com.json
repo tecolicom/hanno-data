@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-03T19:16:16.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🆕 New listing (Posted: December 3, 2026 / Reiwa 8)\n\nHanno City is selling reserved land parcels from land readjustment projects on a first-come, first-served basis.\n\n【LAND PARCELS FOR SALE】\n6 parcels total: 1 in Kasanui District, 5 in Soyanaginanbu District. Plot sizes: 100.44–279.04 square meters. Total prices: ¥5,925,960–¥20,509,440.\n\n【DISTRICT OVERVIEW】\nKasanui District: 10–20 minutes on foot to Hanno, Motokaji, or Higashi-Hanno stations. Water, sewerage, and gas connections available. Near Surugadai University, the City Sports Center, and Akebono Children's Forest Park.\n\nSoyanaginanbu District: About 20 minutes on foot to Higashi-Hanno Station. Close to City Hall, with large shopping facilities nearby. Water, sewerage, and gas connections available.\n\n【HOW TO APPLY】\n(1) Submit a purchase application form and required documents to the Land Readjustment Division.\n(2) After the sales decision, pay a contract deposit (10% or more of the sale price) at a financial institution designated by Hanno City.\n(3) Sign the sales contract within 14 days of the sales decision.\n(4) Pay the full purchase price within 60 days of the contract date.\n(5) After payment in full, the land will be transferred. Title registration will be handled by the city after the land readjustment is finalized.\n\n【FINANCING OPTIONS】\nLoans available through Saitama Resona Bank, Musashino Bank, Hanno Credit Bank, Ome Credit Bank, Iruma-no Agriculture Cooperative, and the Housing Finance Agency. Contact each institution for terms.\n\n【OTHER INFORMATION】\nBuilding permits under the Land Readjustment Law are required when constructing. Real estate acquisition tax and fixed asset tax apply. Public sewerage and water connections are the owner's responsibility. Special procedures are required for transfers before title registration is complete.\n\nSource (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/kukakuseirika/8296.html",
+  "end": {
+    "date": "2026-12-05"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOW82OHNqY2I5cDZjcTNnZGIxODFrNjJyamVkc242NnFia2Y0bjc4cGIzZHRtNmliajNkdG1nIGI2ZjM2ZTE5NzUxYzA1Y2NlOTlmYTAwODI4ZTQyOWY0MGY2ZGIxMDBlMmRiZTQ0MmJjMjYyMmEyNWRhOTczMTZAZw",
+  "iCalUID": "oshirase-8296-93485a@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9o68sjcb9p6cq3gdb181k62rjedsn66qbkf4n78pb3dtm6ibj3dtmg",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/kukakuseirika/8296.html"
+  },
+  "start": {
+    "date": "2026-12-04"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ Reserved land parcels available for sale on a first-come, first-served basis",
+  "updated": "2026-12-03T19:16:16.424Z"
+}
