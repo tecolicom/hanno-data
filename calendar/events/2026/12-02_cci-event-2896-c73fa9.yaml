@@ -24,3 +24,20 @@ source:
   category: "お知らせ"
   summary_method: "full"
   content_hash: "sha256-c73fa947d32b1003"
+translations:
+  en:
+    summary: "ℹ️ Notice from Hanno City"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno City Social Welfare Council and Hanno City Child Support Division are hosting a "Community Exchange for Organizations Creating Safe Spaces for Children."
+      
+      This event brings together organizations and businesses working to create safe spaces for children in Hanno City. It's an opportunity to learn about each other's activities and exchange information.
+      
+      Businesses and organizations interested in this work are welcome to participate.
+      
+      Source (Japanese): https://www.hanno-cci.or.jp/xo_event/xo_event-2896/
+    translation_hash: "sha256-46e9a6602f0e07e3"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-03T19:15:36.896531Z"
+    format_version: 3

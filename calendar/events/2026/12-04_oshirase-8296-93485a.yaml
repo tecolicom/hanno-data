@@ -44,3 +44,39 @@ source:
   content_hash: "sha256-93485aed5cf97416"
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-03"
+translations:
+  en:
+    summary: "ℹ️ Reserved land parcels available for sale on a first-come, first-served basis"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 New listing (Posted: December 3, 2026 / Reiwa 8)
+      
+      Hanno City is selling reserved land parcels from land readjustment projects on a first-come, first-served basis.
+      
+      【LAND PARCELS FOR SALE】
+      6 parcels total: 1 in Kasanui District, 5 in Soyanaginanbu District. Plot sizes: 100.44–279.04 square meters. Total prices: ¥5,925,960–¥20,509,440.
+      
+      【DISTRICT OVERVIEW】
+      Kasanui District: 10–20 minutes on foot to Hanno, Motokaji, or Higashi-Hanno stations. Water, sewerage, and gas connections available. Near Surugadai University, the City Sports Center, and Akebono Children's Forest Park.
+      
+      Soyanaginanbu District: About 20 minutes on foot to Higashi-Hanno Station. Close to City Hall, with large shopping facilities nearby. Water, sewerage, and gas connections available.
+      
+      【HOW TO APPLY】
+      (1) Submit a purchase application form and required documents to the Land Readjustment Division.
+      (2) After the sales decision, pay a contract deposit (10% or more of the sale price) at a financial institution designated by Hanno City.
+      (3) Sign the sales contract within 14 days of the sales decision.
+      (4) Pay the full purchase price within 60 days of the contract date.
+      (5) After payment in full, the land will be transferred. Title registration will be handled by the city after the land readjustment is finalized.
+      
+      【FINANCING OPTIONS】
+      Loans available through Saitama Resona Bank, Musashino Bank, Hanno Credit Bank, Ome Credit Bank, Iruma-no Agriculture Cooperative, and the Housing Finance Agency. Contact each institution for terms.
+      
+      【OTHER INFORMATION】
+      Building permits under the Land Readjustment Law are required when constructing. Real estate acquisition tax and fixed asset tax apply. Public sewerage and water connections are the owner's responsibility. Special procedures are required for transfers before title registration is complete.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/kukakuseirika/8296.html
+    translation_hash: "sha256-c02861788aa4925a"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-03T19:16:01.638896Z"
+    format_version: 3

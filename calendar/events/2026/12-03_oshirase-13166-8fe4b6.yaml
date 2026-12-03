@@ -36,3 +36,31 @@ source:
   summary_method: "full"
   publish_date: "2026-11-27"
   supersedes: "oshirase-13166-956799@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Convenience store certificate issuance service will be suspended."
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content Update (Published: November 27, 2026 / Previously posted: November 11, 2026)
+      Main change: Due to system maintenance, all certificate issuance services at convenience stores will be suspended from 11 p.m. on December 28, 2026 (Reiwa 8) to 6:30 a.m. on January 4, 2027 (Reiwa 9).
+      
+      Convenience Store Certificate Issuance Service Suspended
+      
+      Due to system maintenance, the convenience store certificate issuance service will be temporarily closed during the following period.
+      
+      We apologize for any inconvenience and appreciate your understanding.
+      
+      Suspension period: 11 p.m. December 28, 2026 (Monday) to 6:30 a.m. January 4, 2027 (Monday)
+      
+      Affected certificates: All certificates
+      
+      About the Convenience Store Certificate Issuance Service
+      
+      Tax Certificate (Taxable/Non-taxable), Income Certificate [Convenience Store Issuance Service]
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13166.html
+    translation_hash: "sha256-391606cedc90deea"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-03T19:15:43.103674Z"
+    format_version: 3

@@ -34,3 +34,28 @@ source:
   content_hash: "sha256-7f93f3dab9eccf00"
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-01"
+translations:
+  en:
+    summary: "ℹ️ December 3–9 is Disability Awareness Week"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 New (Posted: December 1, 2026)
+      
+      December 3–9 is "Disability Awareness Week." Established under the Disability Basics Law to deepen understanding of disability, people with disabilities, and disability welfare services, and to encourage people with disabilities to participate in society.
+      
+      Hanno City will hold the following events:
+      
+      【Reiwa 8 Fureai Art Exhibition】
+      An exhibition of artwork by people facing difficulties in daily life due to illness or disability, and by participants in welfare workshops, special support schools, hospitals, and similar facilities.
+      
+      【Disability Awareness Week Special Display】
+      Hanno City Library will display books on understanding disability and books on universal design.
+      • Period: Saturday, November 28, 2026 (Reiwa 8) through Sunday, December 27, 2026 (Reiwa 8)
+      • Hours: Tuesday–Sunday, 9:30 a.m. to 6:00 p.m. (Closed December 25, 2026)
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/shogaifukushika/s-kyufu/14530.html
+    translation_hash: "sha256-affe7229081ffd8f"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-03T19:15:47.027744Z"
+    format_version: 3
