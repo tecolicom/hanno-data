@@ -7,7 +7,7 @@ dtend: "2026-11-28T15:20:00+09:00"
 description: |-
   飯能エコツーリズム協会: https://hanno-tourism.jp/hanno-eco/tour/ec-logcamp-gibier/
   
-  11月のツアーは定員に達したため、受付を終了いたしました。 能で捕獲した鹿の解体から、ジビエ料理を食べるまでの体験ツア定員に達しましたため、受付を終了いたしました。ーです。山間地域の課題である獣害対策の一環として、解体施設ムジカを見学し鳥獣被害対策の現状を学びます。そして山の恵みに感謝しつつ、ジビエ料理をレストラン“ログキャンプ”で味わいます。
+  定員に達したため、受付を終了いたしました。 能で捕獲した鹿の解体から、ジビエ料理を食べるまでの体験ツア定員に達しましたため、受付を終了いたしました。ーです。山間地域の課題である獣害対策の一環として、解体施設ムジカを見学し鳥獣被害対策の現状を学びます。そして山の恵みに感謝しつつ、ジビエ料理をレストラン“ログキャンプ”で味わいます。
   
   【利用料金】一人10,000円 （ガイド料、食事代、保険代）
   
@@ -28,30 +28,5 @@ source:
   type: hanno-tourism-jp
   id: "ec-logcamp-gibier"
   url: "https://hanno-tourism.jp/hanno-eco/tour/ec-logcamp-gibier/"
-  fetched_at: "2026-12-01T08:15:48.278371Z"
-  content_hash: "sha256-f63bb130fe01760a"
-translations:
-  en:
-    summary: "Learn About Hanno Game Meat: A Tour Giving Thanks for Life"
-    description: |-
-      Automated translation (refer to source for accuracy)
-      
-      ℹ️ November tour is now full and registration has closed. December dates are available.
-      
-      This is an experience tour from deer butchering to eating game meat dishes. As part of wildlife damage control in mountainous areas, you'll visit the butchering facility Muzika and learn about current wildlife damage prevention efforts. Then, with gratitude for the mountain's bounty, you'll enjoy game meat cuisine at the restaurant "Log Camp".
-      
-      【Fee】 ¥10,000 per person (includes guide, meal, and insurance)
-      
-      【Capacity】 8 people
-      
-      【Guide】 Yoshinori Sato (Specified Nonprofit Organization crew-L)
-      
-      【What to bring】 Train fare, work gloves, clothes you don't mind getting dirty, comfortable walking shoes
-      
-      【Notes】 The November tour has reached capacity and registration is closed. We look forward to your participation in the December tour.
-      
-      More info: https://hanno-tourism.jp/hanno-eco/tour/ec-logcamp-gibier/
-    translation_hash: "sha256-0299536051cb499f"
-    model: "claude-haiku-4-5"
-    translated_at: "2026-12-01T08:19:08.051387Z"
-    format_version: 3
+  fetched_at: "2026-12-05T00:31:17.876023Z"
+  content_hash: "sha256-7d61400ec5195c25"

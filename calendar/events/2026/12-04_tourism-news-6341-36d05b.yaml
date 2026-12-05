@@ -1,0 +1,25 @@
+uid: "tourism-news-6341-36d05b@hanno.city.tecoli.com"
+summary: "📢 飯能エコツアーチラシ2027.冬号"
+url: "https://hanno-tourism.jp/news/ecotour-winter-2027"
+dtstart: "2026-12-04"
+dtend: "2026-12-04"
+description: |-
+  奥むさし飯能観光協会: https://hanno-tourism.jp/news/ecotour-winter-2027
+  
+  🆕 新着掲載 (公開日: 2026-12-04)
+  
+  飯能エコツアーチラシ2027.冬号
+  
+  ※画像クリックでPDFファイルをご覧いただけます。
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: hanno-tourism-jp-news
+  id: "6341"
+  url: "https://hanno-tourism.jp/news/ecotour-winter-2027"
+  fetched_at: "2026-12-05T00:31:25.013695Z"
+  modified_gmt: "2026-12-04T02:16:39"
+  content_hash: "sha256-36d05b526cdb4692"

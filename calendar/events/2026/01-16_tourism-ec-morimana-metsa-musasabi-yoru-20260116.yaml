@@ -1,0 +1,32 @@
+uid: "tourism-ec-morimana-metsa-musasabi-yoru-20260116@hanno.city.tecoli.com"
+summary: "夜のメッツァビレッジ！ムササビの魅力の全てを楽しむナイトツアー"
+location: "集合 メッツァビレッジ インフォメーション前（イーグルバス他「メッツァ」下車徒歩3分）"
+url: "https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-metsa-musasabi-yoru/"
+dtstart: "2026-01-16T15:30:00+09:00"
+dtend: "2026-01-16T19:00:00+09:00"
+description: |-
+  飯能エコツーリズム協会: https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-metsa-musasabi-yoru/
+  
+  ムササビは、神社やお寺のご神木でくらしていることもあり、人のくらしの近くで見ることが出来ます。
+  
+  【利用料金】大人6,000円、学生5,000円、未就学児3,000円 （ガイド料、保険料、資料費等）
+  
+  【定員】15名
+  
+  【ガイド】森のフィールド学舎スタッフ
+  
+  【持ち物】飲み物・防寒着・雨具・足元を照らすためのライト・行動食
+  
+  【備考】森のフィールド学舎HP https://morinomanabiya168.wixsite.com/website
+
+render:
+  gcal:
+    mode: single-allday
+    time_marker: "15:30–19:00"
+
+source:
+  type: hanno-tourism-jp
+  id: "ec-morimana-metsa-musasabi-yoru"
+  url: "https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-metsa-musasabi-yoru/"
+  fetched_at: "2026-12-05T00:30:53.752454Z"
+  content_hash: "sha256-cabc1f00c8319ae6"

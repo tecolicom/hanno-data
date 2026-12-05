@@ -1,0 +1,32 @@
+uid: "tourism-ec-morimana-nagurimusasabi-20260213@hanno.city.tecoli.com"
+summary: "夜空を大滑空！ ムササビの魅力の全てを楽しむナイトツアー"
+location: "集合 下名栗諏訪神社（国際興業バス「諏訪橋」下車徒歩２分）"
+url: "https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-nagurimusasabi/"
+dtstart: "2026-02-13T16:00:00+09:00"
+dtend: "2026-02-13T18:30:00+09:00"
+description: |-
+  飯能エコツーリズム協会: https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-nagurimusasabi/
+  
+  飯能の名栗地区は山に近く、色々な哺乳動物が姿を見せてくれます。
+  
+  【利用料金】大人6,000円、学生5,000円、未就学児3,000円 （ガイド、保険、資料など）
+  
+  【定員】10名
+  
+  【ガイド】森のフィールド学舎スタッフ
+  
+  【持ち物】雨具・飲み物・防寒着・足元を照らすためのライト・行動食
+  
+  【備考】森のフィールド学舎HP https://morinomanabiya168.wixsite.com/website
+
+render:
+  gcal:
+    mode: single-allday
+    time_marker: "16:00–18:30"
+
+source:
+  type: hanno-tourism-jp
+  id: "ec-morimana-nagurimusasabi"
+  url: "https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-nagurimusasabi/"
+  fetched_at: "2026-12-05T00:31:02.566981Z"
+  content_hash: "sha256-72a265452f339a2b"

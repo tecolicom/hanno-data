@@ -1,0 +1,32 @@
+uid: "tourism-morimana-fuyunofieldsign-20260220@hanno.city.tecoli.com"
+summary: "フィールドサインからのぞき見る野生動物のくらし"
+location: "集合 茜台自然広場入り口付近（西武バス「ユーエイキャスター前」下車徒歩15分）"
+url: "https://hanno-tourism.jp/hanno-eco/tour/morimana-fuyunofieldsign/"
+dtstart: "2026-02-20T10:30:00+09:00"
+dtend: "2026-02-20T15:30:00+09:00"
+description: |-
+  飯能エコツーリズム協会: https://hanno-tourism.jp/hanno-eco/tour/morimana-fuyunofieldsign/
+  
+  ふだん出会うことの難しい夜行性動物の足跡や食痕、痕跡を探り、彼らの息づかいを感じとりながら観察の難しい夜行性の野生動物に迫るツアーです。
+  
+  【利用料金】大人5,000円、学生4,000円、未就学児2,500円 （ガイド料、保険代、材料費）
+  
+  【定員】10名
+  
+  【ガイド】森のフィールド学舎スタッフ
+  
+  【持ち物】飲み物、雨具、軍手、ライト、行動食、防寒着
+  
+  【備考】森のフィールド学舎HP https://morinomanabiya168.wixsite.com/website
+
+render:
+  gcal:
+    mode: single-allday
+    time_marker: "10:30–15:30"
+
+source:
+  type: hanno-tourism-jp
+  id: "morimana-fuyunofieldsign"
+  url: "https://hanno-tourism.jp/hanno-eco/tour/morimana-fuyunofieldsign/"
+  fetched_at: "2026-12-05T00:31:05.857679Z"
+  content_hash: "sha256-1e95dcf271782177"
