@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-05T00:37:45.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🕒 15:30–19:00\n\nAutomated translation (refer to source for accuracy)\n\nHanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-metsa-musasabi-yoru/\n\nFlying squirrels often live in sacred trees at shrines and temples, so they can be spotted near human settlements.\n\n【Admission Fee】Adults ¥6,000 | Students ¥5,000 | Preschool children ¥3,000 (includes guide, insurance, materials)\n\n【Capacity】15 people\n\n【Guide】Forest Field Academy (Mori no Fiirudo Gakusha) staff\n\n【What to bring】Drinking water, warm clothing, rain gear, flashlight or headlamp, snacks\n\n【More info】Forest Field Academy website https://morinomanabiya168.wixsite.com/website",
+  "end": {
+    "date": "2026-01-17"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2Vobm5hc2o5ZWRtaXFwYjM1bG1tdXNqOWRsZ21zbzlkZGxpbjhzcjE1bG1uYXNyMWVkZ200cTlkZjVubjR0OWQ2OG8zNGRoZzY0b2pjZzM4YzVuNnNycGVjZGtuOHU5ZWVoaW02cnJjZDRuNjZycmQgZDkxOTNjZjVmNjQ0YWI0MWEyOGUyMjY4YTk4YWJjNWFhNDI2YmQyZDU3NzE1MjgzNDI0NGFkNjlhMzFmNWE2OEBn",
+  "iCalUID": "tourism-ec-morimana-metsa-musasabi-yoru-20260116@hanno.city.tecoli.com",
+  "id": "_ehnnasj9edmiqpb35lmmusj9dlgmso9ddlin8sr15lmnasr1edgm4q9df5nn4t9d68o34dhg64ojcg38c5n6srpecdkn8u9eehim6rrcd4n66rrd",
+  "kind": "calendar#event",
+  "location": "集合 メッツァビレッジ インフォメーション前（イーグルバス他「メッツァ」下車徒歩3分）",
+  "organizer": {
+    "displayName": "飯能カレンダー（EN）",
+    "email": "d9193cf5f644ab41a28e2268a98abc5aa426bd2d577152834244ad69a31f5a68@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "hanno-tourism.jp",
+    "url": "https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-metsa-musasabi-yoru/"
+  },
+  "start": {
+    "date": "2026-01-16"
+  },
+  "status": "confirmed",
+  "summary": "Night tour of Metsa Village: experience the full charm of flying squirrels",
+  "updated": "2026-12-05T00:37:45.388Z"
+}

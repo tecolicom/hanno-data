@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-05T00:35:01.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🕒 13:00–16:00\n\n飯能エコツーリズム協会: https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-huyunoikimono/\n\n実は目に見えないだけで、たくさんの生きものが姿かたちを変えて隠れています。\n\n【利用料金】大人5,000円、学生4,000円、未就学児2,500円 （ガイド、保険、資料など）\n\n【定員】15名\n\n【ガイド】森のフィールド学舎スタッフ\n\n【持ち物】雨具・筆記用具・飲み物・行動食・タオル・防寒着・帽子など\n\n【備考】森のフィールド学舎HP https://morinomanabiya168.wixsite.com/website",
+  "end": {
+    "date": "2026-01-31"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2Vobm5hc2o5ZWRtaXFwYjM1bG1tdXNqOWRsZ21zbzlkZDFxbml0YmVkdGttbXFiZGR0bjZ1YjlpNjBwM2NjMWg2Y280MHEzMWRwbjZ1YmozZDVxN2liamtjbGhtdXIzOTVwaG11cjggMjA1NDAzYzk3MWRjNWVmMjFlZmQ4MWMxZDUzODQ5Y2FkZmQ5MDFiNzVjNzdkODg5NTVkOTYwMGY0NWYyYTAxM0Bn",
+  "iCalUID": "tourism-ec-morimana-huyunoikimono-20260130@hanno.city.tecoli.com",
+  "id": "_ehnnasj9edmiqpb35lmmusj9dlgmso9dd1qnitbedtkmmqbddtn6ub9i60p3cc1h6co40q31dpn6ubj3d5q7ibjkclhmur395phmur8",
+  "kind": "calendar#event",
+  "location": "集合 飯能市立博物館前（国際興業バス「OH!!!・天覧山下」または「市民会館・博物館」下車徒歩3分）",
+  "organizer": {
+    "displayName": "飯能カレンダー",
+    "email": "205403c971dc5ef21efd81c1d53849cadfd901b75c77d88955d9600f45f2a013@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "hanno-tourism.jp",
+    "url": "https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-huyunoikimono/"
+  },
+  "start": {
+    "date": "2026-01-30"
+  },
+  "status": "confirmed",
+  "summary": "冬の生きものは隠れ上手！？ 冬越しの生きものを観察しよう！",
+  "updated": "2026-12-05T00:35:01.811Z"
+}

@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-05T00:34:55.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🕒 09:30–14:40\n\n飯能エコツーリズム協会: https://hanno-tourism.jp/hanno-eco/tour/kinchan-takesumiyaki/\n\n森のまち飯能で、親子で楽しむ「菌ちゃん農法」と竹炭焼きツアー。 落ち葉や枝を活かした菌ちゃんウネづくりと、竹炭焼きは土壌改良・ペットの消臭など、暮らしに役立てながら温暖化対策にも貢献。 ランチはレストラン、ラノーラで、菌ちゃん野菜を使ったイタリアンを堪能。 森と畑の恵みを感じながら、環境や暮らしについて考える体験型ツアーです。\n\n【利用料金】大人8,800円、中学生以下2,200円 （ガイド料、昼食代、材料費、保険料）\n\n【定員】15名\n\n【ガイド】飯能たねとつち農園スタッフ\n\n【持ち物】飲み物、帽子、タオル、手袋など",
+  "end": {
+    "date": "2026-01-17"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2Vobm5hc2o5ZWRtaXFxcjlkcGhtZ29iZTVscTYycXI1ZWRxbXFxYnBjNWxtaWI5aTYwcDNjYzFoNjRyNDBxMzFkcG42dWJqM2Q1cTdpYmprY2xobXVyMzk1cGhtdXI4IDIwNTQwM2M5NzFkYzVlZjIxZWZkODFjMWQ1Mzg0OWNhZGZkOTAxYjc1Yzc3ZDg4OTU1ZDk2MDBmNDVmMmEwMTNAZw",
+  "iCalUID": "tourism-kinchan-takesumiyaki-20260116@hanno.city.tecoli.com",
+  "id": "_ehnnasj9edmiqqr9dphmgobe5lq62qr5edqmqqbpc5lmib9i60p3cc1h64r40q31dpn6ubj3d5q7ibjkclhmur395phmur8",
+  "kind": "calendar#event",
+  "location": "集合 ラ・ノーラ前の畑 （飯能市下加治243-25、イーグルバス「飯能靖和病院」下車徒歩8分）",
+  "organizer": {
+    "displayName": "飯能カレンダー",
+    "email": "205403c971dc5ef21efd81c1d53849cadfd901b75c77d88955d9600f45f2a013@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "hanno-tourism.jp",
+    "url": "https://hanno-tourism.jp/hanno-eco/tour/kinchan-takesumiyaki/"
+  },
+  "start": {
+    "date": "2026-01-16"
+  },
+  "status": "confirmed",
+  "summary": "竹炭焼きと菌ちゃん農法体験、菌ちゃん野菜を味わうツアー",
+  "updated": "2026-12-05T00:34:55.971Z"
+}

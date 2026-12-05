@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-05T00:35:11.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🕒 16:30–19:30\n\n飯能エコツーリズム協会: https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-nagaredakogaeru/\n\n冷たい流れの中に集まり、繁殖する姿をそっと観察します。なぜ冬季に産卵するのか、どんな場所を選ぶのか。冬の沢を歩きながら、カエルたちの不思議なくらしと、命をつなぐ知恵に出会うエコツアーです。\n\n【利用料金】大人6,000円、学生5,000円 ※小学６年生までは保護者同伴、未就学児参加希望は要相談 （ガイド、保険、資料）\n\n【定員】10名\n\n【ガイド】森のフィールド学舎スタッフ\n\n【持ち物】防寒着・ゴム手袋・軽食：飲み物・ライト・ハンドタオル・カイロ\n\n【備考】森のフィールド学舎HP https://morinomanabiya168.wixsite.com/website",
+  "end": {
+    "date": "2026-03-08"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2Vobm5hc2o5ZWRtaXFwYjM1bG1tdXNqOWRsZ21zbzlkZHBnbWVvYmljbGk2MnFyZmN0Z21hc2psNWtwMzBjaG02MHBqMGRxMGQxZ21zcmpmNXBobWl0M3A1cHE2YW9yZmRoa2lzb3JmZGsgMjA1NDAzYzk3MWRjNWVmMjFlZmQ4MWMxZDUzODQ5Y2FkZmQ5MDFiNzVjNzdkODg5NTVkOTYwMGY0NWYyYTAxM0Bn",
+  "iCalUID": "tourism-ec-morimana-nagaredakogaeru-20260307@hanno.city.tecoli.com",
+  "id": "_ehnnasj9edmiqpb35lmmusj9dlgmso9ddpgmeobicli62qrfctgmasjl5kp30chm60pj0dq0d1gmsrjf5phmit3p5pq6aorfdhkisorfdk",
+  "kind": "calendar#event",
+  "location": "集合 西武池袋線「東吾野駅」改札前",
+  "organizer": {
+    "displayName": "飯能カレンダー",
+    "email": "205403c971dc5ef21efd81c1d53849cadfd901b75c77d88955d9600f45f2a013@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "hanno-tourism.jp",
+    "url": "https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-nagaredakogaeru/"
+  },
+  "start": {
+    "date": "2026-03-07"
+  },
+  "status": "confirmed",
+  "summary": "氷点下の恋！ 冬の沢でナガレタゴガエルを探す",
+  "updated": "2026-12-05T00:35:11.236Z"
+}

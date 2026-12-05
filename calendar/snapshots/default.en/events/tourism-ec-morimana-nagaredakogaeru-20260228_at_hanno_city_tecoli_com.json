@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-05T00:38:03.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🕒 16:30–19:30\n\nAutomated translation (refer to source for accuracy)\n\nHanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-nagaredakogaeru/\n\nGather in the cold flowing water and quietly observe the frogs as they breed. Why do they lay eggs in winter? What kind of places do they choose? This eco-tour takes you on a walk through a winter stream where you'll discover the mysterious lives of these frogs and the wisdom they use to pass on their lives.\n\n【Fee】Adults ¥6,000, Students ¥5,000 ※Children up to 6th grade elementary require a parent/guardian; preschoolers require advance consultation (includes guide, insurance, materials)\n\n【Capacity】10 people\n\n【Guide】Mori no Field Gakusha (Forest Field Learning Hall) staff\n\n【What to bring】Warm clothing • Rubber gloves • Light snacks • Drinks • Flashlight • Hand towel • Hand warmer\n\n【Notes】Mori no Field Gakusha website: https://morinomanabiya168.wixsite.com/website",
+  "end": {
+    "date": "2026-03-01"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2Vobm5hc2o5ZWRtaXFwYjM1bG1tdXNqOWRsZ21zbzlkZHBnbWVvYmljbGk2MnFyZmN0Z21hc2psNWtwMzBjaG02MHAzNGUyMGQxZ21zcmpmNXBobWl0M3A1cHE2YW9yZmRoa2lzb3JmZGsgZDkxOTNjZjVmNjQ0YWI0MWEyOGUyMjY4YTk4YWJjNWFhNDI2YmQyZDU3NzE1MjgzNDI0NGFkNjlhMzFmNWE2OEBn",
+  "iCalUID": "tourism-ec-morimana-nagaredakogaeru-20260228@hanno.city.tecoli.com",
+  "id": "_ehnnasj9edmiqpb35lmmusj9dlgmso9ddpgmeobicli62qrfctgmasjl5kp30chm60p34e20d1gmsrjf5phmit3p5pq6aorfdhkisorfdk",
+  "kind": "calendar#event",
+  "location": "集合 西武池袋線「東吾野駅」改札前",
+  "organizer": {
+    "displayName": "飯能カレンダー（EN）",
+    "email": "d9193cf5f644ab41a28e2268a98abc5aa426bd2d577152834244ad69a31f5a68@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "hanno-tourism.jp",
+    "url": "https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-nagaredakogaeru/"
+  },
+  "start": {
+    "date": "2026-02-28"
+  },
+  "status": "confirmed",
+  "summary": "Winter Romance Below Freezing! Search for Nagare Tailor Frogs in a Winter Stream",
+  "updated": "2026-12-05T00:38:03.793Z"
+}

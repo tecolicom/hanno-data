@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-05T00:38:00.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🕒 09:00–16:50\n\nAutomated translation (refer to source for accuracy)\n\nHanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/shimizutozan-izugatake/\n\nTo apply, use the QR code or click the link above.\n\n【Fee】7,700 yen per person (includes guide and insurance)\n【Capacity】8 people\n【Guide】Staff from Shimizu Mountain Guide Office\n【What to bring】Drinking water, packed lunch, snacks, rain gear, proper hiking boots (sandals not permitted)",
+  "end": {
+    "date": "2026-02-22"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2Vobm5hc2o5ZWRtaXFzcjhkNW1taXVqbGVobm5rb2JlNWxrbmt0YjdjNXE2MnFyNTVrcDMwY2htNjBwMzRjYTBkMWdtc3JqZjVwaG1pdDNwNXBxNmFvcmZkaGtpc29yZmRrIGQ5MTkzY2Y1ZjY0NGFiNDFhMjhlMjI2OGE5OGFiYzVhYTQyNmJkMmQ1NzcxNTI4MzQyNDRhZDY5YTMxZjVhNjhAZw",
+  "iCalUID": "tourism-shimizutozan-izugatake-20260221@hanno.city.tecoli.com",
+  "id": "_ehnnasj9edmiqsr8d5mmiujlehnnkobe5lknktb7c5q62qr55kp30chm60p34ca0d1gmsrjf5phmit3p5pq6aorfdhkisorfdk",
+  "kind": "calendar#event",
+  "location": "集合 西武秩父線「正丸駅」駅前広場",
+  "organizer": {
+    "displayName": "飯能カレンダー（EN）",
+    "email": "d9193cf5f644ab41a28e2268a98abc5aa426bd2d577152834244ad69a31f5a68@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "hanno-tourism.jp",
+    "url": "https://hanno-tourism.jp/hanno-eco/tour/shimizutozan-izugatake/"
+  },
+  "start": {
+    "date": "2026-02-21"
+  },
+  "status": "confirmed",
+  "summary": "Guided hike: Izugatake and Konomegon with a mountain guide",
+  "updated": "2026-12-05T00:38:00.908Z"
+}

@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-05T00:38:03.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🕒 10:00–13:30\n\nAutomated translation (refer to source for accuracy)\n\nHanno Ecotourism Association: https://hanno-tourism.jp/hanno-eco/tour/conoe-hiokoshi/\n\nChallenge yourself to start a fire using the old-fashioned \"bow-drill fire-starter\" (舞錐式火起こし器) with your own strength!\n\n【Fees】8,000 yen per person. *If you only want to try the fire-starting technique without taking home the fire-starter, 3,000 yen (includes guide fee, insurance, materials, etc.)\n\n【Capacity】5 people\n\n【Guide】Staff from Certified NPO Naguri Canoe Workshop\n\n【What to bring】Warm clothing and other cold-weather gear\n\n【Notes】Certified NPO Naguri Canoe Workshop website: https://naguri-canoe.co.jp/",
+  "end": {
+    "date": "2026-02-28"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2Vobm5hc2o5ZWRtaXFvcmZkcG5tYWJiOGQ1bm1tcnJqZDFraXFjaGc2OHIzMGNoaTZ0MDZnb2JlZHBuaXNvcjllaHNpc3QzNWNkbm1vcTllY2RubXEgZDkxOTNjZjVmNjQ0YWI0MWEyOGUyMjY4YTk4YWJjNWFhNDI2YmQyZDU3NzE1MjgzNDI0NGFkNjlhMzFmNWE2OEBn",
+  "iCalUID": "tourism-conoe-hiokoshi-20260227@hanno.city.tecoli.com",
+  "id": "_ehnnasj9edmiqorfdpnmabb8d5nmmrrjd1kiqchg68r30chi6t06gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "location": "集合 名栗カヌー工房（国際興業バス「ノーラ名栗・さわらびの湯」下車徒歩20分、または「河又名栗湖入口」下車徒歩25分）",
+  "organizer": {
+    "displayName": "飯能カレンダー（EN）",
+    "email": "d9193cf5f644ab41a28e2268a98abc5aa426bd2d577152834244ad69a31f5a68@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "hanno-tourism.jp",
+    "url": "https://hanno-tourism.jp/hanno-eco/tour/conoe-hiokoshi/"
+  },
+  "start": {
+    "date": "2026-02-27"
+  },
+  "status": "confirmed",
+  "summary": "Challenge yourself with ancient fire-starting! Stone oven pizza experience tour",
+  "updated": "2026-12-05T00:38:03.330Z"
+}

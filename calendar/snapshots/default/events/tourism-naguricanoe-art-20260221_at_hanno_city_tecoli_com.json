@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-05T00:35:07.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🕒 10:00–14:00\n\n飯能エコツーリズム協会: https://hanno-tourism.jp/hanno-eco/tour/naguricanoe-art/\n\nじっくりとモチーフを観察しながら、自分だけの作品を描いてみませんか？\n\n【利用料金】一人5,000円 （ガイド、保険、画材費、講師費用）\n\n【定員】5名\n\n【ガイド】認定NPO法人名栗カヌー工房スタッフ\n\n【持ち物】飲み物（工房内に自動販売機あり）、必要に多じて帽子やサングラスなどの日差し対策用品\n\n【備考】認定NPO法人名栗カヌー工房 HP https://naguri-canoe.co.jp/",
+  "end": {
+    "date": "2026-02-22"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2Vobm5hc2o5ZWRtaXFyajFjdHFuNHFiM2M1bjZ1cDlkYzVwNzhiOWk2MHAzY2MxaTY4b2swcTMxZHBuNnViajNkNXE3aWJqa2NsaG11cjM5NXBobXVyOCAyMDU0MDNjOTcxZGM1ZWYyMWVmZDgxYzFkNTM4NDljYWRmZDkwMWI3NWM3N2Q4ODk1NWQ5NjAwZjQ1ZjJhMDEzQGc",
+  "iCalUID": "tourism-naguricanoe-art-20260221@hanno.city.tecoli.com",
+  "id": "_ehnnasj9edmiqrj1ctqn4qb3c5n6up9dc5p78b9i60p3cc1i68ok0q31dpn6ubj3d5q7ibjkclhmur395phmur8",
+  "kind": "calendar#event",
+  "location": "集合 名栗カヌー工房（国際興業バス「ノーラ名栗・さわらびの湯」下車徒歩20分、または「河又名栗湖入口」下車25分）",
+  "organizer": {
+    "displayName": "飯能カレンダー",
+    "email": "205403c971dc5ef21efd81c1d53849cadfd901b75c77d88955d9600f45f2a013@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "hanno-tourism.jp",
+    "url": "https://hanno-tourism.jp/hanno-eco/tour/naguricanoe-art/"
+  },
+  "start": {
+    "date": "2026-02-21"
+  },
+  "status": "confirmed",
+  "summary": "名栗アート時間〜鉛筆デッサンと石窯ピザ体験〜",
+  "updated": "2026-12-05T00:35:07.374Z"
+}

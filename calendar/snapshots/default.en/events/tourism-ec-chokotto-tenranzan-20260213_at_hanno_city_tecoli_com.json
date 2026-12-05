@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-05T00:37:56.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🕒 15:00–17:00\n\nAutomated translation (refer to source for accuracy)\n\nHanno Eco-Tourism Association\n\nJoin a guided walk up Tenranzan to discover nature's small changes you might miss on an ordinary walk.\n\n【Fee】2,000 yen per person; 1,500 yen for repeat visitors; 4,000 yen per family (includes guide and insurance)\n\n【Capacity】10 people\n\n【Guide】Tsubasa Kojima (Wildlife Section)\n\n【What to bring】Drinking water, rain gear, backpack or hands-free bag, towel, insect repellent",
+  "end": {
+    "date": "2026-02-14"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2Vobm5hc2o5ZWRtaXFwYjM1bGhtZ3JyYmR0cTc4cnBkZWhpbXNzajFkcHQ2MnJoZDY4bzM0ZGhnNjhvajZnMzhjNW42c3JwZWNka244dTllZWhpbTZycmNkNG42NnJyZCBkOTE5M2NmNWY2NDRhYjQxYTI4ZTIyNjhhOThhYmM1YWE0MjZiZDJkNTc3MTUyODM0MjQ0YWQ2OWEzMWY1YTY4QGc",
+  "iCalUID": "tourism-ec-chokotto-tenranzan-20260213@hanno.city.tecoli.com",
+  "id": "_ehnnasj9edmiqpb35lhmgrrbdtq78rpdehimssj1dpt62rhd68o34dhg68oj6g38c5n6srpecdkn8u9eehim6rrcd4n66rrd",
+  "kind": "calendar#event",
+  "location": "集合 飯能市立博物館前（国際興業バス「OH!!!・天覧山下」または「市民会館・博物館」バス停下車徒歩3分）",
+  "organizer": {
+    "displayName": "飯能カレンダー（EN）",
+    "email": "d9193cf5f644ab41a28e2268a98abc5aa426bd2d577152834244ad69a31f5a68@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "hanno-tourism.jp",
+    "url": "https://hanno-tourism.jp/hanno-eco/tour/ec-chokotto-tenranzan/"
+  },
+  "start": {
+    "date": "2026-02-13"
+  },
+  "status": "confirmed",
+  "summary": "ちょこっとお手軽ツアー〜天覧山〜",
+  "updated": "2026-12-05T00:37:56.484Z"
+}

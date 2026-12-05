@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-05T00:37:59.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🕒 10:30–15:30\n\nAutomated translation (refer to source for accuracy)\n\nHanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/morimana-fuyunofieldsign/\n\nThis tour explores the lives of nocturnal animals by searching for their footprints, feeding marks, and other traces. You'll observe these hard-to-see nighttime wildlife and sense their presence through careful investigation of the signs they leave behind.\n\n【Fee】Adult ¥5,000 | Student ¥4,000 | Preschool ¥2,500 (includes guide, insurance, materials)\n\n【Capacity】10 people\n\n【Guide】Mori no Field Gakusha (Forest Field School) staff\n\n【What to bring】Drinking water, rain gear, work gloves, flashlight, snacks, warm clothing\n\n【More info】Forest Field School website: https://morinomanabiya168.wixsite.com/website",
+  "end": {
+    "date": "2026-02-21"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2Vobm5hc2o5ZWRtaXFyYmZlOWttcW9iZWM0bW1jdGJwZWxuNnVwajljbG02OHNyOWN0bjJxY2hnNjhyMzBjaGk2MTA2Z29iZWRwbmlzb3I5ZWhzaXN0MzVjZG5tb3E5ZWNkbm1xIGQ5MTkzY2Y1ZjY0NGFiNDFhMjhlMjI2OGE5OGFiYzVhYTQyNmJkMmQ1NzcxNTI4MzQyNDRhZDY5YTMxZjVhNjhAZw",
+  "iCalUID": "tourism-morimana-fuyunofieldsign-20260220@hanno.city.tecoli.com",
+  "id": "_ehnnasj9edmiqrbfe9kmqobec4mmctbpeln6upj9clm68sr9ctn2qchg68r30chi6106gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "location": "集合 茜台自然広場入り口付近（西武バス「ユーエイキャスター前」下車徒歩15分）",
+  "organizer": {
+    "displayName": "飯能カレンダー（EN）",
+    "email": "d9193cf5f644ab41a28e2268a98abc5aa426bd2d577152834244ad69a31f5a68@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "hanno-tourism.jp",
+    "url": "https://hanno-tourism.jp/hanno-eco/tour/morimana-fuyunofieldsign/"
+  },
+  "start": {
+    "date": "2026-02-20"
+  },
+  "status": "confirmed",
+  "summary": "Glimpsing Wildlife Life Through Field Signs",
+  "updated": "2026-12-05T00:37:59.702Z"
+}
