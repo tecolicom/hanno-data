@@ -30,3 +30,26 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/naguricanoe-art/"
   fetched_at: "2026-12-05T00:31:01.019414Z"
   content_hash: "sha256-057d333aa709449c"
+translations:
+  en:
+    summary: "Naguiri Art Time—Pencil Sketching and Stone Oven Pizza Experience"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/naguricanoe-art/
+      
+      Take your time observing your subject and create your own unique pencil sketch.
+      
+      【Fee】¥5,000 per person (includes guide, insurance, art materials, and instruction)
+      
+      【Capacity】5 people
+      
+      【Guide】Staff from Certified NPO Naguiri Canoe Workshop
+      
+      【What to bring】Beverages (vending machines available at the workshop), and as needed: hat, sunglasses, or other sun protection
+      
+      【More information】Certified NPO Naguiri Canoe Workshop https://naguri-canoe.co.jp/
+    translation_hash: "sha256-e7f29b0e74590f55"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:36:55.299189Z"
+    format_version: 3

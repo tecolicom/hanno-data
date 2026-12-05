@@ -30,3 +30,26 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-metsa-musasabi-yoru/"
   fetched_at: "2026-12-05T00:30:53.752454Z"
   content_hash: "sha256-cabc1f00c8319ae6"
+translations:
+  en:
+    summary: "Night tour of Metsa Village: experience the full charm of flying squirrels"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-metsa-musasabi-yoru/
+      
+      Flying squirrels often live in sacred trees at shrines and temples, so they can be spotted near human settlements.
+      
+      【Admission Fee】Adults ¥6,000 | Students ¥5,000 | Preschool children ¥3,000 (includes guide, insurance, materials)
+      
+      【Capacity】15 people
+      
+      【Guide】Forest Field Academy (Mori no Fiirudo Gakusha) staff
+      
+      【What to bring】Drinking water, warm clothing, rain gear, flashlight or headlamp, snacks
+      
+      【More info】Forest Field Academy website https://morinomanabiya168.wixsite.com/website
+    translation_hash: "sha256-a6e4790340b802e6"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:35:35.278695Z"
+    format_version: 3

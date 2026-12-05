@@ -30,3 +30,28 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/ec-tairakurien-sobauchi/"
   fetched_at: "2026-12-05T00:30:46.983385Z"
   content_hash: "sha256-9de8e681c2241864"
+translations:
+  en:
+    summary: "Experience countryside living with all five senses — try your hand at making handmade noodles!!"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/ec-tairakurien-sobauchi/
+      
+      Learn soba noodle-making from start to finish — mixing the dough, kneading, stretching, and cutting. Then enjoy your homemade "nii-hachi soba" (two-eight soba, a traditional blend) for lunch, served with tempura made from local vegetables and mountain vegetables.
+      
+      【Price】
+      Adults: ¥4,000 | Elementary school children: ¥3,000 | Preschool children: ¥1,500
+      (Includes guide, insurance, and lunch)
+      
+      【Capacity】2 groups (2–4 people per group)
+      
+      【Guide】Taira Kuri-en staff
+      
+      【What to bring】Drinking water, apron, head scarf, towel, face mask
+      
+      【More information】Taira Kuri-en website: https://tairakurien.com/
+    translation_hash: "sha256-0c35c9ccd9b42c06"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:35:31.733430Z"
+    format_version: 3

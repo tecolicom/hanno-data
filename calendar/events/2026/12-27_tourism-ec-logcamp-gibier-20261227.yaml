@@ -30,3 +30,26 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/ec-logcamp-gibier/"
   fetched_at: "2026-12-05T00:31:17.876248Z"
   content_hash: "sha256-7d61400ec5195c25"
+translations:
+  en:
+    summary: "🎉 Learn about Hanno's wild game cuisine! A tour to appreciate the gift of nature"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Registration is now closed — this tour has reached capacity.
+      
+      This is an experiential tour in Hanno where you learn about wild game (venison) from initial butchering through to enjoying ジビエ cuisine. As part of wildlife damage control efforts in mountainous areas, you'll visit the Muzika butchering facility to understand current wildlife damage mitigation. You'll then enjoy a ジビエ meal at the restaurant Log Camp, with gratitude for the mountain's bounty.
+      
+      【Fee】¥10,000 per person (includes guide, meal, and insurance)
+      
+      【Capacity】8 people
+      
+      【Guide】Yoshinori Sato (Specified Nonprofit Organization crew-L)
+      
+      【What to bring】Train fare, work gloves, clothes you don't mind getting dirty, comfortable walking shoes
+      
+      【Note】The November session has reached capacity and registration is closed. We look forward to your participation in the December session.
+    translation_hash: "sha256-892970eb7bf28a27"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:37:37.421812Z"
+    format_version: 3

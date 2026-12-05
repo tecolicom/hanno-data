@@ -30,3 +30,26 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/morimana-fuyunofieldsign/"
   fetched_at: "2026-12-05T00:31:05.857679Z"
   content_hash: "sha256-1e95dcf271782177"
+translations:
+  en:
+    summary: "Glimpsing Wildlife Life Through Field Signs"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/morimana-fuyunofieldsign/
+      
+      This tour explores the lives of nocturnal animals by searching for their footprints, feeding marks, and other traces. You'll observe these hard-to-see nighttime wildlife and sense their presence through careful investigation of the signs they leave behind.
+      
+      【Fee】Adult ¥5,000 | Student ¥4,000 | Preschool ¥2,500 (includes guide, insurance, materials)
+      
+      【Capacity】10 people
+      
+      【Guide】Mori no Field Gakusha (Forest Field School) staff
+      
+      【What to bring】Drinking water, rain gear, work gloves, flashlight, snacks, warm clothing
+      
+      【More info】Forest Field School website: https://morinomanabiya168.wixsite.com/website
+    translation_hash: "sha256-00b8f8fdc3ec14b2"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:36:52.221258Z"
+    format_version: 3

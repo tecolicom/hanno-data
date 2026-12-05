@@ -23,3 +23,20 @@ source:
   fetched_at: "2026-12-05T00:31:25.013695Z"
   modified_gmt: "2026-12-04T02:16:39"
   content_hash: "sha256-36d05b526cdb4692"
+translations:
+  en:
+    summary: "📢 Hanno Eco Tour Flyer 2027 Winter Edition"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Oku-Musashi Hanno Tourism Association: https://hanno-tourism.jp/news/ecotour-winter-2027
+      
+      🆕 Newly posted (Published: December 4, 2026)
+      
+      Hanno Eco Tour Flyer 2027 Winter Edition
+      
+      Click the image to view the PDF file.
+    translation_hash: "sha256-b743857b58294515"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:37:26.230135Z"
+    format_version: 3

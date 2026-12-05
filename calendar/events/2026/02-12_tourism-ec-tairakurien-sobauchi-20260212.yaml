@@ -30,3 +30,30 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/ec-tairakurien-sobauchi/"
   fetched_at: "2026-12-05T00:30:46.983618Z"
   content_hash: "sha256-9de8e681c2241864"
+translations:
+  en:
+    summary: "Experience countryside with all five senses — Niwari soba noodle-making workshop!"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Learn soba noodle-making from start to finish — mixing dough, kneading, stretching, and cutting — then enjoy your homemade niwari soba for lunch alongside tempura made with local vegetables and wild mountain vegetables.
+      
+      【Fee】
+      • Adults: ¥4,000
+      • Elementary school children: ¥3,000
+      • Preschool children: ¥1,500
+      (Includes guide, insurance, lunch, etc.)
+      
+      【Capacity】2 groups (2–4 people per group)
+      
+      【Guide】Tairakurien staff
+      
+      【What to bring】Drinks, apron, head scarf, towel, mask
+      
+      【Note】Tairakurien website: https://tairakurien.com/
+      
+      More information: Hanno Eco-Tourism Association — https://hanno-tourism.jp/hanno-eco/tour/ec-tairakurien-sobauchi/
+    translation_hash: "sha256-0c35c9ccd9b42c06"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:36:34.362944Z"
+    format_version: 3

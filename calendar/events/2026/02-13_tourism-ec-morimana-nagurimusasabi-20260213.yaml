@@ -30,3 +30,26 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-nagurimusasabi/"
   fetched_at: "2026-12-05T00:31:02.566981Z"
   content_hash: "sha256-72a265452f339a2b"
+translations:
+  en:
+    summary: "🌙 Night tour: Experience the magic of flying squirrels gliding through the starlit sky"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Ecotourism Association: https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-nagurimusasabi/
+      
+      The Naguri district in Hanno is nestled near mountains where various mammals come into view.
+      
+      【Fees】Adults ¥6,000 | Students ¥5,000 | Preschool children ¥3,000 (includes guide, insurance, and materials)
+      
+      【Capacity】10 people
+      
+      【Guide】Mori no Field Gakusha (森のフィールド学舎) staff
+      
+      【What to bring】Rain gear, drinking water, warm clothing, flashlight or headlamp to light your path, snacks
+      
+      【More information】Mori no Field Gakusha website: https://morinomanabiya168.wixsite.com/website
+    translation_hash: "sha256-b64565fb4a9045d1"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:36:39.805849Z"
+    format_version: 3

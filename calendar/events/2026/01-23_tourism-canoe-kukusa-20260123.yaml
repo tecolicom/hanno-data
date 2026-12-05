@@ -30,3 +30,26 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/canoe-kukusa/"
   fetched_at: "2026-12-05T00:30:52.188624Z"
   content_hash: "sha256-a41eedd3ab97151e"
+translations:
+  en:
+    summary: "Polish your own Kuksa wooden cup & wood-fired pizza lunch"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/canoe-kukusa/
+      
+      Polish and finish a Kuksa—a traditional Nordic wooden cup—made from Hanno-grown timber, then enjoy a wood-fired pizza lunch.
+      
+      【Fee】7,000 yen per person (includes guide, insurance, Kuksa kit, and lunch)
+      
+      【Capacity】5 people
+      
+      【Guide】Staff from Certified NPO Naguri Canoe Workshop
+      
+      【What to bring】Apron, drink
+      
+      【More information】Certified NPO Naguri Canoe Workshop: https://naguri-canoe.co.jp/
+    translation_hash: "sha256-f97ff3e0a2c3236d"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:35:58.583589Z"
+    format_version: 3

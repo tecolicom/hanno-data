@@ -28,3 +28,24 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/shimizu-takayamahudoson/"
   fetched_at: "2026-12-05T00:30:55.264227Z"
   content_hash: "sha256-87261638778b6d57"
+translations:
+  en:
+    summary: "Walking tour to Takayama Fudoson and Sekihasshu Miharashidai with a mountain guide"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/shimizu-takayamahudoson/
+      
+      Sekihasshu Miharashidai (literally "Eight Provinces Viewing Platform") offers excellent views, with sweeping vistas across the Kanto Plain.
+      
+      【Fee】7,500 yen per person (includes guide and insurance)
+      
+      【Capacity】12 people
+      
+      【Guide】Staff from Shimizu Mountain Guide Office
+      
+      【What to bring】Drinking water, lunch, snacks for the trail, rain gear, warm clothing, hiking-appropriate shoes (waterproof recommended; sandals not permitted)
+    translation_hash: "sha256-19de4779369e339d"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:36:12.060156Z"
+    format_version: 3

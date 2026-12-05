@@ -30,3 +30,26 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-nagaredakogaeru/"
   fetched_at: "2026-12-05T00:31:08.864549Z"
   content_hash: "sha256-016b3663f13b9c5b"
+translations:
+  en:
+    summary: "Winter Romance Below Freezing! Search for Nagare Tailor Frogs in a Winter Stream"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-nagaredakogaeru/
+      
+      Gather in the cold flowing water and quietly observe the frogs as they breed. Why do they lay eggs in winter? What kind of places do they choose? This eco-tour takes you on a walk through a winter stream where you'll discover the mysterious lives of these frogs and the wisdom they use to pass on their lives.
+      
+      【Fee】Adults ¥6,000, Students ¥5,000 ※Children up to 6th grade elementary require a parent/guardian; preschoolers require advance consultation (includes guide, insurance, materials)
+      
+      【Capacity】10 people
+      
+      【Guide】Mori no Field Gakusha (Forest Field Learning Hall) staff
+      
+      【What to bring】Warm clothing • Rubber gloves • Light snacks • Drinks • Flashlight • Hand towel • Hand warmer
+      
+      【Notes】Mori no Field Gakusha website: https://morinomanabiya168.wixsite.com/website
+    translation_hash: "sha256-b1575d5f823fa9f5"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:37:14.853604Z"
+    format_version: 3

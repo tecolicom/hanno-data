@@ -30,3 +30,26 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/kitagawacb-oyakodetakibi-2/"
   fetched_at: "2026-12-05T00:30:43.393333Z"
   content_hash: "sha256-25e20fdb4c761752"
+translations:
+  en:
+    summary: "Parent-child bonfire experience (wood splitting, fire-starting, bonfire, marshmallow roasting)"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/kitagawacb-oyakodetakibi-2/
+      
+      Enjoy a relaxed bonfire experience with your family. Perfect for first-timers. Kitagawa Camping Base staff will teach you everything from wood splitting to fire-starting to cleanup. Highlights include hot drinks and marshmallow roasting by the warmth of the fire. Make your bonfire debut at Kitagawa Camping Base. Please wear warm, comfortable clothing.
+      
+      【Fee】Per family: ¥5,000 (includes guide, insurance, materials)
+      
+      【Capacity】3 families, 15 people maximum
+      
+      【Guide】Kitagawa Camping Base Staff
+      
+      【What to bring】Work gloves
+      
+      【More information】Kitagawa Camping Base website: http://www.kitagawa-cb.jp/
+    translation_hash: "sha256-58b3531102109910"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:35:49.301181Z"
+    format_version: 3

@@ -28,3 +28,21 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/shimizutozan-izugatake/"
   fetched_at: "2026-12-05T00:31:04.350156Z"
   content_hash: "sha256-061dbaf286857379"
+translations:
+  en:
+    summary: "Guided hike: Izugatake and Konomegon with a mountain guide"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/shimizutozan-izugatake/
+      
+      To apply, use the QR code or click the link above.
+      
+      【Fee】7,700 yen per person (includes guide and insurance)
+      【Capacity】8 people
+      【Guide】Staff from Shimizu Mountain Guide Office
+      【What to bring】Drinking water, packed lunch, snacks, rain gear, proper hiking boots (sandals not permitted)
+    translation_hash: "sha256-67b3b6ecc42392a9"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:36:57.376176Z"
+    format_version: 3

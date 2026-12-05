@@ -44,3 +44,39 @@ source:
   summary_method: "full"
   publish_date: "2026-11-20"
   supersedes: "oshirase-14546-6bada1@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Website functions resume after PHP security vulnerability fix"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content update (Published: November 20, 2026 / Previously posted: November 21, 2026)
+      Main change: Hanno City email delivery system has resumed.
+      
+      Website functions resume after PHP security vulnerability fix
+      
+      Following emergency safety measures (security patch application) for a vulnerability in the PHP programming language system, all previously suspended website functions have now resumed.
+      
+      However, the following services remain temporarily suspended:
+      
+      We apologize for the inconvenience and disruption. These are important safety measures to ensure you can use our services securely. Thank you for your understanding and cooperation.
+      
+      We will inform you promptly when services are restored.
+      
+      Currently suspended services
+      
+      • Nishikawa Broad-area Forest Cooperative website
+      
+      Suspension period
+      
+      The restart date is currently undetermined. Services will resume in stages as safety measures are completed.
+      
+      Related links
+      
+      National Center for Incident Readiness and Strategy (CISA) - Alerts and Warnings (X)
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14546.html
+    translation_hash: "sha256-5be42c720157bcd1"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:37:33.442666Z"
+    format_version: 3

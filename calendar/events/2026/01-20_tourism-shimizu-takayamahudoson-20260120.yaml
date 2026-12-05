@@ -28,3 +28,28 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/shimizu-takayamahudoson/"
   fetched_at: "2026-12-05T00:30:55.264062Z"
   content_hash: "sha256-87261638778b6d57"
+translations:
+  en:
+    summary: "Walk with a mountain guide to Takayama Fudoson and Sekihasshu Miharashidai"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/shimizu-takayamahudoson/
+      
+      Sekihasshu Miharashidai (Sekihasshu Lookout) lives up to its name with excellent views across the Kanto Plain.
+      
+      【Participation fee】
+      ¥7,500 per person (includes guide and insurance)
+      
+      【Capacity】
+      12 people
+      
+      【Guide】
+      Shimizu Mountain Guide Office staff
+      
+      【What to bring】
+      Drinking water, lunch, snacks, rain gear, warm clothing, hiking shoes (waterproof recommended; sandals not permitted)
+    translation_hash: "sha256-19de4779369e339d"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:35:52.429088Z"
+    format_version: 3

@@ -30,3 +30,26 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-huyunoikimono/"
   fetched_at: "2026-12-05T00:30:58.307564Z"
   content_hash: "sha256-bb2a717a29d14e67"
+translations:
+  en:
+    summary: "Winter creatures are hiding masters!? Observe animals overwintering in Hanno"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/ec-morimana-huyunoikimono/
+      
+      Many creatures are actually out there, just hidden by changing their form and appearance — you just can't see them.
+      
+      【Fee】Adults ¥5,000 | Students ¥4,000 | Preschoolers ¥2,500 (includes guide, insurance, materials)
+      
+      【Capacity】15 people
+      
+      【Guide】Mori no Field School staff
+      
+      【What to bring】Rain gear, writing materials, drinks, snacks, towel, warm clothing, hat, etc.
+      
+      【More info】Mori no Field School: https://morinomanabiya168.wixsite.com/website
+    translation_hash: "sha256-835b87a4a89a3e93"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:36:21.646482Z"
+    format_version: 3

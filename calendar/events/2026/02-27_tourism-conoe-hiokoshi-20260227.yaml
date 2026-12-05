@@ -30,3 +30,26 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/conoe-hiokoshi/"
   fetched_at: "2026-12-05T00:31:07.378835Z"
   content_hash: "sha256-9f241f681ac66804"
+translations:
+  en:
+    summary: "Challenge yourself with ancient fire-starting! Stone oven pizza experience tour"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Ecotourism Association: https://hanno-tourism.jp/hanno-eco/tour/conoe-hiokoshi/
+      
+      Challenge yourself to start a fire using the old-fashioned "bow-drill fire-starter" (舞錐式火起こし器) with your own strength!
+      
+      【Fees】8,000 yen per person. *If you only want to try the fire-starting technique without taking home the fire-starter, 3,000 yen (includes guide fee, insurance, materials, etc.)
+      
+      【Capacity】5 people
+      
+      【Guide】Staff from Certified NPO Naguri Canoe Workshop
+      
+      【What to bring】Warm clothing and other cold-weather gear
+      
+      【Notes】Certified NPO Naguri Canoe Workshop website: https://naguri-canoe.co.jp/
+    translation_hash: "sha256-8e88f4a019c18ba0"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:37:10.594776Z"
+    format_version: 3

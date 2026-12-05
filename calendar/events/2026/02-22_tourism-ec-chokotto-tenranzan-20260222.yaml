@@ -28,3 +28,28 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/ec-chokotto-tenranzan/"
   fetched_at: "2026-12-05T00:30:44.898590Z"
   content_hash: "sha256-539a105336d2ef11"
+translations:
+  en:
+    summary: "Easy nature tour at Tenranzan Mountain"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Organized by Hanno Eco-Tourism Association
+      
+      Take a guided walk up Tenranzan and discover natural changes you might miss on a regular walk.
+      
+      【Fees】
+      ¥2,000 per person; ¥1,500 for repeat visitors; ¥4,000 per family (includes guide and insurance)
+      
+      【Capacity】10 people
+      
+      【Guide】Tsubasa Kojima (Wildlife Division)
+      
+      【What to bring】
+      Drink, rain gear, backpack (a bag you can carry hands-free is recommended), towel, insect repellent
+      
+      For details and registration: https://hanno-tourism.jp/hanno-eco/tour/ec-chokotto-tenranzan/
+    translation_hash: "sha256-8c2d2381da831d7e"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:36:59.678241Z"
+    format_version: 3

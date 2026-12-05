@@ -27,3 +27,20 @@ source:
   summary_method: "full"
   publish_date: "2026-12-04"
   supersedes: "oshirase-10744-13e544@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Metasequoia (Dawn Redwood) Fall Foliage Report"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content updated (Published: December 4, 2026 / Previously posted: December 3, 2026)
+      
+      Tove Jansson Akebono Children's Forest Park is surrounded by metasequoia (dawn redwood) trees and is a popular spot for viewing fall foliage. The peak foliage season is typically around late November each year.
+      
+      We will keep you updated on the foliage conditions through this page as well as the park's official social media accounts (Instagram, X, and Facebook).
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/akebono/oshirase/10744.html
+    translation_hash: "sha256-2c1f694f77baa0b9"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:37:29.174889Z"
+    format_version: 3

@@ -30,3 +30,26 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/ec-naguricanoe-canoesyokyu-pizza/"
   fetched_at: "2026-12-05T00:30:50.708418Z"
   content_hash: "sha256-e58eb27816501c43"
+translations:
+  en:
+    summary: "First-Time Canadian Canoe Beginner Lesson at Naguri Lake — Relax and Enjoy the Lake — Includes Homemade Pizza Lunch"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/ec-naguricanoe-canoesyokyu-pizza/
+      
+      Canadian canoeing uses a single-blade paddle to glide smoothly across the water—it's an active and dynamic way to paddle.
+      
+      【Fee】Adults ¥5,000, Grade school and younger ¥4,000 (includes guide, insurance, canoe rental, and lunch)
+      
+      【Capacity】5 people
+      
+      【Guide】Staff from Certified NPO Naguri Canoe Workshop
+      
+      【What to bring】Towel, drinks (vending machines available at the facility), and if you have them, sun protection items like a hat and sunglasses
+      
+      【More information】Certified NPO Naguri Canoe Workshop: https://naguri-canoe.co.jp/
+    translation_hash: "sha256-a7f3d8fe5cc64dd7"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:36:02.290536Z"
+    format_version: 3

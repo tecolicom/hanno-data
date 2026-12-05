@@ -30,3 +30,26 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/ec-kanoekobo-customknife/"
   fetched_at: "2026-12-05T00:30:59.725916Z"
   content_hash: "sha256-e9307c2a0516dc65"
+translations:
+  en:
+    summary: "Make a custom outdoor knife from recycled steel"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Eco-Tourism Association: https://hanno-tourism.jp/hanno-eco/tour/ec-kanoekobo-customknife/
+      
+      This workshop teaches you to craft an outdoor knife using recycled steel from light truck leaf springs.
+      
+      【Fee】8,000 yen per person (includes guide, insurance, materials, etc.)
+      
+      【Capacity】5 people
+      
+      【Guide】Staff of Certified NPO Naguri Canoe Workshop (認定NPO法人名栗カヌー工房)
+      
+      【What to bring】Safety goggles for dust protection, rubber gloves or leather work gloves (the kind sold at hardware stores are fine), lunch
+      
+      【More information】Certified NPO Naguri Canoe Workshop: https://naguri-canoe.co.jp/
+    translation_hash: "sha256-023db825989a84ac"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:36:24.826226Z"
+    format_version: 3

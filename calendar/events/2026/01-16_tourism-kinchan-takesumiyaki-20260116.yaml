@@ -28,3 +28,24 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/kinchan-takesumiyaki/"
   fetched_at: "2026-12-05T00:30:48.460117Z"
   content_hash: "sha256-309eceb963d992da"
+translations:
+  en:
+    summary: "Bamboo charcoal making and microbial farming experience tour with farm-to-table lunch"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Ecotourism Association: https://hanno-tourism.jp/hanno-eco/tour/kinchan-takesumiyaki/
+      
+      Join a family-friendly tour in forest-rich Hanno to learn about "microbial farming" (kinchan agriculture) and bamboo charcoal making. Build microbial garden beds using fallen leaves and branches, and make bamboo charcoal—both methods improve soil, reduce odors, and help fight climate change. Lunch at restaurant La Noora features Italian dishes made with kinchan vegetables. This hands-on experience tour invites you to reflect on the environment and sustainable living while enjoying the gifts of forest and farmland.
+      
+      【Fee】 Adults ¥8,800 / Junior high and under ¥2,200 (includes guide, lunch, materials, insurance)
+      
+      【Capacity】 15 people
+      
+      【Guide】 Hanno Tane-to-Tsuchi Farm staff
+      
+      【What to bring】 Drinking water, hat, towel, work gloves, etc.
+    translation_hash: "sha256-f7ac62b9f1a692fb"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:35:42.963656Z"
+    format_version: 3

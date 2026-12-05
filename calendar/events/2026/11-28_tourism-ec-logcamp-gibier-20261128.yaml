@@ -30,3 +30,28 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/ec-logcamp-gibier/"
   fetched_at: "2026-12-05T00:31:17.876023Z"
   content_hash: "sha256-7d61400ec5195c25"
+translations:
+  en:
+    summary: "Learn about Hanno game meat! Tour celebrating gratitude for life taken — REGISTRATION CLOSED"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Registration has closed as capacity has been reached.
+      
+      This is an experiential tour from deer butchering in Hanno to enjoying game meat cuisine. As part of wildlife damage control in mountain areas, you visit the butchering facility Muzika to learn about current animal damage prevention efforts. Then, with gratitude for the mountains' bounty, you enjoy game meat dishes at the restaurant "Log Camp".
+      
+      【Fee】¥10,000 per person (includes guide, meal, insurance)
+      
+      【Capacity】8 people
+      
+      【Guide】Satoh Yoshinori (NPO crew-L)
+      
+      【What to bring】Train fare, work gloves, clothes you don't mind getting dirty, comfortable walking shoes
+      
+      【Notes】The November session has reached capacity and registration is now closed. We look forward to your participation in the December session.
+      
+      More information: https://hanno-tourism.jp/hanno-eco/tour/ec-logcamp-gibier/
+    translation_hash: "sha256-892970eb7bf28a27"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-05T00:37:23.789857Z"
+    format_version: 3
