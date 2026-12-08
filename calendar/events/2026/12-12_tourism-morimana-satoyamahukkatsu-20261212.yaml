@@ -9,7 +9,7 @@ description: |-
   
   里山にくらすトウキョウサンショウウオが卵を産む水辺の保全作業を行います。
   
-  【利用料金】大人3,000円、学生2,500円、未就学児1,500円 （ガイド料、保険、資料代）
+  【利用料金】大人3,000円、学生2,000円、未就学児1,000円 （ガイド料、保険、資料代）
   
   【定員】20名
   
@@ -28,26 +28,5 @@ source:
   type: hanno-tourism-jp
   id: "morimana-satoyamahukkatsu"
   url: "https://hanno-tourism.jp/hanno-eco/tour/morimana-satoyamahukkatsu/"
-  fetched_at: "2026-10-06T08:10:48.123782Z"
-  content_hash: "sha256-abebd968793ccf54"
-translations:
-  en:
-    summary: "Satoyama Revival Project! Tokyo Salamander Spawning Ground Conservation Work"
-    description: |-
-      Automated translation (refer to source for accuracy)
-      
-      The Hanno Ecotourism Association invites you to participate in conservation work at the water habitats where Tokyo salamanders lay their eggs in the satoyama (traditional village forest).
-      
-      【Fee】Adults ¥3,000 | Students ¥2,500 | Preschool children ¥1,500 (includes guide, insurance, and materials)
-      
-      【Capacity】20 people
-      
-      【Guide】Mori no Field Manabiya staff
-      
-      【What to bring】Drinking water, lunch, work gloves, change of clothes, towel, waterproof boots
-      
-      【Note】For more information, visit Mori no Field Manabiya: https://morinomanabiya168.wixsite.com/website
-    translation_hash: "sha256-9b16252501ea3610"
-    model: "claude-haiku-4-5"
-    translated_at: "2026-10-06T08:17:41.083615Z"
-    format_version: 3
+  fetched_at: "2026-12-08T05:56:29.488864Z"
+  content_hash: "sha256-2172748c0a6a2635"

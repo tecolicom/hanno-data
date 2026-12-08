@@ -1,0 +1,38 @@
+uid: "tourism-news-6346-event@hanno.city.tecoli.com"
+summary: "🎪 飯能市エコツアーガイド養成講座のご案内"
+url: "https://hanno-tourism.jp/news/ecotourguide-seminar2026"
+dtstart: "2027-01-16"
+dtend: "2027-01-24"
+description: |-
+  奥むさし飯能観光協会: https://hanno-tourism.jp/news/ecotourguide-seminar2026
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  飯能市エコツアーガイド養成講座を開催します。地域の自然や歴史・文化を訪れた方に案内するエコツアーガイドを目指す方を対象とした講座です。
+  
+  【開催日時】
+  1月16日（土）9:00～14:10 飯能市民会館
+  講義：飯能市エコツーリズムの取組、環境保全と文化継承、地域観光とエコツーリズム、飯能エコツアーの作り方
+  
+  1月24日（日）10:00～15:30 飯能市民会館
+  講義：インタプリテーション技術
+  実技：ガイディング技術を学ぶエコツアー体験・プレガイド（野外：天覧山）
+  
+  【対象】飯能市内在住・在勤・在学及びエコツアー実施団体に所属している方で原則両日程参加できる方
+  【定員】10名（申込順）
+  【料金】無料
+  【申込締切】1月6日（水）
+  【申込方法】メール（hannokanko@gmail.comeco2@）または電話（042-980-5051）で飯能市エコツーリズム推進協議会事務局（奥むさし飯能観光協会）へ
+  全日程受講された方には修了証を交付します。昼食は各自でご準備ください。
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: hanno-tourism-jp-news
+  id: "6346"
+  url: "https://hanno-tourism.jp/news/ecotourguide-seminar2026"
+  fetched_at: "2026-12-08T05:56:44.060601Z"
+  modified_gmt: "2026-12-08T00:31:05"
+  content_hash: "sha256-b1232e7bbeeb105e"
