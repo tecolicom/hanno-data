@@ -30,3 +30,26 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/morimana-satoyamahukkatsu/"
   fetched_at: "2026-12-08T05:56:29.488864Z"
   content_hash: "sha256-2172748c0a6a2635"
+translations:
+  en:
+    summary: "Satoyama Revival Project! Tokyo Salamander Spawning Ground Conservation Work"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Ecotourism Association: https://hanno-tourism.jp/hanno-eco/tour/morimana-satoyamahukkatsu/
+      
+      Join us for conservation work at the waterside where Tokyo salamanders (a species that lives in satoyama foothills) lay their eggs.
+      
+      【Fee】Adults ¥3,000 | Students ¥2,000 | Preschoolers ¥1,000 (includes guide, insurance, materials)
+      
+      【Capacity】20 people
+      
+      【Guide】Mori no Field Gakusha (Forest Field School) staff
+      
+      【What to bring】Drinks | Lunch | Work gloves | Change of clothes | Towel | Boots
+      
+      【More info】Mori no Field Gakusha website https://morinomanabiya168.wixsite.com/website
+    translation_hash: "sha256-c0d5bdc33d30298d"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-08T06:00:25.752734Z"
+    format_version: 3

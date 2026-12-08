@@ -38,3 +38,33 @@ source:
   fetched_at: "2026-12-08T05:56:44.023040Z"
   modified_gmt: "2026-12-08T00:31:05"
   content_hash: "sha256-b1232e7bbeeb105e"
+translations:
+  en:
+    summary: "📢 Hanno City Eco-Tour Guide Training Course"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      The Okumusashi Hanno Tourism Association is offering an eco-tour guide training course. This course is for people who want to become eco-tour guides and share the region's nature, history, and culture with visitors.
+      
+      【Course Dates and Times】
+      Saturday, January 16, 2026 (Reiwa 8) | 9:00–14:10 | Hanno Civic Hall
+      Lectures: Hanno's Eco-Tourism Initiatives, Environmental Conservation and Cultural Heritage, Regional Tourism and Eco-Tourism, How to Create Hanno Eco-Tours
+      
+      Sunday, January 24, 2026 | 10:00–15:30 | Hanno Civic Hall
+      Lecture: Interpretation Techniques
+      Practical Training: Eco-tour Experience and Pre-Guiding Practice (Outdoor: Tenranzan Mountain)
+      
+      【Who Can Apply】
+      Residents, employees, or students of Hanno City, or members of organizations that run eco-tours. You must be able to attend both days.
+      
+      【Capacity】10 people (first come, first served)
+      【Fee】Free
+      【Application Deadline】Wednesday, January 6, 2026
+      【How to Apply】Email hannokanko@gmail.com or call 042-980-5051 to contact the Hanno Eco-Tourism Promotion Council Secretariat (Okumusashi Hanno Tourism Association)
+      
+      • Participants who complete all sessions will receive a certificate of completion.
+      • Please bring your own lunch.
+    translation_hash: "sha256-8d5a8a139870f0fb"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-08T06:00:22.115028Z"
+    format_version: 3
