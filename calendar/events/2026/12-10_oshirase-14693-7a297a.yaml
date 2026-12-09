@@ -30,3 +30,23 @@ source:
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-09"
   supersedes: "oshirase-14693-8a70db@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Hanno City recruiting paid advertising broker for FY2027 Kohō Hanno newsletter and city website"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content Update (Updated: December 9, 2026 / Previously posted: December 3, 2026)
+      Main change: Reference materials including recruitment guidelines and specifications have been added.
+      
+      Hanno City is recruiting a business operator to purchase and manage paid advertising slots on the FY2027 (Reiwa 9) Kohō Hanno newsletter and Hanno City website for one year.
+      
+      Recruiting period: December 1 (Tuesday) – December 22 (Tuesday), 2026 (Reiwa 8), 9:00 AM to 4:30 PM
+      
+      Required documents for application: recruitment guidelines, specifications, application form, and quote. See the recruitment guidelines and specifications for details.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14693.html
+    translation_hash: "sha256-a32a9746f6a63707"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-09T03:10:27.202442Z"
+    format_version: 3
