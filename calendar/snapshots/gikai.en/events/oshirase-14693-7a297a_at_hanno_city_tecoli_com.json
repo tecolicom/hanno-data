@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-09T03:10:37.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🔄 Content Update (Updated: December 9, 2026 / Previously posted: December 3, 2026)\nMain change: Reference materials including recruitment guidelines and specifications have been added.\n\nHanno City is recruiting a business operator to purchase and manage paid advertising slots on the FY2027 (Reiwa 9) Kohō Hanno newsletter and Hanno City website for one year.\n\nRecruiting period: December 1 (Tuesday) – December 22 (Tuesday), 2026 (Reiwa 8), 9:00 AM to 4:30 PM\n\nRequired documents for application: recruitment guidelines, specifications, application form, and quote. See the recruitment guidelines and specifications for details.\n\nSource (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14693.html",
+  "end": {
+    "date": "2026-12-11"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Z3IzaWNwZDZ0Z2o0ZTluYzUwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiNmYzNmUxOTc1MWMwNWNjZTk5ZmEwMDgyOGU0MjlmNDBmNmRiMTAwZTJkYmU0NDJiYzI2MjJhMjVkYTk3MzE2QGc",
+  "iCalUID": "oshirase-14693-7a297a@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6gr3icpd6tgj4e9nc506gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14693.html"
+  },
+  "start": {
+    "date": "2026-12-10"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ Hanno City recruiting paid advertising broker for FY2027 Kohō Hanno newsletter and city website",
+  "updated": "2026-12-09T03:10:37.887Z"
+}
