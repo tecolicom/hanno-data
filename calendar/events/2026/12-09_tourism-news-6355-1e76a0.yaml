@@ -1,0 +1,25 @@
+uid: "tourism-news-6355-1e76a0@hanno.city.tecoli.com"
+summary: "📢 第4回 はんのう里山焚き火フェス 12/19(土)開催"
+url: "https://hanno-tourism.jp/news/%e7%ac%ac4%e5%9b%9e%e3%80%80%e3%81%af%e3%82%93%e3%81%ae%e3%81%86%e9%87%8c%e5%b1%b1%e7%84%9a%e3%81%8d%e7%81%ab%e3%83%95%e3%82%a7%e3%82%b9%e3%80%8012-19%e5%9c%9f%e9%96%8b%e5%82%ac"
+dtstart: "2026-12-09"
+dtend: "2026-12-09"
+description: |-
+  奥むさし飯能観光協会: https://hanno-tourism.jp/news/%e7%ac%ac4%e5%9b%9e%e3%80%80%e3%81%af%e3%82%93%e3%81%ae%e3%81%86%e9%87%8c%e5%b1%b1%e7%84%9a%e3%81%8d%e7%81%ab%e3%83%95%e3%82%a7%e3%82%b9%e3%80%8012-19%e5%9c%9f%e9%96%8b%e5%82%ac
+  
+  🆕 新着掲載 (公開日: 2026-12-09)
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  第4回はんのう里山焚き火フェスが12月19日(土)に飯能市北川の喜多川キャンピングベースで開催されます。「森の恵み・輝き・響きを楽しむ」をテーマに、ワークショップ、フード・ドリンク販売、グッズ販売、コンサート、イルミネーション、お酒が楽しめます。当日参加も可能ですが、事前予約で特別来場特典のプレゼントがあります。西武秩父線西吾野駅からのシャトルバスと、時の音/Nice BBQ Gardenなどの臨時駐車場からのシャトルバスが運行予定です。
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: hanno-tourism-jp-news
+  id: "6355"
+  url: "https://hanno-tourism.jp/news/%e7%ac%ac4%e5%9b%9e%e3%80%80%e3%81%af%e3%82%93%e3%81%ae%e3%81%86%e9%87%8c%e5%b1%b1%e7%84%9a%e3%81%8d%e7%81%ab%e3%83%95%e3%82%a7%e3%82%b9%e3%80%8012-19%e5%9c%9f%e9%96%8b%e5%82%ac"
+  fetched_at: "2026-12-10T07:17:29.471253Z"
+  modified_gmt: "2026-12-09T05:36:07"
+  content_hash: "sha256-1e76a0fc4a7d4c36"

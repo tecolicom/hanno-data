@@ -1,0 +1,24 @@
+uid: "cci-event-2908-25f1d5@hanno.city.tecoli.com"
+summary: "💼 令和9年度「新入社員教育研修」参加者募集について"
+location: "飯能商工会議所"
+url: "https://www.hanno-cci.or.jp/xo_event/xo_event-2908/"
+dtstart: "2026-12-09"
+dtend: "2026-12-09"
+description: |-
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  令和9年度新入社員教育研修参加者募集。対象は新入社員・内定者。開催日時は4月8日（木）・9日（金）の2日間、9:40～16:30（受付9:15～）。場所は飯能商工会議所1階大会議室（埼玉県飯能市本町1-7）。定員30名（先着順）。参加費19,800円（税込）。研修内容は社会人の心構え、ビジネスマナー、言葉遣い、電話・来客対応、報連相、コミュニケーション、セルフマネジメント等をグループワークで実践的に学びます。持参物は筆記用具、名刺入れ。服装はスーツまたは会社の制服・ユニフォーム推奨。申込方法の詳細は記載されていません。
+  
+  https://www.hanno-cci.or.jp/xo_event/xo_event-2908/
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: hanno-cci-event
+  id: "2908"
+  url: "https://www.hanno-cci.or.jp/xo_event/xo_event-2908/"
+  category: "経営支援"
+  summary_method: "llm-haiku-4-5"
+  content_hash: "sha256-25f1d5d26a3554f0"

@@ -1,0 +1,38 @@
+uid: "oshirase-10984-c90d12@hanno.city.tecoli.com"
+summary: "ℹ️ 令和8年から令和9年の年末年始の救急医療機関について"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/hokencenter/10984.html"
+dtstart: "2026-12-10"
+dtend: "2026-12-10"
+description: |-
+  🆕 新着掲載 (公開日: 2026-12-09)
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  令和8年12月28日（月曜日）から令和9年1月4日（月曜日）の年末年始において、飯能市・日高市の救急医療機関の診療時間が変則的です。受診前に必ず電話で確認してください。
+  
+  【休診機関】
+  ・休祝日・夜間診療所（飯能市小久保291番地）：令和8年12月28日から令和9年1月4日まで休診
+  ・休祝日緊急歯科診療所（飯能市小久保291番地）：令和8年12月28日から令和9年1月4日まで休診
+  
+  【医科救急医療機関】
+  飯能整形外科病院（飯能市東町12-2、975-7575）、飯能中央病院（飯能市稲荷町12-7、972-6161）、佐瀬病院（飯能市栄町11-2、973-9191）、旭ヶ丘病院（日高市森戸新田99-1、989-1121）、岡村記念クリニック（日高市栗坪230-1、986-1110）、武蔵台病院（日高市久保278-12、982-2222）が対応。各日の診療時間は本文記載の表を確認してください。
+  
+  【歯科診療】
+  令和8年12月29日から令和9年1月3日の在宅当番医（9時から12時）：12月29日ベル歯科医院、12月30日美杉台くりはし歯科、12月31日町田歯科、1月1日飯能南口歯科、1月2日SNOW DENTAL CLINIC、1月3日関口歯科医院。12月28日と1月4日は各歯科診療所の通常診療。
+  
+  受診前に各機関へ電話でご確認ください。
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/hokencenter/10984.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "10984"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/hokencenter/10984.html"
+  fetched_at: "2026-12-10T07:19:17.010662Z"
+  content_hash: "sha256-c90d120edf0bf93b"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-09"
