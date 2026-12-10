@@ -21,3 +21,16 @@ source:
   fetched_at: "2026-12-10T07:17:29.503101Z"
   modified_gmt: "2026-12-09T05:36:07"
   content_hash: "sha256-1e76a0fc4a7d4c36"
+translations:
+  en:
+    summary: "🎪 4th Hanno Satoyama Bonfire Festival – December 19 (Saturday)"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      The 4th Hanno Satoyama Bonfire Festival will be held on Saturday, December 19 at Kitakawa Camping Base in Kitakawa, Hanno City.
+      
+      Theme:
+    translation_hash: "sha256-4a31a988de365320"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-10T07:21:11.630228Z"
+    format_version: 3

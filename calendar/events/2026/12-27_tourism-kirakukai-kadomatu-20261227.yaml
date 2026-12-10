@@ -28,3 +28,26 @@ source:
   url: "https://hanno-tourism.jp/hanno-eco/tour/kirakukai-kadomatu/"
   fetched_at: "2026-12-10T07:17:18.285511Z"
   content_hash: "sha256-5641c597f123a048"
+translations:
+  en:
+    summary: "Mini Kadomatsu (Pine Decoration) Making 2026"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      REGISTRATION CLOSED. Capacity has been reached.
+      
+      Prepare to welcome the New Year by making your own handmade mini kadomatsu (traditional pine and bamboo New Year decoration).
+      
+      【Fee】Adults ¥3,000 / Elementary school students ¥1,500 (includes guide, insurance, materials, and lunch)
+      
+      【Capacity】20 people
+      
+      【Guide】NPO Nishikawa Kiraku-kai staff
+      
+      【What to bring】Work gloves, towel, drinking water, plastic bag, snacks, writing utensils
+      
+      For more details, visit: https://hanno-tourism.jp/hanno-eco/tour/kirakukai-kadomatu/
+    translation_hash: "sha256-36bac2e29c7fc729"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-10T07:21:14.451220Z"
+    format_version: 3

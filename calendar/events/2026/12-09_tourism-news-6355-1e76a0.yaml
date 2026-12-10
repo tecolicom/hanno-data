@@ -23,3 +23,24 @@ source:
   fetched_at: "2026-12-10T07:17:29.471253Z"
   modified_gmt: "2026-12-09T05:36:07"
   content_hash: "sha256-1e76a0fc4a7d4c36"
+translations:
+  en:
+    summary: "📢 4th Hanno Satoyama Bonfire Festival — Saturday, December 19"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      The 4th Hanno Satoyama Bonfire Festival will be held on Saturday, December 19, 2026 (Reiwa 8) at Kitakawa Camping Base in Kitakawa, Hanno City.
+      
+      Theme: "Enjoy the Forest's Blessings, Brilliance, and Resonance"
+      
+      Activities include workshops, food and drink vendors, merchandise sales, concerts, illuminations, and alcoholic beverages.
+      
+      Day-of attendance is welcome, but advance registration offers special welcome gifts for visitors.
+      
+      Transportation: Shuttle buses will run from Nishi-Yoshino Station (Seibu Chichibu Line) and from temporary parking areas at locations including Toki no Oto and Nice BBQ Garden.
+      
+      More details: https://hanno-tourism.jp/news/%e7%ac%ac4%e5%9b%9e%e3%80%80%e3%81%af%e3%82%93%e3%81%ae%e3%81%86%e9%87%8c%e5%b1%b1%e7%84%9a%e3%81%8d%e7%81%ab%e3%83%95%e3%82%a7%e3%82%b9%e3%80%8012-19%e5%9c%9f%e9%96%8b%e5%82%ac
+    translation_hash: "sha256-802cd8017f7bb7da"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-10T07:20:59.660340Z"
+    format_version: 3

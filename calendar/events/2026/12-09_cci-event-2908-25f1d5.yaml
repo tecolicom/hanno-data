@@ -22,3 +22,52 @@ source:
   category: "経営支援"
   summary_method: "llm-haiku-4-5"
   content_hash: "sha256-25f1d5d26a3554f0"
+translations:
+  en:
+    summary: "💼 New Employee Training Program (Reiwa 9): Participants Wanted"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Chamber of Commerce and Industry is recruiting participants for the Reiwa 9 (2027) New Employee Training Program.
+      
+      【Eligibility】
+      New employees and job offer recipients
+      
+      【Date and Time】
+      April 8–9, 2027 (Thursday–Friday)
+      9:40 a.m.–4:30 p.m. (Registration from 9:15 a.m.)
+      
+      【Location】
+      Hanno Chamber of Commerce and Industry, 1st Floor Large Conference Room
+      1-7 Honmachi, Hanno, Saitama Prefecture
+      
+      【Capacity】
+      30 participants (first come, first served)
+      
+      【Fee】
+      19,800 yen (tax included)
+      
+      【Training Content】
+      Participants will learn through group work and practical exercises:
+      • Mindset and conduct of working professionals
+      • Business etiquette and manner
+      • Appropriate language use
+      • Phone and visitor handling
+      • Communication and reporting
+      • Self-management
+      
+      【What to Bring】
+      • Writing supplies
+      • Business card holder
+      
+      【Dress Code】
+      Business suit or company uniform recommended
+      
+      【Application】
+      For application details and to register, contact Hanno Chamber of Commerce and Industry.
+      
+      Source (Japanese): https://www.hanno-cci.or.jp/xo_event/xo_event-2908/
+    translation_hash: "sha256-9c432d5513480d0d"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-10T07:20:55.270337Z"
+    format_version: 3

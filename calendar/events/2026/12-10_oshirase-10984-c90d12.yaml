@@ -36,3 +36,44 @@ source:
   content_hash: "sha256-c90d120edf0bf93b"
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-09"
+translations:
+  en:
+    summary: "ℹ️ Emergency medical services in Hanno and Hidaka: Year-end and New Year hours (Dec 28, 2026 – Jan 4, 2027)"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 New (Posted: December 9, 2026)
+      
+      From December 28, 2026 (Reiwa 8) through January 4, 2027 (Reiwa 9), emergency medical services in Hanno and Hidaka cities have irregular hours. Please call ahead before visiting.
+      
+      【Closed Facilities】
+      • Holiday and night-time medical clinic (291 Okokubo, Hanno): Closed December 28, 2026 through January 4, 2027
+      • Holiday emergency dental clinic (291 Okokubo, Hanno): Closed December 28, 2026 through January 4, 2027
+      
+      【Medical Emergency Services】
+      The following hospitals will provide care. Hours vary by date—check the table in the full details:
+      • Hanno Orthopedic Hospital (12-2 Higashimachi, Hanno, 975-7575)
+      • Hanno Central Hospital (12-7 Inaricho, Hanno, 972-6161)
+      • Sase Hospital (11-2 Sakaecho, Hanno, 973-9191)
+      • Asahigaoka Hospital (99-1 Moriwatashinden, Hidaka, 989-1121)
+      • Okamura Memorial Clinic (230-1 Kuritsubo, Hidaka, 986-1110)
+      • Musashidai Hospital (278-12 Kubo, Hidaka, 982-2222)
+      
+      【Dental Care】
+      On-call dentists December 29, 2026 – January 3, 2027 (9:00 a.m. – 12:00 p.m.):
+      • Dec 29: Bell Dental Clinic
+      • Dec 30: Misugi-dai Kurihashi Dental
+      • Dec 31: Machida Dental
+      • Jan 1: Hanno Minaguchi Dental
+      • Jan 2: SNOW DENTAL CLINIC
+      • Jan 3: Sekiguchi Dental Clinic
+      
+      On December 28 and January 4, dental clinics operate normal hours.
+      
+      Call ahead to confirm availability before visiting any facility.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/hokencenter/10984.html
+    translation_hash: "sha256-56642a906aee45a2"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-10T07:21:05.924972Z"
+    format_version: 3
