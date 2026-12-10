@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-10T07:21:24.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🆕 New (Posted: December 9, 2026)\n\nFrom December 28, 2026 (Reiwa 8) through January 4, 2027 (Reiwa 9), emergency medical services in Hanno and Hidaka cities have irregular hours. Please call ahead before visiting.\n\n【Closed Facilities】\n• Holiday and night-time medical clinic (291 Okokubo, Hanno): Closed December 28, 2026 through January 4, 2027\n• Holiday emergency dental clinic (291 Okokubo, Hanno): Closed December 28, 2026 through January 4, 2027\n\n【Medical Emergency Services】\nThe following hospitals will provide care. Hours vary by date—check the table in the full details:\n• Hanno Orthopedic Hospital (12-2 Higashimachi, Hanno, 975-7575)\n• Hanno Central Hospital (12-7 Inaricho, Hanno, 972-6161)\n• Sase Hospital (11-2 Sakaecho, Hanno, 973-9191)\n• Asahigaoka Hospital (99-1 Moriwatashinden, Hidaka, 989-1121)\n• Okamura Memorial Clinic (230-1 Kuritsubo, Hidaka, 986-1110)\n• Musashidai Hospital (278-12 Kubo, Hidaka, 982-2222)\n\n【Dental Care】\nOn-call dentists December 29, 2026 – January 3, 2027 (9:00 a.m. – 12:00 p.m.):\n• Dec 29: Bell Dental Clinic\n• Dec 30: Misugi-dai Kurihashi Dental\n• Dec 31: Machida Dental\n• Jan 1: Hanno Minaguchi Dental\n• Jan 2: SNOW DENTAL CLINIC\n• Jan 3: Sekiguchi Dental Clinic\n\nOn December 28 and January 4, dental clinics operate normal hours.\n\nCall ahead to confirm availability before visiting any facility.\n\nSource (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/hokencenter/10984.html",
+  "end": {
+    "date": "2026-12-11"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2MHNqZ2QxZGNjc2owcDFoNjkwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiNmYzNmUxOTc1MWMwNWNjZTk5ZmEwMDgyOGU0MjlmNDBmNmRiMTAwZTJkYmU0NDJiYzI2MjJhMjVkYTk3MzE2QGc",
+  "iCalUID": "oshirase-10984-c90d12@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h60sjgd1dccsj0p1h6906gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/hokencenter/10984.html"
+  },
+  "start": {
+    "date": "2026-12-10"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ Emergency medical services in Hanno and Hidaka: Year-end and New Year hours (Dec 28, 2026 – Jan 4, 2027)",
+  "updated": "2026-12-10T07:21:24.490Z"
+}

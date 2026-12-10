@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-10T07:21:22.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\nHanno Chamber of Commerce and Industry is recruiting participants for the Reiwa 9 (2027) New Employee Training Program.\n\n【Eligibility】\nNew employees and job offer recipients\n\n【Date and Time】\nApril 8–9, 2027 (Thursday–Friday)\n9:40 a.m.–4:30 p.m. (Registration from 9:15 a.m.)\n\n【Location】\nHanno Chamber of Commerce and Industry, 1st Floor Large Conference Room\n1-7 Honmachi, Hanno, Saitama Prefecture\n\n【Capacity】\n30 participants (first come, first served)\n\n【Fee】\n19,800 yen (tax included)\n\n【Training Content】\nParticipants will learn through group work and practical exercises:\n• Mindset and conduct of working professionals\n• Business etiquette and manner\n• Appropriate language use\n• Phone and visitor handling\n• Communication and reporting\n• Self-management\n\n【What to Bring】\n• Writing supplies\n• Business card holder\n\n【Dress Code】\nBusiness suit or company uniform recommended\n\n【Application】\nFor application details and to register, contact Hanno Chamber of Commerce and Industry.\n\nSource (Japanese): https://www.hanno-cci.or.jp/xo_event/xo_event-2908/",
+  "end": {
+    "date": "2026-12-10"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2NkaG1pYmI1ZXBpbXN0MWQ2OHNqMGUxZDY4cW1jY2I0NmwwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiOTMyNjEzZWUxMWIzYjE2NjU3Yjk4NmE3ZWMxYmQ4MmFkN2MzODVjMzBkZTc1YTJkYjU4MzRiYTFhMjk3ZTMyQGc",
+  "iCalUID": "cci-event-2908-25f1d5@hanno.city.tecoli.com",
+  "id": "_cdhmibb5epimst1d68sj0e1d68qmccb46l06gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "location": "飯能商工会議所",
+  "organizer": {
+    "displayName": "商工会議所からのお知らせ（EN）",
+    "email": "b932613ee11b3b16657b986a7ec1bd82ad7c385c30de75a2db5834ba1a297e32@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.hanno-cci.or.jp",
+    "url": "https://www.hanno-cci.or.jp/xo_event/xo_event-2908/"
+  },
+  "start": {
+    "date": "2026-12-09"
+  },
+  "status": "confirmed",
+  "summary": "💼 New Employee Training Program (Reiwa 9): Participants Wanted",
+  "updated": "2026-12-10T07:21:22.706Z"
+}
