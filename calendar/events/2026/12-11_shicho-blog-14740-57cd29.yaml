@@ -27,3 +27,24 @@ source:
   fetched_at: "2026-12-11T08:48:59.224590Z"
   content_hash: "sha256-57cd293ad8279279"
   publish_date: "2026-12-05"
+translations:
+  en:
+    summary: "📝 Mayor: Hanno Night Carnival 2026 Illumination Light-Up Ceremony"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      📝 Mayor's Blog Update (Published: December 5, 2026)
+      
+      On Saturday, December 5, I attended the Hanno Night Carnival 2026 illumination light-up ceremony, organized by the Youth Division of the Hanno Chamber of Commerce and Industry.
+      
+      This year, Hanno City Hall is serving as the illumination venue. The Youth Division approached us with a wish to revitalize Hanno City and to welcome many visitors to our community.
+      
+      The illuminations are scheduled to run daily from 5 p.m. to around 9 p.m. through January 10. I hope many people will visit Hanno City and experience the charm of our region.
+      
+      Photo: https://www.city.hanno.lg.jp/material/images/group/79/081205hannightcarnival2026illuminationtentoushiki.jpg
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14740.html
+    translation_hash: "sha256-258f70c33be263df"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-11T08:50:41.972775Z"
+    format_version: 3

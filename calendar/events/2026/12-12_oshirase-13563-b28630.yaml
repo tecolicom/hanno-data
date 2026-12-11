@@ -26,3 +26,19 @@ source:
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-10-26"
   supersedes: "oshirase-13563-35fa82@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Hanno Satisfaction! Moomin Valley Park Outing Pass (Digital) — Fiscal Year 2026 Second Half (October–March)"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content Update (Published: October 26, 2026 / Previous: October 30, 2026)
+      Main Change: From December 31 to January 4, Hanno Satisfaction coupons are now accepted at Moomin Valley Park and Metsä Village.
+      
+      Hanno Satisfaction! Moomin Valley Park Outing Pass (Digital) for the second half of fiscal year 2026 is now on sale. This planned ticket package includes a Seibu Railway one-day pass, a Moomin Valley Park one-day pass, and round-trip bus tickets to the park. It comes with 1,000 yen worth of Hanno Satisfaction! coupons that you can use at 45 participating shops throughout the city. Coupon users receive an original Moomin Valley Park clip as a gift. From December 31, 2026 to January 4, 2027, the coupons can also be used at Moomin Valley Park and Metsä Village. For details, see the press releases and purchase information from each company.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/kikakuka/tihousouseikouikigyousei/sangakukanrenkei/13563.html
+    translation_hash: "sha256-54f58c85b65be295"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-11T08:50:45.760211Z"
+    format_version: 3

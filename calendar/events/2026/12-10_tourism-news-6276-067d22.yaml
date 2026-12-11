@@ -24,3 +24,25 @@ source:
   modified_gmt: "2026-12-10T13:11:36"
   content_hash: "sha256-067d221851f1e144"
   supersedes: "tourism-news-6276-c52aee@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "📢 Enjoy Hanno! Moomin Valley Park Outing Pass (Digital)"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content Update (Published: December 10, 2026 / Previous: October 26, 2026)
+      
+      The Enjoy Hanno! Moomin Valley Park digital pass is now on sale. The package includes:
+      • All-day pass for Seibu Railway lines (except the Tamagawa Line)
+      • Round-trip bus ticket between Hanno Station North Exit and Metsa
+      • Moomin Valley Park 1-Day Pass
+      • Enjoy Hanno! Coupon worth 1,000 yen (usable at participating shops in Hanno City)
+      • Moomin Valley Park original clip
+      
+      During the year-end and New Year period from December 31, 2026 (Thursday) through January 4, 2027 (Monday), Moomin Valley Park and Metsa Village will be added as coupon partner shops and clip exchange locations. Other participating shops may be closed during this holiday period, so please confirm in advance.
+      
+      More information: https://hanno-tourism.jp/news/mvp-odekakepass-2026ws
+    translation_hash: "sha256-5bb7267cdf1540d0"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-11T08:50:32.689809Z"
+    format_version: 3

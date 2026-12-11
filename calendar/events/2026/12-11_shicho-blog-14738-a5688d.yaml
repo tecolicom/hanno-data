@@ -27,3 +27,24 @@ source:
   fetched_at: "2026-12-11T08:48:59.783471Z"
   content_hash: "sha256-a5688d965fe4e637"
   publish_date: "2026-12-01"
+translations:
+  en:
+    summary: "📝 Mayor: Museum Special Exhibition"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      📝 Mayor's Blog Update (Posted: December 1, 2026)
+      
+      On Tuesday, December 1, I visited the special exhibition at Hanno City Museum titled "Letters from Friends of Learning: Tanaka Kaku, Pioneer Woman of Hanno, and Ogino Ginko and Naito Masu." 
+      
+      This exhibition introduces the network of early Meiji-era women devoted to the path of learning, centered on letters sent to Tanaka Kaku—founder of Tanaka Isseidō—by women such as Ogino Ginko and Naito Masu who gathered at the Women's Educational Institute.
+      
+      On that day, we were also joined by Kobayashi, the mayor of Kumagaya City, which is the birthplace of Ogino Ginko, who became Japan's first officially licensed female physician in modern Japan.
+      
+      Photo: https://www.city.hanno.lg.jp/material/images/group/79/081201hakubutsukantokubetsuten.jpg
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14738.html
+    translation_hash: "sha256-d31709479194f298"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-11T08:50:39.751950Z"
+    format_version: 3

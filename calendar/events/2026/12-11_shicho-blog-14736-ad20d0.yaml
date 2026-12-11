@@ -27,3 +27,26 @@ source:
   fetched_at: "2026-12-11T08:48:50.851879Z"
   content_hash: "sha256-ad20d0a59326e993"
   publish_date: "2026-11-28"
+translations:
+  en:
+    summary: "📝 Mayor: 2026 Hanno Fire Brigade Special Inspection"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      📝 Mayor's Blog Update (Published: November 28, 2026)
+      
+      On Saturday, November 28, 2026 (Reiwa 8), the 2026 Hanno Fire Brigade Special Inspection was held at the outdoor training grounds of the Hanno-Hidaka Fire Station. I attended as the inspecting official.
+      
+      I offer heartfelt respect and gratitude to all fire brigade members who, while balancing work and family, train diligently every day and stand ready to protect their communities when disaster strikes.
+      
+      The fire brigade special inspection is an important event that maintains discipline and morale among members, while also verifying the knowledge and skills needed for firefighting operations and checking the condition of fire vehicles and equipment.
+      
+      Although the day began with rain, the inspection proceeded with many distinguished guests in attendance. I felt proud watching the brigade members' sharp movements and focused expressions. Creating a town where residents can live with peace of mind requires both the fire brigade and strong cooperation with the community. Going forward, I will continue working together with the Hanno Fire Brigade to further strengthen our local disaster prevention capabilities.
+      
+      Photo: https://www.city.hanno.lg.jp/material/images/group/79/081128hannosyouboudansyouboutokubetsutenken.jpg
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14736.html
+    translation_hash: "sha256-41c329d411169395"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-11T08:50:36.200414Z"
+    format_version: 3
