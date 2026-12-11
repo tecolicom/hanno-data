@@ -411,7 +411,7 @@
     "modified_gmt": "2026-10-23T05:24:17"
   },
   "https://hanno-tourism.jp/news/mvp-odekakepass-2026ws": {
-    "modified_gmt": "2026-10-27T10:25:12"
+    "modified_gmt": "2026-12-10T13:11:36"
   },
   "https://hanno-tourism.jp/news/oh%e5%89%b5%e6%a5%ad%e7%a5%ad%e3%80%80%ef%bc%96th-anniversary%e3%80%8010-10%e5%9c%9f%ef%bd%a511%e6%97%a5%ef%bd%a512%e6%9c%88-%e7%a5%9d%ef%bc%89%e9%96%8b%e5%82%ac%e2%9d%a3": {
     "modified_gmt": "2026-10-09T02:23:38"
@@ -860,9 +860,25 @@
     "etag": "\"6b1a31ed-c0c0\"",
     "last_modified": "Thu, 10 Dec 2026 05:00:29 GMT"
   },
+  "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14736.html": {
+    "etag": "\"6b1a659f-c324\"",
+    "last_modified": "Thu, 10 Dec 2026 08:41:03 GMT"
+  },
   "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/index.html": {
-    "etag": "\"6b1a29b8-c3d1\"",
-    "last_modified": "Thu, 10 Dec 2026 04:25:28 GMT"
+    "etag": "\"6b1a65ad-c4f6\"",
+    "last_modified": "Thu, 10 Dec 2026 08:41:17 GMT"
+  },
+  "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14738.html": {
+    "etag": "\"6b1a65e7-be83\"",
+    "last_modified": "Thu, 10 Dec 2026 08:42:15 GMT"
+  },
+  "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14740.html": {
+    "etag": "\"6b1a665c-bfde\"",
+    "last_modified": "Thu, 10 Dec 2026 08:44:12 GMT"
+  },
+  "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/index.html": {
+    "etag": "\"6b1a666a-b868\"",
+    "last_modified": "Thu, 10 Dec 2026 08:44:26 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/gikaisomuka/giji/kaigijoho/395.html": {
     "etag": "\"6b18fc70-e59c\"",
@@ -1517,8 +1533,8 @@
     "last_modified": "Tue, 13 Oct 2026 00:57:08 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/kikakuka/tihousouseikouikigyousei/sangakukanrenkei/13563.html": {
-    "etag": "\"6b190174-c99a\"",
-    "last_modified": "Wed, 09 Dec 2026 07:21:24 GMT"
+    "etag": "\"6b1b558c-cdb0\"",
+    "last_modified": "Fri, 11 Dec 2026 01:44:44 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/kikakuka/tihousouseikouikigyousei/sangakukanrenkei/14297.html": {
     "etag": "\"6acd8430-c48d\"",

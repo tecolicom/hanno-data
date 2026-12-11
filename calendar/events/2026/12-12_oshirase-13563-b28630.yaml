@@ -1,0 +1,28 @@
+uid: "oshirase-13563-b28630@hanno.city.tecoli.com"
+summary: "ℹ️ 【令和8年度】（下期）はんのう満喫！ムーミンバレーパークおでかけパス（デジタル）"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/kikakuka/tihousouseikouikigyousei/sangakukanrenkei/13563.html"
+dtstart: "2026-12-12"
+dtend: "2026-12-12"
+description: |-
+  🔄 内容更新 (公開日: 2026-10-26 / 前回掲載: 2026-10-30)
+  主な変更: 年末年始（12月31日～1月4日）の期間限定で、ムーミンバレーパーク及びメッツァビレッジでもはんのう満喫クーポンが使用可能になりました。
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  令和8年度下期「はんのう満喫！ムーミンバレーパークおでかけパス（デジタル）」を販売中です。西武鉄道一日乗車券、ムーミンバレーパークワンデーパス、パークまでのバス往復券がセットになった企画乗車券に、市内加盟店（全45店舗）で使える1,000円分の「はんのう満喫！クーポン」が付加されています。クーポン使用者にはムーミンバレーパークオリジナルクリップをプレゼント。令和8年12月31日から令和9年1月4日の期間は、ムーミンバレーパーク及びメッツァビレッジでもクーポンが使用できます。詳細は各社リリース及び購入案内ページをご覧ください。
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/kikakuka/tihousouseikouikigyousei/sangakukanrenkei/13563.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "13563"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/kikakuka/tihousouseikouikigyousei/sangakukanrenkei/13563.html"
+  fetched_at: "2026-12-11T08:49:23.296137Z"
+  content_hash: "sha256-b286305aaaed60de"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-10-26"
+  supersedes: "oshirase-13563-35fa82@hanno.city.tecoli.com"

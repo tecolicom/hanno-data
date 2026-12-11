@@ -1,0 +1,29 @@
+uid: "shicho-blog-14736-ad20d0@hanno.city.tecoli.com"
+summary: "📝 市長：令和8年飯能消防団消防特別点検"
+url: "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14736.html"
+dtstart: "2026-12-11"
+dtend: "2026-12-11"
+description: |-
+  📝 市長ブログ更新 (公開日: 2026-11-28)
+  
+  11月28日（土曜日）、飯能日高消防署屋外訓練場にて、令和8年度飯能消防団消防特別点検が開催され、点検官として出席してまいりました。仕事や家庭を持ちながら、日頃から訓練に励み、いざ災害が発生すれば自らの地域を守るために活動される消防団員の皆さんに、心から敬意と感謝を申し上げます。
+  
+  さて、消防特別点検は、消防団員の規律の保持や士気の高揚を図るとともに、消防活動に必要な知識・技術の確認や消防車両、消防機械器具の管理状況などを点検する大切な行事です。
+  
+  当日は、雨のスタートとなりましたが、多くのご来賓にご臨席いただき挙行されました。団員の気迫ある身動きと表情に点検官として誇りを覚えた次第です。市民の皆さんが安心して暮らせるまちづくりには、消防団の存在と地域の皆さんとの連携が欠かせません。今後も飯能消防団とともに、地域防災力のさらなる向上に取り組んでまいります。
+  
+  写真: https://www.city.hanno.lg.jp/material/images/group/79/081128hannosyouboudansyouboutokubetsutenken.jpg
+  
+  市長ブログ「市政一直線」: https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14736.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-shicho-blog
+  id: "14736"
+  url: "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14736.html"
+  fetched_at: "2026-12-11T08:48:50.851879Z"
+  content_hash: "sha256-ad20d0a59326e993"
+  publish_date: "2026-11-28"

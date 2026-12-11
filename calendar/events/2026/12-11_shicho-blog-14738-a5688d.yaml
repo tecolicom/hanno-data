@@ -1,0 +1,29 @@
+uid: "shicho-blog-14738-a5688d@hanno.city.tecoli.com"
+summary: "📝 市長：博物館特別展"
+url: "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14738.html"
+dtstart: "2026-12-11"
+dtend: "2026-12-11"
+description: |-
+  📝 市長ブログ更新 (公開日: 2026-12-01)
+  
+  12月1日（火曜日）、飯能市立博物館の特別展「学びの友からのふみー飯能の女傑田中かくと荻野吟子・内藤ますー」を訪問しました。
+  
+  今回の展示では、女教院に集った荻野吟子、内藤ますといった女性たちから、田中一誠堂を創業した、田中かくに宛てた手紙を基に、学びの道に心をゆだねた明治初期の女性たちの交流を紹介しています。
+  
+  この日は、近代日本における最初の公許女医となった荻野吟子の生誕地である、熊谷市の小林市長にも訪問いただきました。
+  
+  写真: https://www.city.hanno.lg.jp/material/images/group/79/081201hakubutsukantokubetsuten.jpg
+  
+  市長ブログ「市政一直線」: https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14738.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-shicho-blog
+  id: "14738"
+  url: "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14738.html"
+  fetched_at: "2026-12-11T08:48:59.783471Z"
+  content_hash: "sha256-a5688d965fe4e637"
+  publish_date: "2026-12-01"

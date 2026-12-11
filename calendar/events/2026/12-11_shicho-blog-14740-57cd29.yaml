@@ -1,0 +1,29 @@
+uid: "shicho-blog-14740-57cd29@hanno.city.tecoli.com"
+summary: "📝 市長：ハンナイトカーニバル2026 イルミネーション点灯式"
+url: "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14740.html"
+dtstart: "2026-12-11"
+dtend: "2026-12-11"
+description: |-
+  📝 市長ブログ更新 (公開日: 2026-12-05)
+  
+  12月5日（土曜日）、飯能商工会議所青年部主催のハンナイトカーニバル2026、イルミネーション点灯式に出席いたしました。
+  
+  今回は、飯能市役所がイルミネーション会場となっています。青年部から飯能市の活性化を願い、多くの方に飯能市を訪れていただきたいと申し出をいただきました。
+  
+  イルミネーションは、来年1月10日までの期間、17時～21時頃まで毎日開催予定です。たくさんの方に飯能市に足を運んでいただき、地域の魅力を感じていただきたいと思います。
+  
+  写真: https://www.city.hanno.lg.jp/material/images/group/79/081205hannightcarnival2026illuminationtentoushiki.jpg
+  
+  市長ブログ「市政一直線」: https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14740.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-shicho-blog
+  id: "14740"
+  url: "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14740.html"
+  fetched_at: "2026-12-11T08:48:59.224590Z"
+  content_hash: "sha256-57cd293ad8279279"
+  publish_date: "2026-12-05"
