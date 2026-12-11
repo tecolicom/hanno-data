@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-11T08:50:59.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n📝 Mayor's Blog Update (Published: December 5, 2026)\n\nOn Saturday, December 5, I attended the Hanno Night Carnival 2026 illumination light-up ceremony, organized by the Youth Division of the Hanno Chamber of Commerce and Industry.\n\nThis year, Hanno City Hall is serving as the illumination venue. The Youth Division approached us with a wish to revitalize Hanno City and to welcome many visitors to our community.\n\nThe illuminations are scheduled to run daily from 5 p.m. to around 9 p.m. through January 10. I hope many people will visit Hanno City and experience the charm of our region.\n\nPhoto: https://www.city.hanno.lg.jp/material/images/group/79/081205hannightcarnival2026illuminationtentoushiki.jpg\n\nSource (Japanese): https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14740.html",
+  "end": {
+    "date": "2026-12-12"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2VkazZpb3I4ZHNtbTRyM2Zjc21qMmQxbjZnbzJxZDluY2RpMzRlYTBkMWdtc3JqZjVwaG1pdDNwNXBxNmFvcmZkaGtpc29yZmRrIGI2ZjM2ZTE5NzUxYzA1Y2NlOTlmYTAwODI4ZTQyOWY0MGY2ZGIxMDBlMmRiZTQ0MmJjMjYyMmEyNWRhOTczMTZAZw",
+  "iCalUID": "shicho-blog-14740-57cd29@hanno.city.tecoli.com",
+  "id": "_edk6ior8dsmm4r3fcsmj2d1n6go2qd9ncdi34ea0d1gmsrjf5phmit3p5pq6aorfdhkisorfdk",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14740.html"
+  },
+  "start": {
+    "date": "2026-12-11"
+  },
+  "status": "confirmed",
+  "summary": "📝 Mayor: Hanno Night Carnival 2026 Illumination Light-Up Ceremony",
+  "updated": "2026-12-11T08:50:59.600Z"
+}

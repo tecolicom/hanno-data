@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-11T08:50:57.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n📝 Mayor's Blog Update (Published: November 28, 2026)\n\nOn Saturday, November 28, 2026 (Reiwa 8), the 2026 Hanno Fire Brigade Special Inspection was held at the outdoor training grounds of the Hanno-Hidaka Fire Station. I attended as the inspecting official.\n\nI offer heartfelt respect and gratitude to all fire brigade members who, while balancing work and family, train diligently every day and stand ready to protect their communities when disaster strikes.\n\nThe fire brigade special inspection is an important event that maintains discipline and morale among members, while also verifying the knowledge and skills needed for firefighting operations and checking the condition of fire vehicles and equipment.\n\nAlthough the day began with rain, the inspection proceeded with many distinguished guests in attendance. I felt proud watching the brigade members' sharp movements and focused expressions. Creating a town where residents can live with peace of mind requires both the fire brigade and strong cooperation with the community. Going forward, I will continue working together with the Hanno Fire Brigade to further strengthen our local disaster prevention capabilities.\n\nPhoto: https://www.city.hanno.lg.jp/material/images/group/79/081128hannosyouboudansyouboutokubetsutenken.jpg\n\nSource (Japanese): https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14736.html",
+  "end": {
+    "date": "2026-12-12"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2VkazZpb3I4ZHNtbTRyM2Zjc21qMmQxbjZjcjJxb2I0NjhvNjhjMjBkMWdtc3JqZjVwaG1pdDNwNXBxNmFvcmZkaGtpc29yZmRrIGI2ZjM2ZTE5NzUxYzA1Y2NlOTlmYTAwODI4ZTQyOWY0MGY2ZGIxMDBlMmRiZTQ0MmJjMjYyMmEyNWRhOTczMTZAZw",
+  "iCalUID": "shicho-blog-14736-ad20d0@hanno.city.tecoli.com",
+  "id": "_edk6ior8dsmm4r3fcsmj2d1n6cr2qob468o68c20d1gmsrjf5phmit3p5pq6aorfdhkisorfdk",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202611/14736.html"
+  },
+  "start": {
+    "date": "2026-12-11"
+  },
+  "status": "confirmed",
+  "summary": "📝 Mayor: 2026 Hanno Fire Brigade Special Inspection",
+  "updated": "2026-12-11T08:50:58.054Z"
+}

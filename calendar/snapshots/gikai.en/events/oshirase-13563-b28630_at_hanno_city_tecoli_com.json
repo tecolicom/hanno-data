@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-11T08:51:00.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🔄 Content Update (Published: October 26, 2026 / Previous: October 30, 2026)\nMain Change: From December 31 to January 4, Hanno Satisfaction coupons are now accepted at Moomin Valley Park and Metsä Village.\n\nHanno Satisfaction! Moomin Valley Park Outing Pass (Digital) for the second half of fiscal year 2026 is now on sale. This planned ticket package includes a Seibu Railway one-day pass, a Moomin Valley Park one-day pass, and round-trip bus tickets to the park. It comes with 1,000 yen worth of Hanno Satisfaction! coupons that you can use at 45 participating shops throughout the city. Coupon users receive an original Moomin Valley Park clip as a gift. From December 31, 2026 to January 4, 2027, the coupons can also be used at Moomin Valley Park and Metsä Village. For details, see the press releases and purchase information from each company.\n\nSource (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/kikakuka/tihousouseikouikigyousei/sangakukanrenkei/13563.html",
+  "end": {
+    "date": "2026-12-13"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Y3FqY2NwZGM4cDNnZGhqNjEwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiNmYzNmUxOTc1MWMwNWNjZTk5ZmEwMDgyOGU0MjlmNDBmNmRiMTAwZTJkYmU0NDJiYzI2MjJhMjVkYTk3MzE2QGc",
+  "iCalUID": "oshirase-13563-b28630@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6cqjccpdc8p3gdhj6106gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/kikakuka/tihousouseikouikigyousei/sangakukanrenkei/13563.html"
+  },
+  "start": {
+    "date": "2026-12-12"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ Hanno Satisfaction! Moomin Valley Park Outing Pass (Digital) — Fiscal Year 2026 Second Half (October–March)",
+  "updated": "2026-12-11T08:51:00.385Z"
+}

@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-11T08:50:56.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🔄 Content Update (Published: December 10, 2026 / Previous: October 26, 2026)\n\nThe Enjoy Hanno! Moomin Valley Park digital pass is now on sale. The package includes:\n• All-day pass for Seibu Railway lines (except the Tamagawa Line)\n• Round-trip bus ticket between Hanno Station North Exit and Metsa\n• Moomin Valley Park 1-Day Pass\n• Enjoy Hanno! Coupon worth 1,000 yen (usable at participating shops in Hanno City)\n• Moomin Valley Park original clip\n\nDuring the year-end and New Year period from December 31, 2026 (Thursday) through January 4, 2027 (Monday), Moomin Valley Park and Metsa Village will be added as coupon partner shops and clip exchange locations. Other participating shops may be closed during this holiday period, so please confirm in advance.\n\nMore information: https://hanno-tourism.jp/news/mvp-odekakepass-2026ws",
+  "end": {
+    "date": "2026-12-11"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2Vobm5hc2o5ZWRtaXFyajVldHBpcWRoaTZzcjJxYzFtNnRpMzRjaTBkMWdtc3JqZjVwaG1pdDNwNXBxNmFvcmZkaGtpc29yZmRrIGQ5MTkzY2Y1ZjY0NGFiNDFhMjhlMjI2OGE5OGFiYzVhYTQyNmJkMmQ1NzcxNTI4MzQyNDRhZDY5YTMxZjVhNjhAZw",
+  "iCalUID": "tourism-news-6276-067d22@hanno.city.tecoli.com",
+  "id": "_ehnnasj9edmiqrj5etpiqdhi6sr2qc1m6ti34ci0d1gmsrjf5phmit3p5pq6aorfdhkisorfdk",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能カレンダー（EN）",
+    "email": "d9193cf5f644ab41a28e2268a98abc5aa426bd2d577152834244ad69a31f5a68@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "hanno-tourism.jp",
+    "url": "https://hanno-tourism.jp/news/mvp-odekakepass-2026ws"
+  },
+  "start": {
+    "date": "2026-12-10"
+  },
+  "status": "confirmed",
+  "summary": "📢 Enjoy Hanno! Moomin Valley Park Outing Pass (Digital)",
+  "updated": "2026-12-11T08:50:57.327Z"
+}
