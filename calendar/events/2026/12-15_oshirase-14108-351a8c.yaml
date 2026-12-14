@@ -1,0 +1,42 @@
+uid: "oshirase-14108-351a8c@hanno.city.tecoli.com"
+summary: "ℹ️ 南高麗福祉センター及び原市場福祉センターの令和9年度以降の開館について"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/chiikifukushika/tiikifukushi/14108.html"
+dtstart: "2026-12-15"
+dtend: "2026-12-15"
+description: |-
+  🔄 内容更新 (公開日: 2026-12-14 / 前回掲載: 2026-09-12)
+  主な変更: 令和9年度以降も令和8年度と同程度の開館日数で運営することが決定されました。
+  
+  利用者の皆様には、長らくご心配をおかけしておりました令和9年度以降の両福祉センターの運営につきまして、地域の皆様との対話を重ねさせていただいた結果、令和8年度と同程度の開館日数とさせていただくこととなりましたのでお知らせいたします。
+  
+  今後も、福祉センターを快適にご利用いただけるよう施設の維持管理に努めてまいりますので何卒ご理解・ご協力をお願い申し上げます。
+  
+  ## 令和9年度開館日カレンダー
+  
+  令和9年度開館日カレンダー（南高麗福祉センター）(PDFファイル:196.7KB)
+  
+  令和9年度開館日カレンダー（原市場福祉センター）(PDFファイル:200.2KB)
+  
+  ・上記のほか、臨時休館する場合があります。
+  
+  ・各施設の詳細は以下のページよりご覧いただけます。
+  
+  南高麗福祉センター施設案内
+  
+  原市場福祉センター施設案内
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/chiikifukushika/tiikifukushi/14108.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "14108"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/chiikifukushika/tiikifukushi/14108.html"
+  fetched_at: "2026-12-14T07:19:57.106760Z"
+  content_hash: "sha256-351a8c31d3458cfc"
+  summary_method: "full"
+  publish_date: "2026-12-14"
+  supersedes: "oshirase-14108-6cc5c9@hanno.city.tecoli.com"
