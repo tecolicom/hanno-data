@@ -40,3 +40,35 @@ source:
   summary_method: "full"
   publish_date: "2026-12-14"
   supersedes: "oshirase-14108-6cc5c9@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Minamikorai and Haraichiba Welfare Centers: Operating schedule for fiscal year 2027 and beyond"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content Update (Published: December 14, 2026 / Previously posted: September 12, 2026)
+      Main change: From fiscal year 2027 onwards, both welfare centers will operate with the same number of open days as fiscal year 2026.
+      
+      We are pleased to inform users that following ongoing dialogue with community members regarding the operation of both welfare centers from fiscal year 2027 onwards, we have decided to maintain the same number of open days as fiscal year 2026. We appreciate your patience during this period of uncertainty.
+      
+      Moving forward, we will continue to maintain and manage the facilities so that you can use the welfare centers comfortably. We sincerely appreciate your understanding and cooperation.
+      
+      【Fiscal Year 2027 Operating Calendar】
+      
+      Fiscal Year 2027 Operating Calendar (Minamikorui Welfare Center) [PDF file: 196.7 KB]
+      
+      Fiscal Year 2027 Operating Calendar (Haraichiba Welfare Center) [PDF file: 200.2 KB]
+      
+      • There may be temporary closures in addition to the dates listed above.
+      
+      • Details about each facility are available on the following pages:
+      
+      Minamikorui Welfare Center - Facility Information
+      
+      Haraichiba Welfare Center - Facility Information
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/chiikifukushika/tiikifukushi/14108.html
+    translation_hash: "sha256-fe742e76e027f5e9"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-14T07:21:17.651811Z"
+    format_version: 3
