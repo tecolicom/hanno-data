@@ -37,3 +37,31 @@ source:
   content_hash: "sha256-af8a5efd56f971f9"
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-11"
+translations:
+  en:
+    summary: "ℹ️ Hanno Nordic Light illumination event featuring Moomin characters and himmeli (Finnish traditional craft) opening December 12, 2026"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 New posting (Published: December 11, 2026)
+      
+      Hanno Nordic Light is an illumination event themed around Moomin characters and himmeli, a traditional Finnish craft.
+      
+      【Period】
+      December 12, 2026 (Saturday) – February 23, 2027 (Tuesday)
+      ※ Hanno City Hall illuminations: December 5, 2026 (Saturday) – January 10, 2027 (Sunday)
+      
+      【Locations and displays】
+      Hanno Ginza Shopping Street: Art lights featuring 10 Moomin characters, illuminations inspired by himmeli designs
+      
+      Hanno Station: Exhibition of himmeli works by artist Kaori Emori, himmeli displays created by the Hanno Chamber of Commerce and Industry (Free passage area)
+      
+      Hanno City Hall (connector hallway, Branch Building): Illuminations with himmeli motifs
+      
+      The event coordinates with Christmas events at Moomin Valley Park and Metsä Village, lighting up the entire town of Hanno in warm Nordic light.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/kikakuka/tihousouseikouikigyousei/20260119/14726.html
+    translation_hash: "sha256-1b7bb6edf10d484d"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-16T08:20:35.783176Z"
+    format_version: 3
