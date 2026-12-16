@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-16T08:20:47.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n📝 Mayor's Blog Update (Published: December 13, 2026)\n\nOn Sunday, December 13, I was invited to and attended the New Soba Festival hosted by Inoue-Yamanokokai.\n\nPhoto: https://www.city.hanno.lg.jp/material/images/group/79/081213inoueyamanokokaisamashinsobamatsuri.jpg\n\nSource (Japanese): https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14750.html",
+  "end": {
+    "date": "2026-12-18"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2VkazZpb3I4ZHNtbTRyM2Zjc21qMmQxbjZrbzJxZTFuNzRxajhwaTBkMWdtc3JqZjVwaG1pdDNwNXBxNmFvcmZkaGtpc29yZmRrIGI2ZjM2ZTE5NzUxYzA1Y2NlOTlmYTAwODI4ZTQyOWY0MGY2ZGIxMDBlMmRiZTQ0MmJjMjYyMmEyNWRhOTczMTZAZw",
+  "iCalUID": "shicho-blog-14750-87954f@hanno.city.tecoli.com",
+  "id": "_edk6ior8dsmm4r3fcsmj2d1n6ko2qe1n74qj8pi0d1gmsrjf5phmit3p5pq6aorfdhkisorfdk",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14750.html"
+  },
+  "start": {
+    "date": "2026-12-17"
+  },
+  "status": "confirmed",
+  "summary": "📝 Mayor: Inoue-Yamanokokai Hosts New Soba Festival",
+  "updated": "2026-12-16T08:20:47.370Z"
+}
