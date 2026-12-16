@@ -1,0 +1,39 @@
+uid: "oshirase-14726-af8a5e@hanno.city.tecoli.com"
+summary: "ℹ️ ムーミンやフィンランドの伝統工芸品ヒンメリをテーマにした企画「はんのうノルディックライト」を開催します！"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/kikakuka/tihousouseikouikigyousei/20260119/14726.html"
+dtstart: "2026-12-17"
+dtend: "2026-12-17"
+description: |-
+  🆕 新着掲載 (公開日: 2026-12-11)
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  ムーミンやフィンランドの伝統工芸品「ヒンメリ」をテーマにしたイルミネーション企画「はんのうノルディックライト」を開催します。
+  
+  【実施期間】
+  令和8年12月12日（土曜日）～令和9年2月23日（火曜日）
+  ※飯能市役所のイルミネーションは令和8年12月5日（土曜日）～令和9年1月10日（日曜日）
+  
+  【実施場所・内容】
+  飯能銀座商店街：ムーミンキャラクター10種類のアートライト、ヒンメリをモチーフとしたイルミネーション
+  
+  飯能駅：ヒンメリ作家kaori emori氏による作品展示、飯能青年会議所制作のヒンメリ等の展示（自由通路）
+  
+  飯能市役所（本庁舎別館渡り廊下）：ヒンメリをモチーフとしたイルミネーション
+  
+  ムーミンバレーパーク及びメッツァビレッジで開催されるクリスマスイベントと連動し、飯能のまち全体を北欧のあたたかな光で彩ります。
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/kikakuka/tihousouseikouikigyousei/20260119/14726.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "14726"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/kikakuka/tihousouseikouikigyousei/20260119/14726.html"
+  fetched_at: "2026-12-16T08:18:57.792383Z"
+  content_hash: "sha256-af8a5efd56f971f9"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-11"
