@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-18T21:33:37.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\nWe will be closed during the year-end and new year period as follows.\n\nWe apologize for any inconvenience during this closure. We appreciate your understanding.\n\nNormal operations will resume on Tuesday, January 5, 2027 (Reiwa 9).\n\nWe look forward to serving you again in the new year.\n\nYear-End and New Year Closure\n\nTuesday, December 29, 2026 (Reiwa 8) – Monday, January 4, 2027 (Reiwa 9)\n\nSource (Japanese): https://www.hanno-cci.or.jp/xo_event/xo_event-2915/",
+  "end": {
+    "date": "2026-12-19"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2NkaG1pYmI1ZXBpbXN0MWQ2OHNqMmQ5ZDYwcm1hZTFsNnAwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiOTMyNjEzZWUxMWIzYjE2NjU3Yjk4NmE3ZWMxYmQ4MmFkN2MzODVjMzBkZTc1YTJkYjU4MzRiYTFhMjk3ZTMyQGc",
+  "iCalUID": "cci-event-2915-07e856@hanno.city.tecoli.com",
+  "id": "_cdhmibb5epimst1d68sj2d9d60rmae1l6p06gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "location": "飯能商工会議所",
+  "organizer": {
+    "displayName": "商工会議所からのお知らせ（EN）",
+    "email": "b932613ee11b3b16657b986a7ec1bd82ad7c385c30de75a2db5834ba1a297e32@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.hanno-cci.or.jp",
+    "url": "https://www.hanno-cci.or.jp/xo_event/xo_event-2915/"
+  },
+  "start": {
+    "date": "2026-12-18"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ Year-End and New Year Closure Notice (Dec 29 – Jan 4)",
+  "updated": "2026-12-18T21:33:37.905Z"
+}

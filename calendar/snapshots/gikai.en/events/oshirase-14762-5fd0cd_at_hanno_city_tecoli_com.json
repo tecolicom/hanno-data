@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-18T21:33:42.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🆕 New (Posted: December 18, 2026)\n\nHeavy snow is expected in Saitama Prefecture from December 20 (Sunday) through December 21 (Monday), Reiwa 8. Be alert and prepared for traffic disruptions from snow accumulation and icy road surfaces. Watch out for snow buildup on power lines, electrical wires, and trees.\n\n【Weather Information】\nCheck the latest snow conditions and forecasts on the Japan Meteorological Agency website under \"Saitama Prefecture Weather Information on Heavy Snow.\" Monitor TV, radio, and websites for updates and prepare in advance.\n\n【Public Transportation】\nCheck the operating status of Seibu Railway, Seibu Bus, JR East, Kokusai Kogyo Bus, and Eagle Bus on each operator's website.\n\n【Caution During Road Icing】\nThe following areas are especially slippery: crosswalk stripes, sidewalks near vehicle entrances, bus stops, slopes, stone tile surfaces, areas above manhole covers, exposed bridge sections with strong winds, and tunnel entrances and exits.\n\nWhen driving, brake early, drive at a reduced speed, and avoid sudden acceleration, sudden braking, sudden speed changes, or sharp steering. Slow down well before curves, and check your studless tire tread.\n\nWhen walking, take small steps and move slowly. Wear shoes with good traction and uneven soles. Hold hands with children while walking.\n\nSource (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/somubu/bosaikikikanri/bosai/14762.html",
+  "end": {
+    "date": "2026-12-20"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Z3JqY2NoZDZsajY4YzMzY2gwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiNmYzNmUxOTc1MWMwNWNjZTk5ZmEwMDgyOGU0MjlmNDBmNmRiMTAwZTJkYmU0NDJiYzI2MjJhMjVkYTk3MzE2QGc",
+  "iCalUID": "oshirase-14762-5fd0cd@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6grjcchd6lj68c33ch06gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/somubu/bosaikikikanri/bosai/14762.html"
+  },
+  "start": {
+    "date": "2026-12-19"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ Heavy snow expected December 20–21, 2026 (Reiwa 8) in Saitama Prefecture",
+  "updated": "2026-12-18T21:33:42.696Z"
+}

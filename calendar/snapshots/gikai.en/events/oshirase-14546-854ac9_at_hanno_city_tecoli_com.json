@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-18T21:33:39.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🔄 Updated (Published: December 18, 2026 / Previous update: December 5, 2026)\n\nNote: The previous summary stated that all offline features had resumed. This update clarifies that several services are currently offline again due to ongoing security measures.\n\nTo protect against a PHP security vulnerability, Hanno City has temporarily stopped several website features while applying security updates.\n\n【Services Currently Offline】\n• Inquiry form\n• RSS feed\n• Procedure guide (Tetuzuki Navi)\n• Page ID search\n• Event calendar and event search\n\n【Timeline for Restoration】\nThe restart date has not yet been determined. Services will be brought back online in stages as security measures are completed.\n\nSince the inquiry form is offline, please contact the relevant department directly by phone for questions about specific website articles. We apologize for the inconvenience. This is an important security measure to ensure your safe use of our website. We appreciate your understanding and cooperation. We will notify you as soon as services are restored.\n\nSource (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14546.html",
+  "end": {
+    "date": "2026-12-20"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Z3FqOGRoZDcwcWo4b2IzNzUwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiNmYzNmUxOTc1MWMwNWNjZTk5ZmEwMDgyOGU0MjlmNDBmNmRiMTAwZTJkYmU0NDJiYzI2MjJhMjVkYTk3MzE2QGc",
+  "iCalUID": "oshirase-14546-854ac9@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6gqj8dhd70qj8ob37506gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14546.html"
+  },
+  "start": {
+    "date": "2026-12-19"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ Hanno City Website: Some Features Temporarily Offline Due to PHP Security Update",
+  "updated": "2026-12-18T21:33:40.345Z"
+}

@@ -3,7 +3,7 @@
   "creator": {
     "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
   },
-  "description": "🕒 13:20–15:20\n\nAutomated translation (refer to source for accuracy)\n\nVenue: Hanno Civic Hall\n\nLocation: Main Hall\n\nOrganizer: Mori no Jiyū Gakuen (Forest of Freedom Academy)",
+  "description": "🕒 13:20–15:20\n\nAutomated translation (refer to source for accuracy)\n\nVenue: Hanno Civic Hall, Grand Hall\nOrganizer: Mori no Jiyū Gakuen (Freedom Forest Academy)",
   "end": {
     "date": "2026-02-01"
   },
@@ -30,6 +30,6 @@
     "date": "2026-01-31"
   },
   "status": "confirmed",
-  "summary": "Three-Part Joint Presentation",
-  "updated": "2026-12-01T08:19:45.513Z"
+  "summary": "Chinese Dance Club, Folk Dance Club, and Regional Arts Club Joint Performance",
+  "updated": "2026-12-18T21:33:32.904Z"
 }

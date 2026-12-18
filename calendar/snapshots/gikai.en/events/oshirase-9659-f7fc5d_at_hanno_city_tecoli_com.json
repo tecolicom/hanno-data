@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-18T21:33:43.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🆕 New (Posted: December 18, 2026)\n\nTo keep Hanno City clean, we ask for your help picking up litter and cutting grass along local roads, rivers, parks, and other public spaces. Please participate at a time that works for you, for however long you're comfortable (roughly up to 1.5 hours).\n\n【Scheduled Unified Cleanup Days】\nMay 16, 2027 (Sunday, Reiwa 9)\nNovember 28, 2027 (Sunday, Reiwa 9)\n\n【How to Dispose of Collected Items】\n• Illegally dumped trash and weeds collected during Citizens' Cleanup Day can be brought to the Clean Center (sorting required)\n• Household garbage and soil are not accepted\n• You can also sort items by the regular rules and place them in community collection bins\n• For cleanup dates outside the unified days, large or oversized items, or waste the city does not normally handle, please call the Clean Center in advance at 973-1010 to discuss\n\nSource (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/kankyomidorimizuka/9659.html",
+  "end": {
+    "date": "2026-12-20"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOXA2b3FqaWJiNjZ0ajY2ZGI0ODFrNjJyamVkc242NnFia2Y0bjc4cGIzZHRtNmliajNkdG1nIGI2ZjM2ZTE5NzUxYzA1Y2NlOTlmYTAwODI4ZTQyOWY0MGY2ZGIxMDBlMmRiZTQ0MmJjMjYyMmEyNWRhOTczMTZAZw",
+  "iCalUID": "oshirase-9659-f7fc5d@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9p6oqjibb66tj66db481k62rjedsn66qbkf4n78pb3dtm6ibj3dtmg",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/kankyomidorimizuka/9659.html"
+  },
+  "start": {
+    "date": "2026-12-19"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ We ask for your cooperation in the Citizens' Cleanup Day",
+  "updated": "2026-12-18T21:33:43.374Z"
+}

@@ -1,0 +1,35 @@
+{
+  "created": "2026-12-18T21:32:16.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "年末年始につきまして、下記の通り休業させていただきます。\n\n休業期間中は、ご不便をおかけしますが、何卒ご理解いただきますようお願いいたします。\n\n新年は、1月5日（火）より通常どおり業務を行います。\n\n来年も引き続き、皆様のご利用をお待ち申し上げます。\n\n年末年始休業\n\n2026（令和8）年12月29日（火）～ 2027（令和9）年1月4日（月）\n\nhttps://www.hanno-cci.or.jp/xo_event/xo_event-2915/",
+  "end": {
+    "date": "2026-12-19"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2NkaG1pYmI1ZXBpbXN0MWQ2OHNqMmQ5ZDYwcm1hZTFsNnAwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiMGE1NmM4ZTFmNTI0NmNkYTQxZTJmZGIzYzQ0OWIyMGM1MGJiMzY1YWFjOTIzMzNhNGE5MjkwYTIxZTdlZGNmQGc",
+  "iCalUID": "cci-event-2915-07e856@hanno.city.tecoli.com",
+  "id": "_cdhmibb5epimst1d68sj2d9d60rmae1l6p06gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "location": "飯能商工会議所",
+  "organizer": {
+    "displayName": "商工会議所からのお知らせ",
+    "email": "b0a56c8e1f5246cda41e2fdb3c449b20c50bb365aac92333a4a9290a21e7edcf@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.hanno-cci.or.jp",
+    "url": "https://www.hanno-cci.or.jp/xo_event/xo_event-2915/"
+  },
+  "start": {
+    "date": "2026-12-18"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ 年末年始休業のご案内（12/29～1/4）",
+  "updated": "2026-12-18T21:32:16.542Z"
+}
