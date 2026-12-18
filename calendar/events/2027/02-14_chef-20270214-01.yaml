@@ -1,0 +1,20 @@
+uid: "chef-20270214-01@hanno.city.tecoli.com"
+summary: "Sai"
+location: "日替わりシェフレストラン"
+url: "https://www.hanno-cci.or.jp/manage/founded/#02"
+dtstart: "2027-02-14"
+dtend: "2027-02-14"
+description: |-
+  きまぐれおばんざい定食
+  
+  https://www.hanno-cci.or.jp/manage/founded/#02
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: hanno-cci-chef
+  id: "20270214-01"
+  url: "https://www.hanno-cci.or.jp/manage/founded/#02"
+  content_hash: "sha256-06be9f122a2f4699"

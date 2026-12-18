@@ -1,0 +1,40 @@
+uid: "oshirase-14546-854ac9@hanno.city.tecoli.com"
+summary: "ℹ️ PHPの脆弱性に伴うホームページの一部機能の停止について"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14546.html"
+dtstart: "2026-12-19"
+dtend: "2026-12-19"
+description: |-
+  🔄 内容更新 (公開日: 2026-12-18 / 前回掲載: 2026-12-05)
+  主な変更: 前回の要約では「停止していた機能がすべて再開した」と記載されていましたが、今回の本文では「現在、市ホームページの一部機能が停止している」と状況が逆転しており、問い合わせフォーム、RSSフィード機能、手続ナビなど複数のサービスが新たに停止中です。
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  PHPの脆弱性への安全対策（修正プログラムの適用）のため、飯能市ホームページの一部機能を現在停止しています。
+  
+  【停止中のサービス】
+  ・問い合わせフォーム
+  ・RSSフィード機能
+  ・手続ナビ
+  ・ページID検索
+  ・イベントカレンダー、イベント検索
+  
+  【停止期間】
+  再開時期は未定ですが、安全対策の実施後、順次再開予定です。
+  
+  お問い合わせフォームが停止しているため、ホームページ各記事へのお問い合わせは直接各担当課へ電話でお願いしています。ご不便をおかけしますが、安全なサービス利用のための重要な対策ですので、ご理解とご協力をお願いします。復旧次第、早急にお知らせします。
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14546.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "14546"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14546.html"
+  fetched_at: "2026-12-18T21:30:37.521000Z"
+  content_hash: "sha256-854ac90e07ec68da"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-18"
+  supersedes: "oshirase-14546-955e81@hanno.city.tecoli.com"

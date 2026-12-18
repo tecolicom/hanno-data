@@ -1,0 +1,32 @@
+uid: "oshirase-14706-6963ea@hanno.city.tecoli.com"
+summary: "ℹ️ 公立施設等のあり方に関する基本方針（素案）を作成しました"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/iryo/14706.html"
+dtstart: "2026-12-19"
+dtend: "2026-12-19"
+description: |-
+  🆕 新着掲載 (公開日: 2026-12-18)
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  本市の公立医療施設のあり方について、基本方針（素案）を作成しました。
+  
+  山間地域における人口減少や高齢化に対応し、持続可能で効率的な医療・介護提供体制の構築を目指すものです。通院手段の確保、在宅療養支援、慢性疾患対応、医療・介護連携などが課題となる一方、医療・介護人材の確保困難、物価・人件費高騰、施設老朽化など経営環境も厳しさが増しています。
+  
+  今後、本方針（素案）についてパブリックコメントを実施し、市民の皆さまからご意見を伺う予定です。パブリックコメントの実施時期や提出方法については、決まり次第お知らせします。
+  
+  基本方針（素案）および概要版は、本市公式サイトでご覧いただけます。
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/iryo/14706.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "14706"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/iryo/14706.html"
+  fetched_at: "2026-12-18T21:30:44.383823Z"
+  content_hash: "sha256-6963ea83c4d4c1b1"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-18"

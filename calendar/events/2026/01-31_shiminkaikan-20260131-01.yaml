@@ -1,5 +1,5 @@
 uid: "shiminkaikan-20260131-01@hanno.city.tecoli.com"
-summary: "三部合同発表会"
+summary: "中国舞踊部・民族舞踊部・郷土芸能部・三部合同発表会"
 location: "飯能市民会館 大ホール"
 url: "https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminkaikan/5889.html"
 dtstart: "2026-01-31T13:20:00+09:00"
@@ -19,20 +19,5 @@ source:
   type: city-hanno-shiminkaikan
   id: "20260131-01"
   url: "https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminkaikan/5889.html"
-  fetched_at: "2026-12-01T08:15:55.977092Z"
-  content_hash: "sha256-f3527c7102134998"
-translations:
-  en:
-    summary: "Three-Part Joint Presentation"
-    description: |-
-      Automated translation (refer to source for accuracy)
-      
-      Venue: Hanno Civic Hall
-      
-      Location: Main Hall
-      
-      Organizer: Mori no Jiyū Gakuen (Forest of Freedom Academy)
-    translation_hash: "sha256-946e9b4723855714"
-    model: "claude-haiku-4-5"
-    translated_at: "2026-12-01T08:18:59.848435Z"
-    format_version: 3
+  fetched_at: "2026-12-18T21:30:06.530782Z"
+  content_hash: "sha256-9c83ac3d7085d78c"

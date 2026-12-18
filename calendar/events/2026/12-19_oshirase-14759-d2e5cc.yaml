@@ -1,0 +1,34 @@
+uid: "oshirase-14759-d2e5cc@hanno.city.tecoli.com"
+summary: "ℹ️ 入間市総合クリーンセンターの設備故障に伴う可燃ごみの受入れについて（お知らせ）"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/cleancenter/14759.html"
+dtstart: "2026-12-19"
+dtend: "2026-12-19"
+description: |-
+  🆕 新着掲載 (公開日: 2026-12-16)
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  入間市総合クリーンセンターの設備故障により、入間市の可燃ごみの一部を飯能市クリーンセンターで受け入れます。
+  
+  ■受入れ期間：令和8年12月16日（水曜日）～令和9年1月29日（金曜日）予定
+  
+  ■受入れ予定量：20トン/日
+  
+  ■飯能市民への影響：ありません。ごみの減量・リサイクル・分別の徹底をお願いいたします。
+  
+  ■入間市民の方へ：飯能市クリーンセンターへのごみの直接搬入はできません。ごみの収集方法や詳細は入間市のホームページをご確認ください。
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/cleancenter/14759.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "14759"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/cleancenter/14759.html"
+  fetched_at: "2026-12-18T21:30:48.060301Z"
+  content_hash: "sha256-d2e5cc642a2b7c25"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-16"

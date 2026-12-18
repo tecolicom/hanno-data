@@ -1,0 +1,36 @@
+uid: "oshirase-9659-f7fc5d@hanno.city.tecoli.com"
+summary: "ℹ️ 市民清掃デーへの協力をお願いします"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/kankyomidorimizuka/9659.html"
+dtstart: "2026-12-19"
+dtend: "2026-12-19"
+description: |-
+  🆕 新着掲載 (公開日: 2026-12-18)
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  きれいな飯能市を維持するため、地域の道路や河川、公園などのごみ拾いや草刈りへの協力をお願いします。都合の良い日にご負担にならない範囲（～1時間半程度）で実施してください。
+  
+  【統一実施日（予定）】
+  令和9年5月16日（日曜日）
+  令和9年11月28日（日曜日）
+  
+  【ごみの処分方法】
+  ・市民清掃デーで集めた不法投棄ごみや雑草はクリーンセンターへ搬入可能です（分別必須）
+  ・家庭ごみや土砂は受け付けません
+  ・通常の分別ルールでごみ集積所に出すこともできます
+  ・統一実施日以外の搬入、大量・大きなごみ、市で通常取り扱わないごみの場合は事前にクリーンセンター（973-1010）へ電話でご相談ください
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/kankyomidorimizuka/9659.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "9659"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/kankyomidorimizuka/9659.html"
+  fetched_at: "2026-12-18T21:30:41.036952Z"
+  content_hash: "sha256-f7fc5db2e89c94cf"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-18"

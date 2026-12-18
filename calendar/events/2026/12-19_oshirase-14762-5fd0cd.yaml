@@ -1,0 +1,39 @@
+uid: "oshirase-14762-5fd0cd@hanno.city.tecoli.com"
+summary: "ℹ️ 令和8年12月20日(日曜日)から21日(月曜日)にかけての大雪について"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/somubu/bosaikikikanri/bosai/14762.html"
+dtstart: "2026-12-19"
+dtend: "2026-12-19"
+description: |-
+  🆕 新着掲載 (公開日: 2026-12-18)
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  令和8年12月20日（日曜日）から21日（月曜日）にかけて、埼玉県では大雪となるところがある見込みです。積雪や路面凍結による交通障害に注意・警戒してください。架線、電線、樹木への着雪にも注意が必要です。
+  
+  【気象情報】
+  最新の雪の状況と予想は気象庁ホームページ「大雪に関する埼玉県気象情報」で確認できます。テレビやラジオ、ホームページで最新情報を確認し、事前の準備を行いましょう。
+  
+  【公共交通機関】
+  西武鉄道、西武バス、JR東日本、国際興業バス、イーグルバスの運行状況は、各交通機関のホームページで確認してください。
+  
+  【路面凍結時の注意】
+  横断歩道の白線、車の出入りのある歩道、バス乗場、坂道、石のタイルやマンホール上、風通しのよい橋上や陸橋、トンネル出入口付近は特に滑りやすいです。
+  
+  車運転時は、早めのブレーキ、控えめなスピード、急発進・急ブレーキ・急加速・急ハンドルの回避が必要です。カーブ前に十分減速し、スタッドレスタイヤの摩耗確認も忘れずに。
+  
+  道路歩行時は、小さな歩幅でゆっくり、凹凸のしっかりした滑りにくい靴を選び、子どもと歩くときは手をつなぎましょう。
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/somubu/bosaikikikanri/bosai/14762.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "14762"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/somubu/bosaikikikanri/bosai/14762.html"
+  fetched_at: "2026-12-18T21:30:26.360059Z"
+  content_hash: "sha256-5fd0cd322fdd43c1"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-18"

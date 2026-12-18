@@ -1,0 +1,32 @@
+uid: "cci-event-2915-07e856@hanno.city.tecoli.com"
+summary: "ℹ️ 年末年始休業のご案内（12/29～1/4）"
+location: "飯能商工会議所"
+url: "https://www.hanno-cci.or.jp/xo_event/xo_event-2915/"
+dtstart: "2026-12-18"
+dtend: "2026-12-18"
+description: |-
+  年末年始につきまして、下記の通り休業させていただきます。
+  
+  休業期間中は、ご不便をおかけしますが、何卒ご理解いただきますようお願いいたします。
+  
+  新年は、1月5日（火）より通常どおり業務を行います。
+  
+  来年も引き続き、皆様のご利用をお待ち申し上げます。
+  
+  年末年始休業
+  
+  2026（令和8）年12月29日（火）～ 2027（令和9）年1月4日（月）
+  
+  https://www.hanno-cci.or.jp/xo_event/xo_event-2915/
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: hanno-cci-event
+  id: "2915"
+  url: "https://www.hanno-cci.or.jp/xo_event/xo_event-2915/"
+  category: "お知らせ"
+  summary_method: "full"
+  content_hash: "sha256-07e856b354fe2ee4"

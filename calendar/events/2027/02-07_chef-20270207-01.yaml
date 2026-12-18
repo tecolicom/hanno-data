@@ -1,0 +1,20 @@
+uid: "chef-20270207-01@hanno.city.tecoli.com"
+summary: "ひだまりcafeほわっと"
+location: "日替わりシェフレストラン"
+url: "https://www.hanno-cci.or.jp/manage/founded/#02"
+dtstart: "2027-02-07"
+dtend: "2027-02-07"
+description: |-
+  （認知症カフェ）
+  
+  https://www.hanno-cci.or.jp/manage/founded/#02
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: hanno-cci-chef
+  id: "20270207-01"
+  url: "https://www.hanno-cci.or.jp/manage/founded/#02"
+  content_hash: "sha256-ab4f0d814c09d1d5"

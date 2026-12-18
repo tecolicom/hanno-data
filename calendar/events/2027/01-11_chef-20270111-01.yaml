@@ -1,0 +1,20 @@
+uid: "chef-20270111-01@hanno.city.tecoli.com"
+summary: "クマール"
+location: "日替わりシェフレストラン"
+url: "https://www.hanno-cci.or.jp/manage/founded/#02"
+dtstart: "2027-01-11"
+dtend: "2027-01-11"
+description: |-
+  カレー
+  
+  https://www.hanno-cci.or.jp/manage/founded/#02
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: hanno-cci-chef
+  id: "20270111-01"
+  url: "https://www.hanno-cci.or.jp/manage/founded/#02"
+  content_hash: "sha256-dff5066b98184d3f"

@@ -1,0 +1,40 @@
+uid: "oshirase-13388-e69030@hanno.city.tecoli.com"
+summary: "ℹ️ 【令和8年度】報道発表資料"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/hodohappyo/houdouhappyou2025_1/13388.html"
+dtstart: "2026-12-19"
+dtend: "2026-12-19"
+description: |-
+  🔄 内容更新 (公開日: 2026-12-18 / 前回掲載: 2026-11-25)
+  主な変更: 12月18日に飯能市とホンダカーズ埼玉西、三井住友海上火災保険との災害時支援協定の締結式が新たに追加されました。また11月24日に株式会社北武蔵調査測量設計事務所からの寄附が新たに掲載されました。
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  飯能市報道発表資料の一覧ページが更新されました。令和8年度発表の最新情報は以下の通りです。
+  
+  ・飯能市と株式会社ホンダカーズ埼玉西及び三井住友海上火災保険株式会社との「災害時等における支援及び平時の防災活動に関する協定書」の締結式（令和8年12月18日発表）
+  
+  ・株式会社北武蔵調査測量設計事務所からの寄附について（企業版ふるさと納税）（令和8年11月24日発表）
+  
+  ・健康づくり応援フェス2026の開催について（令和8年11月11日発表）
+  
+  ・【廃校利活用から5年】わせがく夢育高等学校 創立5周年記念式典の開催について（令和8年9月11日発表）
+  
+  ・飯能市と長ぐつを脱いだ猫株式会社との包括連携協定の締結について（令和8年8月26日発表）
+  
+  これより前の発表は元記事をご覧ください。
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/hodohappyo/houdouhappyou2025_1/13388.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "13388"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/hodohappyo/houdouhappyou2025_1/13388.html"
+  fetched_at: "2026-12-18T21:30:32.955691Z"
+  content_hash: "sha256-e690302ee8ce4999"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-18"
+  supersedes: "oshirase-13388-ec5a42@hanno.city.tecoli.com"
