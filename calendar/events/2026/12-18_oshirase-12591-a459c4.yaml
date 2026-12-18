@@ -32,3 +32,28 @@ source:
   content_hash: "sha256-a459c4d9eded4625"
   summary_method: "full"
   publish_date: "2026-12-17"
+translations:
+  en:
+    summary: "ℹ️ Proper management of vacant land and building sites"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 New (Posted: December 17, 2026)
+      
+      Neglecting to maintain vacant land or building sites allows overgrown weeds and trees to spread beyond property lines, harming the living environment of nearby residents. Such unmaintained land also becomes a source of fire risk, illegal dumping, and pest infestations.
+      
+      Please maintain your land properly by regularly trimming branches and removing weeds and fallen leaves. If you use noisy equipment like grass cutters, please be considerate of work hours and your neighbors.
+      
+      The Hanno City Silver Human Resources Center (phone: 042-973-6566) offers paid grass-cutting services.
+      
+      Public Interest Incorporated Association Hanno City Silver Human Resources Center (vacant house management and more)
+      
+      If you're thinking about hiring a contractor for weeding or similar work, please refer to the list below.
+      
+      Hanno City Weeding Service Providers List (PDF file: 25.9KB)
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/kankyomidorimizuka/12591.html
+    translation_hash: "sha256-6f531159419bb8be"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-18T21:32:58.642905Z"
+    format_version: 3

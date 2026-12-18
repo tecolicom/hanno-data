@@ -38,3 +38,31 @@ source:
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-18"
   supersedes: "oshirase-13388-ec5a42@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ 【Fiscal Year 2026】Press Release Materials"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content Updated (Published: December 18, 2026 / Previously posted: November 25, 2026)
+      Main changes: A new signing ceremony for a disaster support agreement between Hanno City, Honda Cars Saitama West, and Sumitomo Mitsui Insurance has been added on December 18. Additionally, a donation from Kitabusashi Survey and Design Office Co., Ltd. announced on November 24 has been newly posted.
+      
+      The Hanno City press release materials list page has been updated. The latest information for fiscal year 2026 announcements is as follows:
+      
+      • Signing ceremony for a "Disaster Support and Peacetime Disaster Prevention Activities Agreement" among Hanno City, Honda Cars Saitama West Co., Ltd., and Sumitomo Mitsui Insurance Co., Ltd. (Announced December 18, 2026)
+      
+      • Donation from Kitabusashi Survey and Design Office Co., Ltd. (Corporate Hometown Tax Program) (Announced November 24, 2026)
+      
+      • Hosting of Health Promotion Support Festival 2026 (Announced November 11, 2026)
+      
+      • Fifth Anniversary Ceremony of Wasegaku Yumeiiku High School: Five Years Since Closed School Revitalization (Announced September 11, 2026)
+      
+      • Comprehensive Partnership Agreement between Hanno City and Puss in Boots Co., Ltd. (Announced August 26, 2026)
+      
+      For earlier announcements, please see the original articles.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/hodohappyo/houdouhappyou2025_1/13388.html
+    translation_hash: "sha256-b3f91576c3e0edf2"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-18T21:33:03.379743Z"
+    format_version: 3

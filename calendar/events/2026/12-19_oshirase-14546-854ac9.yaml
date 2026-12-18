@@ -38,3 +38,32 @@ source:
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-18"
   supersedes: "oshirase-14546-955e81@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Hanno City Website: Some Features Temporarily Offline Due to PHP Security Update"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Updated (Published: December 18, 2026 / Previous update: December 5, 2026)
+      
+      Note: The previous summary stated that all offline features had resumed. This update clarifies that several services are currently offline again due to ongoing security measures.
+      
+      To protect against a PHP security vulnerability, Hanno City has temporarily stopped several website features while applying security updates.
+      
+      【Services Currently Offline】
+      • Inquiry form
+      • RSS feed
+      • Procedure guide (Tetuzuki Navi)
+      • Page ID search
+      • Event calendar and event search
+      
+      【Timeline for Restoration】
+      The restart date has not yet been determined. Services will be brought back online in stages as security measures are completed.
+      
+      Since the inquiry form is offline, please contact the relevant department directly by phone for questions about specific website articles. We apologize for the inconvenience. This is an important security measure to ensure your safe use of our website. We appreciate your understanding and cooperation. We will notify you as soon as services are restored.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14546.html
+    translation_hash: "sha256-8f890e1049eff1fe"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-18T21:33:07.379619Z"
+    format_version: 3

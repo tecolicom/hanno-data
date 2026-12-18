@@ -32,3 +32,26 @@ source:
   content_hash: "sha256-d2e5cc642a2b7c25"
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-16"
+translations:
+  en:
+    summary: "ℹ️ Iruma City waste facility breakdown: Hanno City will temporarily accept some of Iruma's combustible waste"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      New posting (Published: December 16, 2026)
+      
+      Due to equipment failure at Iruma City's General Clean Center, Hanno City Clean Center will temporarily accept some of Iruma City's combustible waste.
+      
+      ■ Acceptance period: December 16, 2026 (Wednesday, Reiwa 8) – January 29, 2027 (Friday, Reiwa 9), planned
+      
+      ■ Expected intake: 20 tons per day
+      
+      ■ Impact on Hanno residents: None. We ask for your continued commitment to waste reduction, recycling, and proper sorting.
+      
+      ■ For Iruma residents: Direct delivery of waste to Hanno City Clean Center is not permitted. Please check Iruma City's website for details on collection methods and other information.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/cleancenter/14759.html
+    translation_hash: "sha256-05a2c1e759d8cdcc"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-18T21:33:12.902909Z"
+    format_version: 3

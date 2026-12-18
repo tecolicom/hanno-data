@@ -30,3 +30,24 @@ source:
   content_hash: "sha256-6963ea83c4d4c1b1"
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-18"
+translations:
+  en:
+    summary: "ℹ️ We have created a draft basic policy on the direction of public facilities"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 New (Posted: December 18, 2026)
+      
+      We have created a draft basic policy on the future of public medical facilities in Hanno City.
+      
+      This policy aims to build a sustainable and efficient system for providing medical and long-term care services in response to population decline and aging in mountainous areas. Key challenges include securing transportation for medical visits, supporting at-home care, managing chronic diseases, and coordinating medical and long-term care services. At the same time, the operating environment is becoming increasingly difficult due to shortages of medical and care workers, rising prices and labor costs, and aging facilities.
+      
+      We plan to conduct public comment sessions on this draft policy and hear from residents. We will announce the timing and submission methods for public comments as soon as they are decided.
+      
+      The draft basic policy and a summary version are available on the city's official website.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/iryo/14706.html
+    translation_hash: "sha256-fc7d11709e771f83"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-18T21:33:09.857790Z"
+    format_version: 3

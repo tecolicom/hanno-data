@@ -37,3 +37,31 @@ source:
   content_hash: "sha256-5fd0cd322fdd43c1"
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-18"
+translations:
+  en:
+    summary: "ℹ️ Heavy snow expected December 20–21, 2026 (Reiwa 8) in Saitama Prefecture"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 New (Posted: December 18, 2026)
+      
+      Heavy snow is expected in Saitama Prefecture from December 20 (Sunday) through December 21 (Monday), Reiwa 8. Be alert and prepared for traffic disruptions from snow accumulation and icy road surfaces. Watch out for snow buildup on power lines, electrical wires, and trees.
+      
+      【Weather Information】
+      Check the latest snow conditions and forecasts on the Japan Meteorological Agency website under "Saitama Prefecture Weather Information on Heavy Snow." Monitor TV, radio, and websites for updates and prepare in advance.
+      
+      【Public Transportation】
+      Check the operating status of Seibu Railway, Seibu Bus, JR East, Kokusai Kogyo Bus, and Eagle Bus on each operator's website.
+      
+      【Caution During Road Icing】
+      The following areas are especially slippery: crosswalk stripes, sidewalks near vehicle entrances, bus stops, slopes, stone tile surfaces, areas above manhole covers, exposed bridge sections with strong winds, and tunnel entrances and exits.
+      
+      When driving, brake early, drive at a reduced speed, and avoid sudden acceleration, sudden braking, sudden speed changes, or sharp steering. Slow down well before curves, and check your studless tire tread.
+      
+      When walking, take small steps and move slowly. Wear shoes with good traction and uneven soles. Hold hands with children while walking.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/somubu/bosaikikikanri/bosai/14762.html
+    translation_hash: "sha256-9769bdc8ebc4da57"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-18T21:33:17.206290Z"
+    format_version: 3

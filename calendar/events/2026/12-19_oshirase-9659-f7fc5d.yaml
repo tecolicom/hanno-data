@@ -34,3 +34,28 @@ source:
   content_hash: "sha256-f7fc5db2e89c94cf"
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-18"
+translations:
+  en:
+    summary: "ℹ️ We ask for your cooperation in the Citizens' Cleanup Day"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 New (Posted: December 18, 2026)
+      
+      To keep Hanno City clean, we ask for your help picking up litter and cutting grass along local roads, rivers, parks, and other public spaces. Please participate at a time that works for you, for however long you're comfortable (roughly up to 1.5 hours).
+      
+      【Scheduled Unified Cleanup Days】
+      May 16, 2027 (Sunday, Reiwa 9)
+      November 28, 2027 (Sunday, Reiwa 9)
+      
+      【How to Dispose of Collected Items】
+      • Illegally dumped trash and weeds collected during Citizens' Cleanup Day can be brought to the Clean Center (sorting required)
+      • Household garbage and soil are not accepted
+      • You can also sort items by the regular rules and place them in community collection bins
+      • For cleanup dates outside the unified days, large or oversized items, or waste the city does not normally handle, please call the Clean Center in advance at 973-1010 to discuss
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/kankyomidorimizuka/9659.html
+    translation_hash: "sha256-726433c2d5ad124d"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-18T21:33:20.355970Z"
+    format_version: 3

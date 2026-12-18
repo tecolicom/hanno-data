@@ -30,3 +30,26 @@ source:
   category: "お知らせ"
   summary_method: "full"
   content_hash: "sha256-07e856b354fe2ee4"
+translations:
+  en:
+    summary: "ℹ️ Year-End and New Year Closure Notice (Dec 29 – Jan 4)"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      We will be closed during the year-end and new year period as follows.
+      
+      We apologize for any inconvenience during this closure. We appreciate your understanding.
+      
+      Normal operations will resume on Tuesday, January 5, 2027 (Reiwa 9).
+      
+      We look forward to serving you again in the new year.
+      
+      Year-End and New Year Closure
+      
+      Tuesday, December 29, 2026 (Reiwa 8) – Monday, January 4, 2027 (Reiwa 9)
+      
+      Source (Japanese): https://www.hanno-cci.or.jp/xo_event/xo_event-2915/
+    translation_hash: "sha256-9fafacaa0ca46086"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-18T21:32:55.816196Z"
+    format_version: 3
