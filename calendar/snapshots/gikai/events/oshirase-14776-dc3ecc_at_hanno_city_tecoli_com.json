@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-22T00:00:27.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🆕 新着掲載 (公開日: 2026-12-21)\n\n## 飯能市道第8地区第129号線（正丸峠）の通行止めについて\n\n積雪による路面凍結のため飯能市道第8地区第129号線（名栗げんきプラザ付近から正丸峠頂上付近まで）を令和8年12月21日から通行止めにしましたのでお知らせします。\n\nなお、国道299号正丸トンネル飯能側入口付近から正丸峠頂上付近までの道路は通行することができます。\n\n名栗げんきプラザ付近から正丸峠頂上付近までの経路は迂回路図をご参照ください。\n\n飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/emergency/14776.html",
+  "end": {
+    "date": "2026-12-23"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Z3JqZWRoZGNoaGo2cGIzY2QwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSA2NzQ1OTE0YjI0MzIzMTEyYTE1ZjQzZGMyMGIzYTBmNGE0ODE3YWZkODAwYzhkMTY4N2QwYmYwYjdmODkwYzYxQGc",
+  "iCalUID": "oshirase-14776-dc3ecc@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6grjedhdchhj6pb3cd06gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所",
+    "email": "6745914b24323112a15f43dc20b3a0f4a4817afd800c8d1687d0bf0b7f890c61@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/emergency/14776.html"
+  },
+  "start": {
+    "date": "2026-12-22"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ 【道路情報】通行止めのお知らせ（正丸峠）",
+  "updated": "2026-12-22T00:00:27.351Z"
+}
