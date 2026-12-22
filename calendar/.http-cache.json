@@ -215,6 +215,9 @@
   "https://hanno-tourism.jp/hanno-eco/tour/syogakuji-zazen-autumn/": {
     "modified_gmt": "2026-10-01T07:48:41"
   },
+  "https://hanno-tourism.jp/news/%e3%80%8c%e3%81%af%e3%82%93%e3%81%ae%e3%81%86%e3%83%8e%e3%83%ab%e3%83%87%e3%82%a3%e3%83%83%e3%82%af%e3%83%a9%e3%82%a4%e3%83%88%e3%80%8d%e9%96%8b%e5%82%ac%e4%b8%ad%ef%bc%81": {
+    "modified_gmt": "2026-12-22T07:29:45"
+  },
   "https://hanno-tourism.jp/news/%e3%80%8c%e3%83%a0%e3%83%bc%e3%83%9f%e3%83%b3%e8%b0%b7%e3%81%a7%e3%81%bf%e3%81%9a%e3%81%82%e3%81%9d%e3%81%b3%e3%80%8d%e9%96%8b%e5%82%ac%e4%b8%ad": {
     "modified_gmt": "2026-07-10T02:53:41"
   },
@@ -1269,12 +1272,16 @@
     "last_modified": "Wed, 09 Dec 2026 07:11:46 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/kodomoshienbu/hoikuka/ninteikyufu/14424.html": {
-    "etag": "\"6b18ff7e-c735\"",
-    "last_modified": "Wed, 09 Dec 2026 07:13:02 GMT"
+    "etag": "\"6b2a05df-c735\"",
+    "last_modified": "Tue, 22 Dec 2026 05:08:47 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/kodomoshienbu/hoikuka/ninteikyufu/8236.html": {
     "etag": "\"6acd80d6-c8b3\"",
     "last_modified": "Tue, 13 Oct 2026 00:52:38 GMT"
+  },
+  "https://www.city.hanno.lg.jp/soshikikarasagasu/kodomoshienbu/kodomoseisakuka/kodomoseisaku/13014.html": {
+    "etag": "\"6b2a275e-c57f\"",
+    "last_modified": "Tue, 22 Dec 2026 07:31:42 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/kodomoshienbu/kodomoshienka/13750.html": {
     "etag": "\"6a79915d-c89a\"",
@@ -1539,6 +1546,10 @@
   "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/hodohappyo/houdouhappyou2025_1/13388.html": {
     "etag": "\"6b24d383-10064\"",
     "last_modified": "Fri, 18 Dec 2026 06:32:35 GMT"
+  },
+  "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13006.html": {
+    "etag": "\"6b2a2f9c-dac8\"",
+    "last_modified": "Tue, 22 Dec 2026 08:06:52 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13166.html": {
     "etag": "\"6b18fbe8-bbf1\"",

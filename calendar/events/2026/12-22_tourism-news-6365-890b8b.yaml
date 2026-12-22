@@ -1,0 +1,25 @@
+uid: "tourism-news-6365-890b8b@hanno.city.tecoli.com"
+summary: "📢 「はんのうノルディックライト」開催中！"
+url: "https://hanno-tourism.jp/news/%e3%80%8c%e3%81%af%e3%82%93%e3%81%ae%e3%81%86%e3%83%8e%e3%83%ab%e3%83%87%e3%82%a3%e3%83%83%e3%82%af%e3%83%a9%e3%82%a4%e3%83%88%e3%80%8d%e9%96%8b%e5%82%ac%e4%b8%ad%ef%bc%81"
+dtstart: "2026-12-22"
+dtend: "2026-12-22"
+description: |-
+  奥むさし飯能観光協会: https://hanno-tourism.jp/news/%e3%80%8c%e3%81%af%e3%82%93%e3%81%ae%e3%81%86%e3%83%8e%e3%83%ab%e3%83%87%e3%82%a3%e3%83%83%e3%82%af%e3%83%a9%e3%82%a4%e3%83%88%e3%80%8d%e9%96%8b%e5%82%ac%e4%b8%ad%ef%bc%81
+  
+  🆕 新着掲載 (公開日: 2026-12-22)
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  飯能駅北口の飯能銀座商店街で「はんのうノルディックライト」を開催中。ヒンメリモチーフのライトアップと10種類のムーミンキャラクターのアートライトが登場。昼間のアクティビティのあとに飯能銀座通りでお散歩をお楽しみください。
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: hanno-tourism-jp-news
+  id: "6365"
+  url: "https://hanno-tourism.jp/news/%e3%80%8c%e3%81%af%e3%82%93%e3%81%ae%e3%81%86%e3%83%8e%e3%83%ab%e3%83%87%e3%82%a3%e3%83%83%e3%82%af%e3%83%a9%e3%82%a4%e3%83%88%e3%80%8d%e9%96%8b%e5%82%ac%e4%b8%ad%ef%bc%81"
+  fetched_at: "2026-12-22T22:41:45.041854Z"
+  modified_gmt: "2026-12-22T07:29:45"
+  content_hash: "sha256-890b8b3f502ceda5"

@@ -1,0 +1,41 @@
+uid: "oshirase-13014-a3cdcb@hanno.city.tecoli.com"
+summary: "ℹ️ 乳児等通園支援事業（こども誰でも通園制度）実施事業者の認可・確認手続きについて"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kodomoshienbu/kodomoseisakuka/kodomoseisaku/13014.html"
+dtstart: "2026-12-23"
+dtend: "2026-12-23"
+description: |-
+  🆕 新着掲載 (公開日: 2026-12-22)
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  乳児等通園支援事業（こども誰でも通園制度）の実施事業者を随時募集しています。
+  
+  【制度の概要】
+  0歳6か月から満3歳未満で保育所等に通っていないこどもが、1月当たり10時間まで保育所等に通園できる制度です。全ての子育て世帯の多様な働き方やライフスタイルに対応した支援を行います。
+  
+  【応募要件】
+  ・応募時点で「事業対象施設」のいずれかを運営していること
+  ・事業開始日までに実施体制が整っていること
+  ・事業を遂行できる十分な資力・信用・技術能力を有し、継続的かつ安定的に事業運営ができること
+  ・児童福祉法第34条の15第3項各号に掲げる基準に該当すること
+  
+  【応募方法】
+  令和9年度飯能市乳児等通園支援事業実施事業者募集要項を確認のうえ、事前に下記へご連絡ください。
+  書類提出先：飯能市こども支援部こども政策課
+  電話 042-973-2111 内線 7201
+  メール kodomo@city.hanno.lg.jp
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/kodomoshienbu/kodomoseisakuka/kodomoseisaku/13014.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "13014"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kodomoshienbu/kodomoseisakuka/kodomoseisaku/13014.html"
+  fetched_at: "2026-12-22T22:42:15.223766Z"
+  content_hash: "sha256-a3cdcb657cdf2a8f"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-22"
