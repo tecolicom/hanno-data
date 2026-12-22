@@ -32,3 +32,27 @@ source:
   summary_method: "full"
   publish_date: "2026-12-21"
   supersedes: "oshirase-14546-854ac9@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Website functions have been restored"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content Update (Published: December 21, 2026 / Previous: December 19, 2026)
+      Main changes: Website functions that were offline (contact form, RSS feed, procedure guide, page ID search, event calendar, etc.) have been restored.
+      
+      Response to PHP vulnerability published December 17
+      
+      To address a security vulnerability in PHP (the programming language used for our website systems) that was disclosed on December 17, we applied necessary security updates. The website functions that were offline have now been fully restored.
+      
+      We apologize for any inconvenience this caused our residents.
+      
+      Related links
+      
+      National Cyber Security Center (Alerts and Warnings) X
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/14546.html
+    translation_hash: "sha256-334a11d713198932"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-22T00:00:48.204173Z"
+    format_version: 3

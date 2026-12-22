@@ -53,3 +53,47 @@ source:
   content_hash: "sha256-8e4b52b22fbf6ed8"
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-18"
+translations:
+  en:
+    summary: "ℹ️ Hanno City facility opening hours: December 28, 2026 – January 5, 2027 (Reiwa 8–9)"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      New post (Published: December 18, 2026)
+      
+      Here are the opening and closing dates for Hanno City facilities during the year-end and New Year holiday period from December 28, 2026 (Reiwa 8) through January 5, 2027 (Reiwa 9).
+      
+      【December 28, 2026 (Monday)】
+      Open: City Hall Main Building and Annex, all District Administrative Centers, Hanno Station Service Counter, Koiki Hanno Crematorium, Comprehensive Welfare Center (closes at 3 p.m.), Higashi-Yoshino Medical and Care Center, Minami-Kōma Clinic, Citizen Activity Center, Sawarabi Spa, Nagurie Clinic, Clean Center (General Waste Drop-off Building), Home Nursing Care Station, Health Center, Childcare Support Center, Environmental and Water Affairs Division (at Clean Center), Land Readjustment Office.
+      
+      【December 29, 2026 (Tuesday)】
+      Open: Koiki Hanno Crematorium, Higashi-Yoshino Medical and Care Center, Sawarabi Spa.
+      
+      【December 30, 2026 (Wednesday)】
+      Open: Koiki Hanno Crematorium (reservation appointments only), Sawarabi Spa.
+      
+      【December 31, 2026 (Thursday)】
+      Open: Koiki Hanno Crematorium, Sawarabi Spa (closes at 4 p.m.).
+      
+      【January 1–2, 2027 (Friday–Saturday)】
+      Open: Sawarabi Spa only.
+      
+      【January 3, 2027 (Sunday)】
+      Open: Koiki Hanno Crematorium (reservation appointments only), Sawarabi Spa.
+      
+      【January 4, 2027 (Monday)】
+      Open: Same facilities as December 28.
+      
+      【January 5, 2027 (Tuesday)】
+      Open: City Hall Main Building and Annex, all District Administrative Centers, Hanno Station Service Counter, Koiki Hanno Crematorium (reservation appointments only), Comprehensive Welfare Center, Higashi-Yoshino Medical and Care Center, Minami-Kōma Clinic, Citizen Activity Center, Sawarabi Spa, Clean Center (General Waste Drop-off Building), Home Nursing Care Station, Health Center, Childcare Support Center, Citizen Hall, Library, Museum, Haraguriya Welfare Center, Hanno Station Information Desk, Civic Gymnasium, Misugi-dai Children's Hall.
+      
+      【Facilities Closed During This Period】
+      Minami-Kōma Welfare Center (reopens January 6), Tove Jansson Akebono Children's Forest Park (reopens January 7), Children's Library (temporary closure for facility repairs through January 15).
+      
+      For details, contact each facility directly.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/hishokohoka/joho/10942.html
+    translation_hash: "sha256-7a7b8f3be2b39bd3"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-22T00:00:45.607905Z"
+    format_version: 3
