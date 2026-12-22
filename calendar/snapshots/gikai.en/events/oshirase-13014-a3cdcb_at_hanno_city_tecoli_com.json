@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-22T22:44:07.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🆕 New (Posted: December 22, 2026)\n\nHanno City is accepting applications from service providers to operate the infant daycare support program (universal childcare access).\n\n【Program Overview】\nThis program allows children ages 6 months to under 3 years who are not currently enrolled in daycare to attend up to 10 hours per month. The program supports diverse working arrangements and lifestyles for all child-rearing households.\n\n【Application Requirements】\n• You must currently operate one of the eligible facility types\n• Your implementation system must be ready by the program start date\n• You must have sufficient financial resources, credibility, and technical capacity to run the program continuously and stably\n• You must meet the standards listed in Article 34-15, Paragraph 3 of the Child Welfare Law\n\n【How to Apply】\nReview the Reiwa 9 (2027) Hanno City Infant Daycare Support Program Service Provider Recruitment Guidelines, then contact the address below in advance.\n\nDocument submission to: Hanno City Department of Child Support, Child Policy Division\nPhone: 042-973-2111 ext. 7201\nEmail: kodomo@city.hanno.lg.jp\n\nSource (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kodomoshienbu/kodomoseisakuka/kodomoseisaku/13014.html",
+  "end": {
+    "date": "2026-12-24"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Y28zMmQxZGM0cG02cDMzYzkwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiNmYzNmUxOTc1MWMwNWNjZTk5ZmEwMDgyOGU0MjlmNDBmNmRiMTAwZTJkYmU0NDJiYzI2MjJhMjVkYTk3MzE2QGc",
+  "iCalUID": "oshirase-13014-a3cdcb@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6co32d1dc4pm6p33c906gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/kodomoshienbu/kodomoseisakuka/kodomoseisaku/13014.html"
+  },
+  "start": {
+    "date": "2026-12-23"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ Application process for infant daycare support program (universal childcare access) service providers",
+  "updated": "2026-12-22T22:44:07.257Z"
+}
