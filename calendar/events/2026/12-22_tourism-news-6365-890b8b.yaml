@@ -23,3 +23,16 @@ source:
   fetched_at: "2026-12-22T22:41:45.041854Z"
   modified_gmt: "2026-12-22T07:29:45"
   content_hash: "sha256-890b8b3f502ceda5"
+translations:
+  en:
+    summary: "📢"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Hanno Nordic Light is currently ongoing. The event features himmeli-inspired light installations and art lights of 10 different Moomin characters at Hanno Ginza shopping street on the north side of Hanno Station. Enjoy a stroll through Hanno Ginza street after daytime activities.
+      
+      More information: https://hanno-tourism.jp/news/%e3%80%8c%e3%81%af%e3%82%93%e3%81%ae%e3%81%86%e3%83%8e%e3%83%ab%e3%83%87%e3%82%a3%e3%83%83%e3%82%af%e3%83%a9%e3%82%a4%e3%83%88%e3%80%8d%e9%96%8b%e5%82%ac%e4%b8%ad%ef%bc%81 (Okumushi Hanno Tourism Association)
+    translation_hash: "sha256-56f5ce6a61c70fe5"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-22T22:43:48.694476Z"
+    format_version: 3

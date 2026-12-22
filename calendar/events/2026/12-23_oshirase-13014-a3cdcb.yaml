@@ -39,3 +39,34 @@ source:
   content_hash: "sha256-a3cdcb657cdf2a8f"
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-22"
+translations:
+  en:
+    summary: "ℹ️ Application process for infant daycare support program (universal childcare access) service providers"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 New (Posted: December 22, 2026)
+      
+      Hanno City is accepting applications from service providers to operate the infant daycare support program (universal childcare access).
+      
+      【Program Overview】
+      This program allows children ages 6 months to under 3 years who are not currently enrolled in daycare to attend up to 10 hours per month. The program supports diverse working arrangements and lifestyles for all child-rearing households.
+      
+      【Application Requirements】
+      • You must currently operate one of the eligible facility types
+      • Your implementation system must be ready by the program start date
+      • You must have sufficient financial resources, credibility, and technical capacity to run the program continuously and stably
+      • You must meet the standards listed in Article 34-15, Paragraph 3 of the Child Welfare Law
+      
+      【How to Apply】
+      Review the Reiwa 9 (2027) Hanno City Infant Daycare Support Program Service Provider Recruitment Guidelines, then contact the address below in advance.
+      
+      Document submission to: Hanno City Department of Child Support, Child Policy Division
+      Phone: 042-973-2111 ext. 7201
+      Email: kodomo@city.hanno.lg.jp
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kodomoshienbu/kodomoseisakuka/kodomoseisaku/13014.html
+    translation_hash: "sha256-143a34d84eed40e6"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-22T22:43:57.606505Z"
+    format_version: 3

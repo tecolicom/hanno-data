@@ -46,3 +46,40 @@ source:
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-22"
   supersedes: "oshirase-13006@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Online Hanno City Hall"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content Update (Published: December 22, 2026 / Previous: April 15, 2026)
+      
+      Main changes: A note has been added that My Number Portal is under emergency maintenance. Online procedure usage statistics have been updated for the period April 1, 2025 to March 31, 2026: online procedures completed were 155 cases (previous year 135 cases), and total cases were 86,643 (previous year 78,262).
+      
+      This page summarizes online procedures and convenient services.
+      
+      【Services Provided】
+      
+      Electronic Application and Notification Service: Some Hanno City Hall applications and notifications can be submitted 24 hours, 365 days via the internet. You can search procedures by category or keyword.
+      
+      My Number Portal: A service operated by the national government offering electronic application features. However, as of December 22, 2026 (Reiwa 8), it is under emergency maintenance and currently inaccessible. We will notify you once restoration is expected.
+      
+      Public Facility Reservation System: You can make reservations for public facilities, apply for lotteries, and check availability.
+      
+      Certificate Convenience Store Exchange Service: Using your My Number Card, you can obtain resident registry copies and other certificates at convenience stores. Available early morning and late evening on weekdays and holidays (except during maintenance).
+      
+      Hanno City GIS: View map information including urban planning, hazard maps, and hiking maps from your smartphone or computer.
+      
+      Hanno City Email Distribution Service: Register in advance to receive announcements, event information, and disaster prevention/crime prevention updates via email.
+      
+      Road Emergency Hotline (#9910): Reports road damage and abnormalities 24 hours a day. You can also report via the LINE app.
+      
+      Procedure Navigator: Guides you through necessary procedures based on your situation, such as moving to the city or getting married.
+      
+      Wait Status Confirmation System "Neko no Me Dot Com": Check crowding conditions and call numbers at the Citizens Division counter, and receive call notifications via LINE and other apps.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13006.html
+    translation_hash: "sha256-56c4b4b47616dc37"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-22T22:43:54.170556Z"
+    format_version: 3
