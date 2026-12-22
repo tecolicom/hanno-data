@@ -1,0 +1,30 @@
+uid: "oshirase-14779-4404bf@hanno.city.tecoli.com"
+summary: "ℹ️ 【道路情報】通行止めのお知らせ（有間ダム右岸道路）"
+url: "https://www.city.hanno.lg.jp/emergency/14779.html"
+dtstart: "2026-12-22"
+dtend: "2026-12-22"
+description: |-
+  🆕 新着掲載 (公開日: 2026-12-21)
+  
+  ## 飯能市道第8地区第69号線（有間ダム右岸道路）の通行止めについて
+  
+  積雪による路面凍結のため飯能市道第8地区第69号線（有間ダム右岸道路）を令和8年12月21日から通行止めにしましたのでお知らせします。
+  
+  通行止め区間は案内図をご参照ください。
+  
+  案内図
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/emergency/14779.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "14779"
+  url: "https://www.city.hanno.lg.jp/emergency/14779.html"
+  fetched_at: "2026-12-21T23:58:50.846345Z"
+  content_hash: "sha256-4404bf6cb67d9088"
+  summary_method: "full"
+  publish_date: "2026-12-21"
