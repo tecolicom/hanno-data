@@ -22,3 +22,18 @@ source:
   category: "お知らせ"
   summary_method: "full"
   content_hash: "sha256-39fbe8c9db6372c2"
+translations:
+  en:
+    summary: "ℹ️ Hanno's first \"Hanno Nordic Light\" illuminations featuring Finnish \"Himmeli\" ornaments light up the city this winter!"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      As part of the "Moomin Town, Hanno" project initiative, Hanno Nordic Light—an illumination event featuring Moomin characters and "Himmeli" (a traditional Finnish handicraft)—will be held at various locations throughout Hanno from December 12, 2026 (Reiwa 8) to February 23, 2027. The city will be wrapped in warm Nordic-inspired lighting.
+      
+      For more details, please see the attached document.
+      
+      Source (Japanese): https://www.hanno-cci.or.jp/xo_event/xo_event-2917/
+    translation_hash: "sha256-436953c358e477e4"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-23T22:32:59.417612Z"
+    format_version: 3

@@ -34,3 +34,30 @@ source:
   content_hash: "sha256-c8c0eb04721fb0f7"
   summary_method: "full"
   publish_date: "2026-12-21"
+translations:
+  en:
+    summary: "ℹ️ Winter Service Updates for Odekake Muma Bus (Seimei and Kaji Routes)"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 New (Published: December 21, 2026)
+      
+      【Service Confirmation】
+      
+      During winter, snow and icy road conditions may sometimes cause the Hanno City community shuttle bus "Odekake Muma" (Kaji and Seimei routes) to suspend service without notice.
+      
+      For current service status, check the Hanno City website's news section, contact the Urban Planning Division or Seibu Haikyo Co., Ltd., or visit their website announcements.
+      
+      We apologize for any inconvenience and appreciate your understanding as we prioritize safety.
+      
+      【Contact】
+      
+      Hanno City Urban Planning Division: 042-973-2111 (ext. 2303)
+      
+      Seibu Haikyo Co., Ltd. Hanno Branch: 042-972-8198
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/toshikeikakuka/koutuseisaku/odekake/13101.html
+    translation_hash: "sha256-07434abdd85635aa"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-23T22:33:06.960349Z"
+    format_version: 3
