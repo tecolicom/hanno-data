@@ -1,0 +1,24 @@
+uid: "cci-event-2917-39fbe8@hanno.city.tecoli.com"
+summary: "ℹ️ 「ヒンメリ」が冬の飯能市内を彩る「はんのうノルディックライト」を初開催！"
+location: "飯能商工会議所"
+url: "https://www.hanno-cci.or.jp/xo_event/xo_event-2917/"
+dtstart: "2026-12-23"
+dtend: "2026-12-23"
+description: |-
+  「ムーミンに会えるまち、はんのう」プロジェクト推進協議会の取り組みの一環として、２０２６年１２月１２日（土）～２０２７年２月２３日（火・祝）の期間、飯能市内各所にてムーミンやフィンランドの伝統工芸品「ヒンメリ」をテーマにしたイルミネーション企画「はんのうノルディックライト」を実施し、飯能のまち全体を北欧のあたたかな光で包み込みます。
+  
+  詳しくは 添付資料をご確認ください。
+  
+  https://www.hanno-cci.or.jp/xo_event/xo_event-2917/
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: hanno-cci-event
+  id: "2917"
+  url: "https://www.hanno-cci.or.jp/xo_event/xo_event-2917/"
+  category: "お知らせ"
+  summary_method: "full"
+  content_hash: "sha256-39fbe8c9db6372c2"
