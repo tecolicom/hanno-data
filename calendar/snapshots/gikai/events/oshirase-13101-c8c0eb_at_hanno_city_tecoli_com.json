@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-23T22:32:50.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🆕 新着掲載 (公開日: 2026-12-21)\n\n## 運行確認について\n\n冬季は、雪の影響や路面凍結により、やむを得ず飯能市乗合ワゴン「おでかけむーま号（加治・精明）」を運休する場合があります。\n\n運行状況につきましては、飯能市ホームページの新着情報でお知らせするほか、都市計画課、西武ハイヤー株式会社にお問い合わせいただくか、同社ホームページのお知らせをご確認ください。\n\nご迷惑をおかけしますが、安全確保のためご理解いただきますようよろしくお願いいたします。\n\nお問い合わせ\n\n飯能市都市計画課 042-973-2111（内線2303）\n\n西武ハイヤー株式会社 飯能営業所 042-972-8198\n\n飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/toshikeikakuka/koutuseisaku/odekake/13101.html",
+  "end": {
+    "date": "2026-12-25"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Y29qMGM5ZGNjczY2YzM1YzkwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSA2NzQ1OTE0YjI0MzIzMTEyYTE1ZjQzZGMyMGIzYTBmNGE0ODE3YWZkODAwYzhkMTY4N2QwYmYwYjdmODkwYzYxQGc",
+  "iCalUID": "oshirase-13101-c8c0eb@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6coj0c9dccs66c35c906gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所",
+    "email": "6745914b24323112a15f43dc20b3a0f4a4817afd800c8d1687d0bf0b7f890c61@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/toshikeikakuka/koutuseisaku/odekake/13101.html"
+  },
+  "start": {
+    "date": "2026-12-24"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ 冬季のおでかけむーま号【精明・加治】の運行について（お知らせ）",
+  "updated": "2026-12-23T22:32:50.366Z"
+}
