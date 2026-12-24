@@ -39,3 +39,37 @@ source:
   content_hash: "sha256-fecbe7c42d448609"
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-24"
+translations:
+  en:
+    summary: "ℹ️ Hanno City is recruiting people for the fiscal year 2027 account-based temporary civil servant eligibility list."
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 New post (Published: December 24, 2026)
+      
+      Hanno City is recruiting people to register on the fiscal year 2027 account-based temporary civil servant eligibility list. Account-based temporary civil servants are non-regular public employees hired for one fiscal year at a time. You register your preferred position and work hours in advance, and if the conditions match, you go through selection and are hired.
+      
+      【Positions being recruited】
+      Administrative staff, support staff, maintenance workers, municipal elementary/middle school and kindergarten staff, childcare center staff, and others
+      
+      【Documents to submit and where to submit】
+      • General positions (administrative staff, etc.): "Fiscal Year 2027 Account-Based Temporary Civil Servant Eligibility List Registration Application Form" → Personnel Division (3rd floor, Hanno City Hall main building)
+      • School and kindergarten staff: Registration application form, copy of qualifications → School Education Division (2nd floor, Hanno City Hall annex building)
+      • Childcare center staff: Registration application form, store-bought resume, original childcare worker certificate → Childcare Division (1st floor, Hanno City Hall main building)
+      
+      【Period of validity】
+      During fiscal year 2027 (until March 31, 2028)
+      
+      【Work conditions】
+      Employment period is up to 1 year maximum. Coverage under social insurance and workers' compensation insurance. End-of-year bonuses, diligence allowances, expense reimbursements, and other payments provided. You may be rehired.
+      
+      【Requirements for registration】
+      You cannot have a conviction of imprisonment or higher, have been dismissed for disciplinary reasons by Hanno City within the past 2 years, or be a member of an organization that advocates overthrow of the Constitution. For work involving contact with children, you must have no prior convictions for certain sexual offenses.
+      
+      Registration is accepted year-round. After you receive notice of an interview and pass, you will be hired.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/somubu/shokuinka/jinji/5860.html
+    translation_hash: "sha256-fc916040a0ed06d2"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-24T22:27:47.188548Z"
+    format_version: 3

@@ -40,3 +40,33 @@ source:
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-24"
   supersedes: "oshirase-11587-36d09b@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Raccoon Capture Worker Training Course"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content updated (published: December 24, 2026 / previously listed: July 24, 2026)
+      Main changes: The course date has been moved from August 28, 2026 to January 20, 2027. The application deadline has changed from August 24 to January 14, and a capacity of 20 people has been newly set.
+      
+      Hanno City is holding a training course to develop workers who capture raccoons, an invasive alien species.
+      
+      【Date and time】January 20, 2027 (Wednesday), 1:30 p.m. to 4:00 p.m.
+      
+      【Venue】Fujimi District Government Center (Fujimi Chiku Gyōsei Sentā)
+      
+      【Eligibility】Residents or employees (age 18 and older) of Hanno City
+      
+      【Capacity】20 people
+      
+      【Application deadline】January 14, 2027 (Thursday)
+      
+      【How to apply】Contact the Agriculture Promotion Division with your name, address, phone number, and date of birth.
+      
+      Upon completing the training, you will receive a raccoon capture worker certificate. Please bring ID such as a driver's license on the day of training. The city will lend one trap per person. Any raccoons you capture can be brought to City Hall for disposal, and you will receive a bounty of 2,000 yen per animal (within budgeted limits). If you already have a worker certificate and wish to take a refresher course, you may also participate—please mention this when applying.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/nogyoshinkoka/tyojutaisaku/choju/11587.html
+    translation_hash: "sha256-7a512ad64e590ecb"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-24T22:27:55.363730Z"
+    format_version: 3

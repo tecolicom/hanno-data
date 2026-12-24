@@ -34,3 +34,28 @@ source:
   content_hash: "sha256-8b31ed77979af53e"
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-24"
+translations:
+  en:
+    summary: "ℹ️ Bright Elections Promotion Month — Let's Go Vote for Our Future"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      NEW (posted: December 24, 2026)
+      
+      Hanno City's Bright Elections Promotion Council designates January as "Bright Elections Promotion Month" to raise awareness and provide information about elections and voting.
+      
+      【Activities】
+      
+      • Politicians' Gift Ban: It is illegal for politicians to give money or goods to people or organizations in their electoral district. Voters are also prohibited from requesting donations from politicians. Special caution is needed during the New Year gift-giving season.
+      
+      • Bright Elections Awareness Poster Contest: Entries were collected from elementary, middle, and high school students in the city. Award-winning works for Reiwa 8 have been decided.
+      
+      • Library Display: From January 5 (Tuesday) through 28 (Thursday) 2026, Hanno City Library (1st floor entrance area) will display politics and election-related books in four categories: "Learning from Fiction," "Getting Started," "In Depth," and "For Elementary, Middle & High School Students." Books available for borrowing. Winning poster entries will also be on display. Library hours: Tuesday–Sunday, 9:30 a.m.–6:00 p.m.
+      
+      • Early Voting Locations: (1) City Hall Annex, 2nd floor (8:30 a.m.–8:00 p.m.); (2) Haraichiiba District Administrative Center (9:30 a.m.–3:00 p.m.); (3) Higashi-Agano District Administrative Center (9:30 a.m.–3:00 p.m.).
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/senkyokanriiinkai/8897.html
+    translation_hash: "sha256-9ad0e76c883fe55c"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-24T22:27:51.278416Z"
+    format_version: 3

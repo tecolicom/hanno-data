@@ -36,3 +36,30 @@ source:
   category: "お知らせ"
   summary_method: "llm-haiku-4-5"
   content_hash: "sha256-617e4fb6febaaaa6"
+translations:
+  en:
+    summary: "ℹ️ Money Forward Cloud membership benefit service changes from December 2026"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Money Forward Cloud Membership Benefit Service Changes
+      
+      Starting in December 2026 (Reiwa 8), the Money Forward Cloud membership benefit service will be revised.
+      
+      Who it affects: Users in their second year of adoption or later (first-year users continue under the current terms)
+      
+      Changes:
+      • Individual members (non-AXA Life Insurance contract holders): ¥1,960 → ¥3,760 per year
+      • Corporate members (non-AXA Life Insurance contract holders): ¥5,960 → ¥8,960 per year
+      • Individual members (AXA Life Insurance contract holders): ¥2,940 → ¥5,640 per year
+      • Corporate members (AXA Life Insurance contract holders): ¥8,940 → ¥13,440 per year
+      
+      Reason for change: Due to revisions in Money Forward Cloud's pricing structure.
+      
+      For details, see: https://biz.moneyforward.com/support/plan/news/20260924.html
+      
+      Source (Japanese): https://www.hanno-cci.or.jp/xo_event/xo_event-2920/
+    translation_hash: "sha256-126060e7a8ef4477"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-24T22:27:39.856213Z"
+    format_version: 3

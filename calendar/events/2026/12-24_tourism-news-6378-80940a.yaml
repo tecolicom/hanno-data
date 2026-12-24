@@ -23,3 +23,24 @@ source:
   fetched_at: "2026-12-24T22:25:38.496301Z"
   modified_gmt: "2026-12-24T04:04:50"
   content_hash: "sha256-80940adc18d34d15"
+translations:
+  en:
+    summary: "📢 Year-end and New Year holiday closure notice"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Announcement from Oku-Musashi Hanno Tourism Association and Hanno Station Tourist Information Center "Plat Hanno"
+      
+      Oku-Musashi Hanno Tourism Association: December 27 (Sunday) is a regular closed day, and December 28 (Monday) through January 4 (Monday) will be closed for the year-end and New Year holidays.
+      
+      Hanno Station Tourist Information Center "Plat Hanno": December 28 (Monday) through January 4 (Monday) will be closed for the year-end and New Year holidays.
+      
+      Regular operations resume on January 5 (Tuesday) at 9:00 AM.
+      
+      Manhole cards will not be distributed between December 27 and January 4.
+      
+      Published: December 24, 2026
+    translation_hash: "sha256-71579e4a2ef8e09c"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-24T22:27:42.131076Z"
+    format_version: 3
