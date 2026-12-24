@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-24T22:27:31.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "奥むさし飯能観光協会: https://hanno-tourism.jp/news/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e4%bc%91%e6%a5%ad%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-2\n\nAI による要約 (正確な情報は元記事をご確認ください)\n\n奥むさし飯能観光協会および飯能駅観光案内所「ぷらっと飯能」の年末年始休業のお知らせです。奥むさし飯能観光協会は12月27日(日)が定休日、12月28日(月)〜1月4日(月)が年末年始休業となります。飯能駅観光案内所「ぷらっと飯能」は12月28日(月)〜1月4日(月)が年末年始休業です。新年は1月5日(火)午前9時から通常営業となります。12月27日〜1月4日の間はマンホールカードの配布も行いません。",
+  "end": {
+    "date": "2027-01-05"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2Vobm5hc2o5ZWRtaXFyajVldHBpcWRoajZzczJxcGJtY2xuNzhnMzhjNW42c3JwZWNka244dTllZWhpbTZycmNkNG42NnJyZCAyMDU0MDNjOTcxZGM1ZWYyMWVmZDgxYzFkNTM4NDljYWRmZDkwMWI3NWM3N2Q4ODk1NWQ5NjAwZjQ1ZjJhMDEzQGc",
+  "iCalUID": "tourism-news-6378-event@hanno.city.tecoli.com",
+  "id": "_ehnnasj9edmiqrj5etpiqdhj6ss2qpbmcln78g38c5n6srpecdkn8u9eehim6rrcd4n66rrd",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能カレンダー",
+    "email": "205403c971dc5ef21efd81c1d53849cadfd901b75c77d88955d9600f45f2a013@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "hanno-tourism.jp",
+    "url": "https://hanno-tourism.jp/news/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e4%bc%91%e6%a5%ad%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-2"
+  },
+  "start": {
+    "date": "2026-12-27"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ 年末年始休業のお知らせ",
+  "updated": "2026-12-24T22:27:31.515Z"
+}

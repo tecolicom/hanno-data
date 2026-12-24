@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-24T22:28:09.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🔄 Content updated (published: December 24, 2026 / previously listed: July 24, 2026)\nMain changes: The course date has been moved from August 28, 2026 to January 20, 2027. The application deadline has changed from August 24 to January 14, and a capacity of 20 people has been newly set.\n\nHanno City is holding a training course to develop workers who capture raccoons, an invasive alien species.\n\n【Date and time】January 20, 2027 (Wednesday), 1:30 p.m. to 4:00 p.m.\n\n【Venue】Fujimi District Government Center (Fujimi Chiku Gyōsei Sentā)\n\n【Eligibility】Residents or employees (age 18 and older) of Hanno City\n\n【Capacity】20 people\n\n【Application deadline】January 14, 2027 (Thursday)\n\n【How to apply】Contact the Agriculture Promotion Division with your name, address, phone number, and date of birth.\n\nUpon completing the training, you will receive a raccoon capture worker certificate. Please bring ID such as a driver's license on the day of training. The city will lend one trap per person. Any raccoons you capture can be brought to City Hall for disposal, and you will receive a bounty of 2,000 yen per animal (within budgeted limits). If you already have a worker certificate and wish to take a refresher course, you may also participate—please mention this when applying.\n\nSource (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/nogyoshinkoka/tyojutaisaku/choju/11587.html",
+  "end": {
+    "date": "2026-12-27"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2NHFqZ2RwZGNnc2ppZDFvNnAwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiNmYzNmUxOTc1MWMwNWNjZTk5ZmEwMDgyOGU0MjlmNDBmNmRiMTAwZTJkYmU0NDJiYzI2MjJhMjVkYTk3MzE2QGc",
+  "iCalUID": "oshirase-11587-d99486@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h64qjgdpdcgsjid1o6p06gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/nogyoshinkoka/tyojutaisaku/choju/11587.html"
+  },
+  "start": {
+    "date": "2026-12-26"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ Raccoon Capture Worker Training Course",
+  "updated": "2026-12-24T22:28:09.463Z"
+}

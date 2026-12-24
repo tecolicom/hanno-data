@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-24T22:27:29.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🆕 新着掲載 (公開日: 2026-12-24)\n\nAI による要約 (正確な情報は元記事をご確認ください)\n\n飯能市明るい選挙推進協議会では、1月を「明るい選挙推進強調月間」として、選挙・投票への関心を高めるための情報提供と啓発を行っています。\n\n【取り組み内容】\n\n・政治家の寄附禁止：政治家が選挙区内の人や団体にお金や物を贈ることは法律で禁止。有権者が政治家に寄附を求めることも禁止されています。年始の贈り物の季節特に注意が必要です。\n\n・明るい選挙啓発ポスターコンクール：市内小・中・高等学校の生徒から募集。令和8年度入賞作品を決定しました。\n\n・図書館展示：飯能市立図書館1階出入口周辺で令和8年1月5日（火曜日）から28日（木曜日）まで、政治・選挙関連図書を「小説から知る」「これから学ぶ」「くわしく学ぶ」「小・中・高校生向け」の4分類で展示・貸出。入賞ポスター作品も同時展示。開館時間は火～日曜日午前9時30分から午後6時まで。\n\n・期日前投票所：市役所本庁舎別館2階（午前8時30分～午後8時）、原市場地区行政センター、東吾野地区行政センター（いずれも午前9時30分～午後3時）の3か所。\n\n飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/senkyokanriiinkai/8897.html",
+  "end": {
+    "date": "2026-12-26"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOW83MHNqZWI5b2M4cGoycGI0ODFrNjJyamVkc242NnFia2Y0bjc4cGIzZHRtNmliajNkdG1nIDY3NDU5MTRiMjQzMjMxMTJhMTVmNDNkYzIwYjNhMGY0YTQ4MTdhZmQ4MDBjOGQxNjg3ZDBiZjBiN2Y4OTBjNjFAZw",
+  "iCalUID": "oshirase-8897-8b31ed@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9o70sjeb9oc8pj2pb481k62rjedsn66qbkf4n78pb3dtm6ibj3dtmg",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所",
+    "email": "6745914b24323112a15f43dc20b3a0f4a4817afd800c8d1687d0bf0b7f890c61@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/senkyokanriiinkai/8897.html"
+  },
+  "start": {
+    "date": "2026-12-25"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ 明るい選挙推進強調月間 ~さあ行こう未来を決める投票へ~",
+  "updated": "2026-12-24T22:27:30.000Z"
+}

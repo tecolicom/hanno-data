@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-24T22:28:08.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\nNEW (posted: December 24, 2026)\n\nHanno City's Bright Elections Promotion Council designates January as \"Bright Elections Promotion Month\" to raise awareness and provide information about elections and voting.\n\n【Activities】\n\n• Politicians' Gift Ban: It is illegal for politicians to give money or goods to people or organizations in their electoral district. Voters are also prohibited from requesting donations from politicians. Special caution is needed during the New Year gift-giving season.\n\n• Bright Elections Awareness Poster Contest: Entries were collected from elementary, middle, and high school students in the city. Award-winning works for Reiwa 8 have been decided.\n\n• Library Display: From January 5 (Tuesday) through 28 (Thursday) 2026, Hanno City Library (1st floor entrance area) will display politics and election-related books in four categories: \"Learning from Fiction,\" \"Getting Started,\" \"In Depth,\" and \"For Elementary, Middle & High School Students.\" Books available for borrowing. Winning poster entries will also be on display. Library hours: Tuesday–Sunday, 9:30 a.m.–6:00 p.m.\n\n• Early Voting Locations: (1) City Hall Annex, 2nd floor (8:30 a.m.–8:00 p.m.); (2) Haraichiiba District Administrative Center (9:30 a.m.–3:00 p.m.); (3) Higashi-Agano District Administrative Center (9:30 a.m.–3:00 p.m.).\n\nSource (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/senkyokanriiinkai/8897.html",
+  "end": {
+    "date": "2026-12-26"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOW83MHNqZWI5b2M4cGoycGI0ODFrNjJyamVkc242NnFia2Y0bjc4cGIzZHRtNmliajNkdG1nIGI2ZjM2ZTE5NzUxYzA1Y2NlOTlmYTAwODI4ZTQyOWY0MGY2ZGIxMDBlMmRiZTQ0MmJjMjYyMmEyNWRhOTczMTZAZw",
+  "iCalUID": "oshirase-8897-8b31ed@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9o70sjeb9oc8pj2pb481k62rjedsn66qbkf4n78pb3dtm6ibj3dtmg",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/senkyokanriiinkai/8897.html"
+  },
+  "start": {
+    "date": "2026-12-25"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ Bright Elections Promotion Month — Let's Go Vote for Our Future",
+  "updated": "2026-12-24T22:28:08.737Z"
+}
