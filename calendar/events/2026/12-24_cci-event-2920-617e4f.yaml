@@ -1,0 +1,38 @@
+uid: "cci-event-2920-617e4f@hanno.city.tecoli.com"
+summary: "ℹ️ Money Forwordクラウド会員優待サービスの改定のご案内"
+location: "飯能商工会議所"
+url: "https://www.hanno-cci.or.jp/xo_event/xo_event-2920/"
+dtstart: "2026-12-24"
+dtend: "2026-12-24"
+description: |-
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  Money Forwardクラウド会員優待サービス改定のご案内
+  
+  2026年12月より、Money Forwardクラウド会員優待サービスが改定されます。
+  
+  対象：導入2年目以降の利用者（導入1年目は従来通り）
+  
+  改定内容：
+  個人会員（非アクサ生命保険契約事業者）：1,960円→3,760円（年額相当）
+  法人会員（非アクサ生命保険契約事業者）：5,960円→8,960円（年額相当）
+  個人会員（アクサ生命保険契約事業者）：2,940円→5,640円（年額相当）
+  法人会員（アクサ生命保険契約事業者）：8,940円→13,440円（年額相当）
+  
+  変更理由：マネーフォワードクラウドの料金体系改定に伴うもの
+  
+  詳細確認：https://biz.moneyforward.com/support/plan/news/20260924.html
+  
+  https://www.hanno-cci.or.jp/xo_event/xo_event-2920/
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: hanno-cci-event
+  id: "2920"
+  url: "https://www.hanno-cci.or.jp/xo_event/xo_event-2920/"
+  category: "お知らせ"
+  summary_method: "llm-haiku-4-5"
+  content_hash: "sha256-617e4fb6febaaaa6"

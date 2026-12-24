@@ -302,6 +302,9 @@
   "https://hanno-tourism.jp/news/%e5%a5%a5%e3%82%80%e3%81%95%e3%81%97%e9%a3%af%e8%83%bd%e8%a6%b3%e5%85%89%e5%8d%94%e4%bc%9a-2026%ef%bc%88%e4%bb%a4%e5%92%8c8%ef%bc%89%e5%b9%b4%e5%ba%a6%e3%81%ae%e4%bc%91%e6%a5%ad%e6%97%a5%e3%81%ae": {
     "modified_gmt": "2026-06-24T02:56:35"
   },
+  "https://hanno-tourism.jp/news/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e4%bc%91%e6%a5%ad%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-2": {
+    "modified_gmt": "2026-12-24T04:04:50"
+  },
   "https://hanno-tourism.jp/news/%e7%89%a9%e8%aa%9e%e3%81%a8%e3%82%a2%e3%83%bc%e3%83%88%e3%81%ae%e4%b8%96%e7%95%8c%e3%81%b8%ef%bc%81%e3%80%8c%e3%83%a0%e3%83%bc%e3%83%9f%e3%83%b3%e3%83%90%e3%83%ac%e3%83%bc%e3%83%91%e3%83%bc%e3%82%af": {
     "modified_gmt": "2026-09-10T06:55:30"
   },
@@ -1000,8 +1003,8 @@
     "last_modified": "Wed, 09 Dec 2026 07:13:02 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/nogyoshinkoka/tyojutaisaku/choju/11587.html": {
-    "etag": "\"6a8802a6-c6a7\"",
-    "last_modified": "Fri, 21 Aug 2026 07:47:50 GMT"
+    "etag": "\"6b2d339e-c5d2\"",
+    "last_modified": "Thu, 24 Dec 2026 15:00:46 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/nogyoshinkoka/tyojutaisaku/choju/12114.html": {
     "etag": "\"6b2b3eb7-be8f\"",
@@ -1366,6 +1369,10 @@
   "https://www.city.hanno.lg.jp/soshikikarasagasu/kyoikubu/toshokan/14632.html": {
     "etag": "\"6b2b39e9-bd7c\"",
     "last_modified": "Wed, 23 Dec 2026 03:03:05 GMT"
+  },
+  "https://www.city.hanno.lg.jp/soshikikarasagasu/senkyokanriiinkai/8897.html": {
+    "etag": "\"6b2cc0ca-d07c\"",
+    "last_modified": "Thu, 24 Dec 2026 06:50:50 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/gyoseicenterkanrika/fujimichikugyoseicenter_kominkan/13584.html": {
     "etag": "\"6a79943b-bfd9\"",
@@ -1734,6 +1741,10 @@
   "https://www.city.hanno.lg.jp/soshikikarasagasu/somubu/shokuinka/13007.html": {
     "etag": "\"6a702999-d6e1\"",
     "last_modified": "Mon, 03 Aug 2026 05:39:37 GMT"
+  },
+  "https://www.city.hanno.lg.jp/soshikikarasagasu/somubu/shokuinka/jinji/5860.html": {
+    "etag": "\"6b2cc9fb-d4df\"",
+    "last_modified": "Thu, 24 Dec 2026 07:30:03 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/somubu/shuzeika/13555.html": {
     "etag": "\"6a4c8283-bea7\"",
