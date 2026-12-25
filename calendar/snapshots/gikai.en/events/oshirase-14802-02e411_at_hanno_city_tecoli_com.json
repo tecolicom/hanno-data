@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-25T22:26:05.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🆕 New (Posted: December 25, 2026)\n\nPlease view the performance at Haraichiba District Administrative Center.\n\nThere was an error in the January issue of Hanno City News regarding the viewing location and time for the \"Ishihara Daishingaku Lion Dance\" (Ishihara's grand ceremonial lion dance). We sincerely apologize.\n\nThe Ishihara Daishingaku Lion Dance will be performed on Sunday, January 10, 2027 (Reiwa 9). This year, the general public can only view the performance at Haraichiba District Administrative Center.\n\nThere will be no lion dance performance at Haraichiba Welfare Center this year.\n\nThe Ishihara Daishingaku Lion Dance is performed at the homes and other locations of local residents in the Ishikura and Haraichiba districts. For this reason, the public cannot view the lion dance at private homes. Viewing is limited to Haraichiba District Administrative Center only, as mentioned above.\n\nThe performance at Haraichiba District Administrative Center is scheduled to begin at 10:30 a.m. on January 10, 2027. The time is approximate, so if you wish to view the performance, please arrive early.\n\nSource (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kyoikubu/hakubutsukan/bunkazaitanto/14802.html",
+  "end": {
+    "date": "2026-12-27"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Z3MzMGNoZDYwcDZhZDFoNjUwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiNmYzNmUxOTc1MWMwNWNjZTk5ZmEwMDgyOGU0MjlmNDBmNmRiMTAwZTJkYmU0NDJiYzI2MjJhMjVkYTk3MzE2QGc",
+  "iCalUID": "oshirase-14802-02e411@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6gs30chd60p6ad1h6506gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/kyoikubu/hakubutsukan/bunkazaitanto/14802.html"
+  },
+  "start": {
+    "date": "2026-12-26"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ Viewing location for Ishihara Daishingaku Lion Dance",
+  "updated": "2026-12-25T22:26:05.755Z"
+}

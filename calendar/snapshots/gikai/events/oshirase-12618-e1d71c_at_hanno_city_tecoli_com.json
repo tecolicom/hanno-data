@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-25T22:25:09.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🆕 新着掲載 (公開日: 2026-12-21)\n\nAI による要約 (正確な情報は元記事をご確認ください)\n\n介護業務の基本知識・技術を学ぶ4日間の研修を開催します。費用は無料です。\n\n【対象】介護に興味関心のある飯能市民、飯能市内の介護事業所での就労を検討している方\n\n【日時】令和9年2月15日（月曜日）、16日（火曜日）、18日（木曜日）、19日（金曜日）\n・1日目 10時から16時30分\n・2日目から4日目 9時30分から16時30分\n\n【会場】飯能市富士見地区行政センター 1階集会室\n\n【持ち物】筆記用具、昼食、飲み物\n\n【申込期間】令和9年1月5日（火曜日）から1月31日（日曜日）（申込状況により延長の場合あり）\n\n【申込方法】電話（048-871-9931 シグマスタッフ）、WEB（シグマスタッフホームページ）、郵送のいずれか\n\n希望者には就労支援も行います。\n\n飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/kaigofukushika/ninteikyufu/12618.html",
+  "end": {
+    "date": "2026-12-27"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2OHIzMmUxZGNrb204ZHBoY2QwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSA2NzQ1OTE0YjI0MzIzMTEyYTE1ZjQzZGMyMGIzYTBmNGE0ODE3YWZkODAwYzhkMTY4N2QwYmYwYjdmODkwYzYxQGc",
+  "iCalUID": "oshirase-12618-e1d71c@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h68r32e1dckom8dphcd06gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所",
+    "email": "6745914b24323112a15f43dc20b3a0f4a4817afd800c8d1687d0bf0b7f890c61@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/kaigofukushika/ninteikyufu/12618.html"
+  },
+  "start": {
+    "date": "2026-12-26"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ 介護に関する入門的研修",
+  "updated": "2026-12-25T22:25:10.308Z"
+}

@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-25T22:26:04.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🔄 Content Updated (Published: December 25, 2026 / Previous: December 22, 2026)\nMain Change: Road closure lifted on December 25, 2026 (Reiwa 8).\n\nRoad Closure Lifted: Hanno Municipal Road District 8 Line 69 (Arima Dam Right Bank Road)\n\nThe road closure on Hanno Municipal Road District 8 Line 69 (Arima Dam Right Bank Road), which was closed from December 21, 2026 (Reiwa 8) due to icy road conditions from snow accumulation, has been lifted as of December 25, 2026 (Reiwa 8). We are notifying you of this change.\n\nMap attached\n\nSource (Japanese): https://www.city.hanno.lg.jp/emergency/14779.html",
+  "end": {
+    "date": "2026-12-27"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Z3JqZWU5ZGNsajNjcDFuNjUwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiNmYzNmUxOTc1MWMwNWNjZTk5ZmEwMDgyOGU0MjlmNDBmNmRiMTAwZTJkYmU0NDJiYzI2MjJhMjVkYTk3MzE2QGc",
+  "iCalUID": "oshirase-14779-ef6d71@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6grjee9dclj3cp1n6506gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/emergency/14779.html"
+  },
+  "start": {
+    "date": "2026-12-26"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ 【Road Information】Road Closure Lifted (Arima Dam Right Bank Road)",
+  "updated": "2026-12-25T22:26:05.133Z"
+}
