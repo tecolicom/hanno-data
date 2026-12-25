@@ -32,3 +32,26 @@ source:
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-25"
   supersedes: "oshirase-14533-d1419e@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Saitama Prefecture: Emergency support subsidy for small and medium businesses affected by Middle East situation (price surge and supply shortages)"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content Update (Published: December 25, 2026 / Previous: October 21, 2026)
+      Main change: The closing time for the second application period is now clearly stated as 4:00 PM.
+      
+      This subsidy is for small and medium enterprises with their head office in Saitama Prefecture whose profit margins have declined due to price increases and supply shortages of oil-derived products stemming from the Middle East situation. Eligible expenses include increased costs of oil-derived product materials, price differences from switching to alternative products, and equipment investment costs for alternative product adaptation.
+      
+      Eligible applicants: Small and medium enterprises registered with their head office in Saitama Prefecture whose profit margin in the most recent one month has decreased by 5% or more compared to the same month in the previous year, without being able to pass costs to customers (assessed for any month from March 2026 through the application month).
+      
+      Application period for Phase 2: December 21, 2026 (Monday) to February 5, 2027 (Friday) at 4:00 PM. Phase 1 (September 25–November 6, 2026) has already closed.
+      
+      Inquiries: Middle East Situation Emergency Support Subsidy Call Center (Small and Medium Business Division)
+      Phone: 050-1752-8336 (9:00 AM–5:00 PM; closed Saturdays, Sundays, national holidays, and year-end/New Year period)
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kankyokeizaibu/sangyoshinkoka/14533.html
+    translation_hash: "sha256-5eec7e39d4394cfb"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-25T22:25:43.353867Z"
+    format_version: 3

@@ -28,3 +28,23 @@ source:
   summary_method: "full"
   publish_date: "2026-12-25"
   supersedes: "oshirase-14779-4404bf@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ 【Road Information】Road Closure Lifted (Arima Dam Right Bank Road)"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content Updated (Published: December 25, 2026 / Previous: December 22, 2026)
+      Main Change: Road closure lifted on December 25, 2026 (Reiwa 8).
+      
+      Road Closure Lifted: Hanno Municipal Road District 8 Line 69 (Arima Dam Right Bank Road)
+      
+      The road closure on Hanno Municipal Road District 8 Line 69 (Arima Dam Right Bank Road), which was closed from December 21, 2026 (Reiwa 8) due to icy road conditions from snow accumulation, has been lifted as of December 25, 2026 (Reiwa 8). We are notifying you of this change.
+      
+      Map attached
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/emergency/14779.html
+    translation_hash: "sha256-a35cf5887c01e17c"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-25T22:25:48.493360Z"
+    format_version: 3

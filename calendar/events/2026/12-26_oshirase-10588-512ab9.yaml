@@ -48,3 +48,43 @@ source:
   summary_method: "full"
   publish_date: "2026-12-24"
   supersedes: "oshirase-10588-5c933a@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Sugo-ashi Event: Walk around Hanno River and Asahi Mountain Viewpoint Park, February 24, 2027 (Wednesday)"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content Updated (Published: December 24, 2026 / Previously posted: September 22, 2026)
+      Major changes: Date changed from November 25 to February 24; route changed to walk around Hanno River and Asahi Mountain Viewpoint Park; distance shortened from about 14 km to about 12 km; planned time shortened from about 4 hours to about 3.5 hours; application deadline changed from November 21 to February 20; transit IC card added to required items.
+      
+      【Event Details】
+      
+      Date: February 24 (Wednesday)
+      
+      Meeting time: 10:00 a.m.
+      
+      Meeting place: West parking lot of Hanno City Hall
+      
+      Route: Hanno City Hall → Hanno River → Asahi Mountain Viewpoint Park → Yuuhi Mountain Park → in front of Kanji Temple → Kiyokawa Bridge → Yaoroshi → Hanno City Hall
+      
+      Distance: About 12 kilometers
+      
+      Planned time: About 3.5 hours
+      
+      Participation fee: 200 yen (insurance, etc.; collected on the day)
+      
+      What to bring: Packed lunch, beverages, rain gear, Sugo-ashi handbook (if you have one), transit IC card (for participants using public transportation)
+      
+      Application: Apply to ASA Hanno by February 20 (Saturday). Phone: 042-972-4701 / Fax: 042-974-2190
+      
+      Weather cancellation check: On the day of the event, check with ASA Hanno after 9:00 a.m. for any cancellations due to weather or other reasons.
+      
+      Inquiries: Onda, 090-2205-8073
+      
+      Organized by: Hanno Walking Club
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/hokencenter/10588.html
+    translation_hash: "sha256-cea19e5b08926492"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-25T22:25:25.814610Z"
+    format_version: 3

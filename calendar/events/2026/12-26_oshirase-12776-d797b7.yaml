@@ -57,3 +57,51 @@ source:
   content_hash: "sha256-d797b70fbac5594e"
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-25"
+translations:
+  en:
+    summary: "ℹ️ Year-end and New Year parking and access status at Hanno parks"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 New (Posted: December 25, 2026)
+      
+      Parking and access information for Hanno City parks during the year-end and New Year period.
+      
+      【Asu Sports Park】
+      • Front (tennis court side): Open (8:00 AM – 6:00 PM)
+      • West side (riverside upper area): Closed December 28 – January 4; normal service from January 5
+      
+      【Civic Gymnasium Parking Lot】
+      Closed December 28 – January 4; normal service from January 5
+      
+      【Tove Jansson Akebono Children's Forest Park】
+      Closed for the year (closed December 28 – January 6); no entry to the park
+      
+      【Iwasawa Sports Park】
+      Closed December 28 – January 4; normal service from January 5
+      
+      【Central Park】West and East sides
+      • December 29–30: Closed
+      • December 31: Open 8:00 AM through the following day
+      • January 1: Open from the previous day; closes at 6:00 PM
+      • January 2–3: Closed
+      • January 4 onward: Normal service (8:00 AM – 9:30 PM)
+      ※ Gates will close even if vehicles remain parked
+      
+      【Asahi-yama Observatory Park】
+      Closed from December 28 at 6:00 PM through January 3
+      ※ Please avoid use during nighttime hours (9:00 PM – 5:00 AM)
+      
+      【Misugi-dai Park】
+      Closed December 28 – January 4; normal service from January 5
+      
+      【Ryūgai-zan Park · Nagata-dai Central Park · Naguris Community Park】
+      Open (normal service throughout the year-end and New Year period)
+      
+      Thank you for your understanding and cooperation.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/ijikanrika/kouen/12776.html
+    translation_hash: "sha256-0cf2c1b7494da8bd"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-25T22:25:34.337405Z"
+    format_version: 3

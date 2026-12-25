@@ -32,3 +32,28 @@ source:
   content_hash: "sha256-02e411406e8c073d"
   summary_method: "full"
   publish_date: "2026-12-25"
+translations:
+  en:
+    summary: "ℹ️ Viewing location for Ishihara Daishingaku Lion Dance"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 New (Posted: December 25, 2026)
+      
+      Please view the performance at Haraichiba District Administrative Center.
+      
+      There was an error in the January issue of Hanno City News regarding the viewing location and time for the "Ishihara Daishingaku Lion Dance" (Ishihara's grand ceremonial lion dance). We sincerely apologize.
+      
+      The Ishihara Daishingaku Lion Dance will be performed on Sunday, January 10, 2027 (Reiwa 9). This year, the general public can only view the performance at Haraichiba District Administrative Center.
+      
+      There will be no lion dance performance at Haraichiba Welfare Center this year.
+      
+      The Ishihara Daishingaku Lion Dance is performed at the homes and other locations of local residents in the Ishikura and Haraichiba districts. For this reason, the public cannot view the lion dance at private homes. Viewing is limited to Haraichiba District Administrative Center only, as mentioned above.
+      
+      The performance at Haraichiba District Administrative Center is scheduled to begin at 10:30 a.m. on January 10, 2027. The time is approximate, so if you wish to view the performance, please arrive early.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kyoikubu/hakubutsukan/bunkazaitanto/14802.html
+    translation_hash: "sha256-387baf0e56e5bcf6"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-25T22:25:52.055874Z"
+    format_version: 3

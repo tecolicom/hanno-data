@@ -28,3 +28,23 @@ source:
   summary_method: "full"
   publish_date: "2026-12-25"
   supersedes: "oshirase-14776-dc3ecc@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Road Status Update: Road Closure Lifted (Shomaru Pass)"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content Updated (Published: December 25, 2026 / Previous: December 22, 2026)
+      Key Change: Road closure lifted on December 25. Please watch for winter ice and falling rocks.
+      
+      Hanno City Road District 8 Line 129 (Shomaru Pass) — Closure Lifted
+      
+      Hanno City Road District 8 Line 129 (from near Naguri Genki Plaza to near the summit of Shomaru Pass) has been closed since December 21, 2026 (Reiwa 8) due to snow and icy road conditions. We are pleased to inform you that the closure has been lifted as of December 25, 2026 (Reiwa 8).
+      
+      Please note that in winter, road surfaces may freeze. There is also a risk of falling rocks and uneven road surfaces in some areas. Please exercise caution when traveling through this route.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/emergency/14776.html
+    translation_hash: "sha256-9a8131523f7eb30a"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-25T22:25:46.205552Z"
+    format_version: 3

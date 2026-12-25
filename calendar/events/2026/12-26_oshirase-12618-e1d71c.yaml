@@ -40,3 +40,34 @@ source:
   content_hash: "sha256-e1d71c946350951d"
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-21"
+translations:
+  en:
+    summary: "ℹ️ Introductory training on care work"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 Newly posted (Published: December 21, 2026)
+      
+      We are holding a 4-day training course to learn basic knowledge and techniques for care work. The training is free.
+      
+      【Target】Hanno City residents interested in care work, or those considering employment at a care facility in Hanno City
+      
+      【Date and time】February 15 (Monday), 16 (Tuesday), 18 (Thursday), 19 (Friday), 2027 (Reiwa 9)
+      • Day 1: 10:00 AM – 4:30 PM
+      • Days 2–4: 9:30 AM – 4:30 PM
+      
+      【Venue】Hanno City Fujimi District Administrative Center, 1st Floor Conference Room
+      
+      【What to bring】Writing utensils, lunch, beverages
+      
+      【Application period】January 5 (Tuesday) – January 31 (Sunday), 2027 (Reiwa 9) (may be extended depending on application status)
+      
+      【How to apply】Phone (048-871-9931, Sigma Staff), website (Sigma Staff homepage), or mail
+      
+      For those interested, employment support is also available.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/kaigofukushika/ninteikyufu/12618.html
+    translation_hash: "sha256-24c6c9f4b9bdef76"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-25T22:25:29.329990Z"
+    format_version: 3

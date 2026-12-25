@@ -32,3 +32,25 @@ source:
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-24"
   supersedes: "oshirase-14134-c65b69@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Sugo-ashi Event: February 16, 2027 (Tuesday) Sugo-ashi Relaxed Walk February"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content Updated (Published: December 24, 2026 / Previous: September 22, 2026)
+      Main change: Course (1) now includes "Nakayama-nishi Signal," "Yatsuda," and "Hongo Water Purification Plant."
+      
+      The Sugo-ashi Relaxed Walk for February will be held on February 16, 2027 (Reiwa 9) on Tuesday. Gather at 10:00 at the west parking lot of Hanno City Hall. Depending on weather and number of participants, you will walk one of the following courses.
+      
+      【Course (1)】City Hall → Benzaiten → Chikokuji Temple → Nakayama-nishi Signal → Yatsuda → Ninin-ji Temple → Central Park → Hongo Water Purification Plant → Hanno River Stepping Stone Bridge → Hanno Station → Higashi-Hanno Station → City Hall
+      
+      【Course (2)】City Hall → Within Hanno (Shimokaji, Futayanagi, Kaji, etc.) → Within Iruma City (Shinko, Noda, etc.) → Fushiko Station (return by train)
+      
+      Distance approximately 7 kilometers, planned time approximately 2.5 hours. Free of charge (insurance at your own expense). Bring: drinks, rain gear, transit IC card, Sugo-ashi Handbook (if you have one). Walk-in participation (arrive by the start time). To confirm cancellations due to weather or other reasons, check the Hanno Walking Club website or contact Onda after 3:00 PM the day before. Inquiries: Onda 090-2205-8073. Organized by: Hanno Walking Club
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/hokencenter/14134.html
+    translation_hash: "sha256-9bdda271936b6ca8"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-25T22:25:39.291698Z"
+    format_version: 3
