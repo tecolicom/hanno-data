@@ -1,0 +1,50 @@
+uid: "oshirase-10588-512ab9@hanno.city.tecoli.com"
+summary: "ℹ️ スゴ足イベント 2027年2月24日（水曜日）飯能河原とあさひ山展望公園を歩く"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/hokencenter/10588.html"
+dtstart: "2026-12-26"
+dtend: "2026-12-26"
+description: |-
+  🔄 内容更新 (公開日: 2026-12-24 / 前回掲載: 2026-09-22)
+  主な変更: 期日が11月25日から2月24日に変更、コースが飯能河原とあさひ山展望公園を歩くルートに変更、距離が約14キロから約12キロに短縮、予定時間が約4時間から約3.5時間に短縮、申込期限が11月21日から2月20日に変更、持ち物に交通系ICカードが追加されました。
+  
+  ## イベント内容
+  
+  	期日 2月24日(水曜日)
+  
+  	集合時間 10時
+  
+  	集合場所 飯能市役所西側駐車場
+  
+  	コース 飯能市役所 → 飯能河原 → あさひ山展望公園 → ゆうひ山公園 → 歓喜寺前 → きよかわ橋 → 矢颪 → 飯能市役所
+  
+  	距離  約12キロメートル
+  
+  	予定時間 約3.5時間
+  
+  	参加費 200円(保険代等、当日集金)
+  
+  	持ち物   弁当、飲み物、雨具、スゴ足手帳(お持ちの方)、交通系ICカード(公共交通機関を利用するコース)
+  
+  	申し込み  2月20日(土曜日）までにASA飯能へ 電話 042-972-4701 ファクス 042-974-2190
+  
+  	中止の確認  天候等による中止の確認は、当日朝9時以降にASA飯能へ
+  
+  	問い合わせ 恩田 090-2205-8073
+  
+  	主催  飯能ウオーキング倶楽部
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/hokencenter/10588.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "10588"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/hokencenter/10588.html"
+  fetched_at: "2026-12-25T22:23:55.189047Z"
+  content_hash: "sha256-512ab9a78f2cf849"
+  summary_method: "full"
+  publish_date: "2026-12-24"
+  supersedes: "oshirase-10588-5c933a@hanno.city.tecoli.com"

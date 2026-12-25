@@ -1,0 +1,42 @@
+uid: "oshirase-12618-e1d71c@hanno.city.tecoli.com"
+summary: "ℹ️ 介護に関する入門的研修"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/kaigofukushika/ninteikyufu/12618.html"
+dtstart: "2026-12-26"
+dtend: "2026-12-26"
+description: |-
+  🆕 新着掲載 (公開日: 2026-12-21)
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  介護業務の基本知識・技術を学ぶ4日間の研修を開催します。費用は無料です。
+  
+  【対象】介護に興味関心のある飯能市民、飯能市内の介護事業所での就労を検討している方
+  
+  【日時】令和9年2月15日（月曜日）、16日（火曜日）、18日（木曜日）、19日（金曜日）
+  ・1日目 10時から16時30分
+  ・2日目から4日目 9時30分から16時30分
+  
+  【会場】飯能市富士見地区行政センター 1階集会室
+  
+  【持ち物】筆記用具、昼食、飲み物
+  
+  【申込期間】令和9年1月5日（火曜日）から1月31日（日曜日）（申込状況により延長の場合あり）
+  
+  【申込方法】電話（048-871-9931 シグマスタッフ）、WEB（シグマスタッフホームページ）、郵送のいずれか
+  
+  希望者には就労支援も行います。
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/kaigofukushika/ninteikyufu/12618.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "12618"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/kaigofukushika/ninteikyufu/12618.html"
+  fetched_at: "2026-12-25T22:24:01.992607Z"
+  content_hash: "sha256-e1d71c946350951d"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-21"
