@@ -23,3 +23,18 @@ source:
   fetched_at: "2026-12-26T21:17:56.874810Z"
   modified_gmt: "2026-12-26T05:24:24"
   content_hash: "sha256-8f1f2f77af049b2b"
+translations:
+  en:
+    summary: "📢 Kitchen Car and Weekly Market at Hanno City Hall – January Schedule"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Okumushi Hanno Tourism Association
+      
+      🆕 Newly posted (Published: December 26, 2026)
+      
+      Hanno City Hall will host a kitchen car and weekly market in January. You can enjoy food from vendors you normally only find at special events, now at City Hall. Detailed dates, times, and participating vendors are not included in this announcement.
+    translation_hash: "sha256-c5e1fe47931f299b"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-26T21:21:34.738784Z"
+    format_version: 3
