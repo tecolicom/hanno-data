@@ -1,0 +1,26 @@
+uid: "oshirase-14719-2c253e@hanno.city.tecoli.com"
+summary: "ℹ️ 調理師の方は調理師業務従事者届を出しましょう！"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/hokencenter/14719.html"
+dtstart: "2026-12-29"
+dtend: "2026-12-29"
+description: |-
+  🆕 新着掲載 (公開日: 2026-12-28)
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  調理師業務従事者届の届出期間は令和9年1月1日金曜日から令和9年1月15日金曜日までです。県内の飲食店や給食施設などで調理業務に従事している調理師は、調理師法第5条の2に基づき、2年ごとに就業地の都道府県知事に届け出ることが義務付けられています。届出方法は、埼玉県電子申請・届出サービス（オンライン）または埼玉県調理師会（郵送・ファクス・持参）のいずれかで、令和9年1月15日までに行ってください。問い合わせ先は一般社団法人埼玉県調理師会（電話 048-862-6443）または埼玉県健康長寿課（電話 048-830-3582）です。
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/hokencenter/14719.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "14719"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/hokencenter/14719.html"
+  fetched_at: "2026-12-27T21:48:05.775334Z"
+  content_hash: "sha256-2c253ed7ca580a64"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-28"
