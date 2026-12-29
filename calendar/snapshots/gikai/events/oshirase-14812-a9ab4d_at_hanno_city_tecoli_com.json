@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-29T01:27:14.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🆕 新着掲載 (公開日: 2026-12-28)\n\n## 立候補予定者説明会\n\n説明会の開催方法が変わります\n\nインターネットによるオンデマンド形式で開催します。\n\n(会場での説明会は実施しません)\n\n日時  令和9年2月9日(火曜日)   午後1時から\n\n参加方法「埼玉県電子申請・届出サービス」により参加登録をお願いします。\n\n【令和9年1月13日（水曜日）開始】\n\n詳しくは埼玉県庁HPを参照下さい。\n\n埼玉県庁HP 統一地方選挙のお知らせ\n\n飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/senkyokanriiinkai/kengisen/14812.html",
+  "end": {
+    "date": "2026-12-30"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Z3MzMmNoZGM0c20yb2hrY2gwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSA2NzQ1OTE0YjI0MzIzMTEyYTE1ZjQzZGMyMGIzYTBmNGE0ODE3YWZkODAwYzhkMTY4N2QwYmYwYjdmODkwYzYxQGc",
+  "iCalUID": "oshirase-14812-a9ab4d@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6gs32chdc4sm2ohkch06gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所",
+    "email": "6745914b24323112a15f43dc20b3a0f4a4817afd800c8d1687d0bf0b7f890c61@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/senkyokanriiinkai/kengisen/14812.html"
+  },
+  "start": {
+    "date": "2026-12-29"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ 立候補予定者の皆さまへ",
+  "updated": "2026-12-29T01:27:15.221Z"
+}

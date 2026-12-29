@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-29T01:27:55.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🆕 New (Published: December 28, 2026)\n\nProspective Candidate Briefing Session\n\nThe briefing session format has changed.\n\nIt will be held as an on-demand online session.\n\n(There will be no in-person briefing session)\n\nDate and time: February 9, 2027 (Reiwa 9), Tuesday, 1:00 p.m.\n\nHow to participate: Please register through the \"Saitama Prefecture Electronic Application and Notification Service.\"\n\n【Registration opens January 13, 2027 (Wednesday)】\n\nFor details, please refer to the Saitama Prefecture website.\n\nSaitama Prefecture website – Unified Local Elections Notice\n\nSource (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/senkyokanriiinkai/kengisen/14812.html",
+  "end": {
+    "date": "2026-12-30"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Z3MzMmNoZGM0c20yb2hrY2gwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiNmYzNmUxOTc1MWMwNWNjZTk5ZmEwMDgyOGU0MjlmNDBmNmRiMTAwZTJkYmU0NDJiYzI2MjJhMjVkYTk3MzE2QGc",
+  "iCalUID": "oshirase-14812-a9ab4d@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6gs32chdc4sm2ohkch06gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/senkyokanriiinkai/kengisen/14812.html"
+  },
+  "start": {
+    "date": "2026-12-29"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ Notice for Prospective Candidates",
+  "updated": "2026-12-29T01:27:55.996Z"
+}

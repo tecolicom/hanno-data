@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-29T01:27:55.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🆕 New (Posted: December 18, 2026)\n\nOn February 6, 2027 (Reiwa 9), from 11:00 a.m. to 4:00 p.m., the \"Saitama Bus Company Bus Driver Recruitment Job Fair\" will be held at Hall A + B on the 1st floor of Socio Square (8 minutes on foot from Chichibu Railway's Socio Distribution Center Station). Thirteen bus companies from within and outside Saitama Prefecture will participate. The event welcomes people with no bus industry experience. Many companies will be exhibiting, including those that accept applications with just an ordinary driver's license and those that offer large-vehicle license acquisition support programs. You can speak directly with human resources staff about job details that job ads don't cover. Reception is from 10:45 a.m. to 3:30 p.m. We look forward to seeing people interested in working in Saitama Prefecture. For inquiries, contact Aidem Corporation at 03-5323-6711.\n\nSource (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/toshikeikakuka/koutuseisaku/14757.html",
+  "end": {
+    "date": "2026-12-30"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Z3JqYWRwZGNvczMwcDFuYzUwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiNmYzNmUxOTc1MWMwNWNjZTk5ZmEwMDgyOGU0MjlmNDBmNmRiMTAwZTJkYmU0NDJiYzI2MjJhMjVkYTk3MzE2QGc",
+  "iCalUID": "oshirase-14757-f80d7a@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6grjadpdcos30p1nc506gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/toshikeikakuka/koutuseisaku/14757.html"
+  },
+  "start": {
+    "date": "2026-12-29"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ Become a bus driver with zero experience! Saitama bus company job fair coming",
+  "updated": "2026-12-29T01:27:55.311Z"
+}

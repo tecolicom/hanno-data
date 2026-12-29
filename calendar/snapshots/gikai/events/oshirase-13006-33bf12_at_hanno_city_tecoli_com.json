@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-29T01:27:13.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "🔄 内容更新 (公開日: 2026-12-28 / 前回掲載: 2026-12-23)\n主な変更: マイナポータルの特例転出手続きが飯能市電子申請・届出サービスで受付開始されました。\n\nAI による要約 (正確な情報は元記事をご確認ください)\n\n飯能市で利用できるオンライン手続・便利なサービスをまとめたページです。\n\n【オンラインでできる手続き】\n飯能市電子申請・届出サービスでは、市役所の申請・届出の一部を24時間365日インターネットから行えます。カテゴリーやキーワードで手続を検索可能です。\n\nマイナポータルは緊急メンテナンス中（令和8年12月22日時点）でアクセスできませんが、令和8年12月28日時点で特例転出手続きのみ電子申請・届出サービスで受付開始しました。\n\n公共施設予約システムでは、公共施設の利用予約、抽選申込、空き状況確認ができます。\n\n【便利なサービス】\n・マイナンバーカードでコンビニ交付サービス利用可（住民票等を平日・休日24時間取得可、メンテナンス時除く）\n・飯能市GIS（地理情報システム）で都市計画、ハザードマップ等を閲覧可\n・飯能市メール配信サービスで市からの情報をメール配信\n・道路緊急ダイヤル（#9910）で道路損傷を24時間受付（LINE通報も可）\n・手続きナビで転入・結婚など状況別に必要手続をナビゲート\n・「ネコの目ドットコム」で市民課窓口の混雑状況・呼出番号を確認可\n\n【利用実績】（令和5年度4月1日から令和6年3月31日）\nオンライン手続数155件（前年度135件）、オンライン手続総件数86,643件（前年度78,262件）\n\n飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13006.html",
+  "end": {
+    "date": "2026-12-30"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Y28zMGRoZDZjcG00cGhoNjkwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSA2NzQ1OTE0YjI0MzIzMTEyYTE1ZjQzZGMyMGIzYTBmNGE0ODE3YWZkODAwYzhkMTY4N2QwYmYwYjdmODkwYzYxQGc",
+  "iCalUID": "oshirase-13006-33bf12@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6co30dhd6cpm4phh6906gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所",
+    "email": "6745914b24323112a15f43dc20b3a0f4a4817afd800c8d1687d0bf0b7f890c61@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13006.html"
+  },
+  "start": {
+    "date": "2026-12-29"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ オンライン飯能市役所",
+  "updated": "2026-12-29T01:27:13.932Z"
+}

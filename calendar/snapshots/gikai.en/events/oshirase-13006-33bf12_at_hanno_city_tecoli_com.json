@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-29T01:27:54.000Z",
+  "creator": {
+    "email": "myhanno-bot@city-tecoli.iam.gserviceaccount.com"
+  },
+  "description": "Automated translation (refer to source for accuracy)\n\n🔄 Content Update (Published: December 28, 2026 / Previous: December 23, 2026)\nMain Change: Special moving-out procedures via My Number Portal now being accepted through Hanno City Electronic Application and Notification Service.\n\nThis page collects online procedures and convenient services available in Hanno City.\n\n【Online Procedures Available】\nThrough Hanno City's Electronic Application and Notification Service, you can handle certain municipal applications and notifications 24 hours, 365 days via the internet. You can search procedures by category or keyword.\n\nMy Number Portal was under emergency maintenance (as of December 22, 2026 Reiwa 8) and inaccessible, but as of December 28, 2026, special moving-out procedures only began being accepted through the Electronic Application and Notification Service.\n\nThe Public Facility Reservation System lets you make reservations for public facilities, enter lottery applications, and check availability.\n\n【Convenient Services】\n• Convenience store document issuance with My Number Card (get resident certificates, etc. 24 hours on weekdays and weekends, except during maintenance)\n• Hanno City GIS (Geographic Information System) to view urban planning maps, hazard maps, and more\n• Hanno City Email Distribution Service for municipal information delivered by email\n• Road Emergency Hotline (#9910) accepts reports of road damage 24 hours (LINE reports also accepted)\n• Procedure Navigator guides you through necessary steps by situation (moving in, marriage, etc.)\n• \"Neko no Me Dot Com\" to check Citizen Affairs counter congestion and call numbers\n\n【Usage Results】(April 1, 2025 to March 31, 2026)\nOnline procedures: 155 cases (previous year 135); Total online procedure volume: 86,643 cases (previous year 78,262)\n\nSource (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13006.html",
+  "end": {
+    "date": "2026-12-30"
+  },
+  "eventType": "default",
+  "htmlLink": "https://www.google.com/calendar/event?eid=X2R0cG1ncWJpYzVwbWFiOWg2Y28zMGRoZDZjcG00cGhoNjkwNmdvYmVkcG5pc29yOWVoc2lzdDM1Y2RubW9xOWVjZG5tcSBiNmYzNmUxOTc1MWMwNWNjZTk5ZmEwMDgyOGU0MjlmNDBmNmRiMTAwZTJkYmU0NDJiYzI2MjJhMjVkYTk3MzE2QGc",
+  "iCalUID": "oshirase-13006-33bf12@hanno.city.tecoli.com",
+  "id": "_dtpmgqbic5pmab9h6co30dhd6cpm4phh6906gobedpnisor9ehsist35cdnmoq9ecdnmq",
+  "kind": "calendar#event",
+  "organizer": {
+    "displayName": "飯能市役所（EN）",
+    "email": "b6f36e19751c05cce99fa00828e429f40f6db100e2dbe442bc2622a25da97316@group.calendar.google.com",
+    "self": true
+  },
+  "reminders": {
+    "useDefault": false
+  },
+  "sequence": 0,
+  "source": {
+    "title": "www.city.hanno.lg.jp",
+    "url": "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13006.html"
+  },
+  "start": {
+    "date": "2026-12-29"
+  },
+  "status": "confirmed",
+  "summary": "ℹ️ Online Hanno City Hall",
+  "updated": "2026-12-29T01:27:54.753Z"
+}
