@@ -1,0 +1,46 @@
+uid: "oshirase-13006-33bf12@hanno.city.tecoli.com"
+summary: "ℹ️ オンライン飯能市役所"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13006.html"
+dtstart: "2026-12-29"
+dtend: "2026-12-29"
+description: |-
+  🔄 内容更新 (公開日: 2026-12-28 / 前回掲載: 2026-12-23)
+  主な変更: マイナポータルの特例転出手続きが飯能市電子申請・届出サービスで受付開始されました。
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  飯能市で利用できるオンライン手続・便利なサービスをまとめたページです。
+  
+  【オンラインでできる手続き】
+  飯能市電子申請・届出サービスでは、市役所の申請・届出の一部を24時間365日インターネットから行えます。カテゴリーやキーワードで手続を検索可能です。
+  
+  マイナポータルは緊急メンテナンス中（令和8年12月22日時点）でアクセスできませんが、令和8年12月28日時点で特例転出手続きのみ電子申請・届出サービスで受付開始しました。
+  
+  公共施設予約システムでは、公共施設の利用予約、抽選申込、空き状況確認ができます。
+  
+  【便利なサービス】
+  ・マイナンバーカードでコンビニ交付サービス利用可（住民票等を平日・休日24時間取得可、メンテナンス時除く）
+  ・飯能市GIS（地理情報システム）で都市計画、ハザードマップ等を閲覧可
+  ・飯能市メール配信サービスで市からの情報をメール配信
+  ・道路緊急ダイヤル（#9910）で道路損傷を24時間受付（LINE通報も可）
+  ・手続きナビで転入・結婚など状況別に必要手続をナビゲート
+  ・「ネコの目ドットコム」で市民課窓口の混雑状況・呼出番号を確認可
+  
+  【利用実績】（令和5年度4月1日から令和6年3月31日）
+  オンライン手続数155件（前年度135件）、オンライン手続総件数86,643件（前年度78,262件）
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13006.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "13006"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13006.html"
+  fetched_at: "2026-12-29T01:25:50.773300Z"
+  content_hash: "sha256-33bf1266bbb4034d"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-28"
+  supersedes: "oshirase-13006-cad229@hanno.city.tecoli.com"

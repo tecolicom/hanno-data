@@ -1,0 +1,35 @@
+uid: "cci-event-2922-e836ab@hanno.city.tecoli.com"
+summary: "💼 令和８年分確定申告相談会の開催及び提出受付のご案内"
+location: "飯能商工会議所"
+url: "https://www.hanno-cci.or.jp/xo_event/xo_event-2922/"
+dtstart: "2026-12-28"
+dtend: "2026-12-28"
+description: |-
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  令和８年分確定申告相談会
+  
+  飯能商工会議所と飯能青色申告会の共同開催。税理士による所得税（青色申告）・消費税の確定申告相談及び提出受付。対象は同商工会議所または同青色申告会の会員事業所。
+  
+  開催日程：
+  ・2月9日（火）9:30～12:00・13:30～16:00（飯能商工会議所・税務署相談あり）
+  ・2月17日（水）13:30～16:00（原市場地区行政センター）
+  ・2月18日（木）13:30～16:00（吾野地区行政センター）
+  ・2月25日（木）13:30～16:00（精明地区行政センター）
+  ・2月26日（金）13:00～16:00（飯能商工会議所・税務署相談あり）
+  
+  受付時間は各会場の開始の15～45分前から。消費税申告がある場合は課税取引金額計算書を持参。電子申告利用者はUSBメモリ持参推奨。マイナンバーカード・スマートフォンでのe-Tax利用も可能。詳細・問い合わせは飯能青色申告会事務局まで。
+  
+  https://www.hanno-cci.or.jp/xo_event/xo_event-2922/
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: hanno-cci-event
+  id: "2922"
+  url: "https://www.hanno-cci.or.jp/xo_event/xo_event-2922/"
+  category: "経営支援"
+  summary_method: "llm-haiku-4-5"
+  content_hash: "sha256-e836ab741648f7df"

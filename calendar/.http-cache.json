@@ -886,20 +886,24 @@
     "last_modified": "Wed, 23 Dec 2026 02:45:46 GMT"
   },
   "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14738.html": {
-    "etag": "\"6b2b3f26-be83\"",
-    "last_modified": "Wed, 23 Dec 2026 03:25:26 GMT"
+    "etag": "\"6b321510-be83\"",
+    "last_modified": "Mon, 28 Dec 2026 07:51:44 GMT"
   },
   "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14740.html": {
-    "etag": "\"6b2b3f26-bfde\"",
-    "last_modified": "Wed, 23 Dec 2026 03:25:26 GMT"
+    "etag": "\"6b321511-bfde\"",
+    "last_modified": "Mon, 28 Dec 2026 07:51:45 GMT"
   },
   "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14750.html": {
-    "etag": "\"6b2b3f27-bb58\"",
-    "last_modified": "Wed, 23 Dec 2026 03:25:27 GMT"
+    "etag": "\"6b321511-bb58\"",
+    "last_modified": "Mon, 28 Dec 2026 07:51:45 GMT"
+  },
+  "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14820.html": {
+    "etag": "\"6b32182c-be1d\"",
+    "last_modified": "Mon, 28 Dec 2026 08:05:00 GMT"
   },
   "https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/index.html": {
-    "etag": "\"6b2b35da-b990\"",
-    "last_modified": "Wed, 23 Dec 2026 02:45:46 GMT"
+    "etag": "\"6b32183c-badd\"",
+    "last_modified": "Mon, 28 Dec 2026 08:05:16 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/gikaisomuka/giji/kaigijoho/395.html": {
     "etag": "\"6b2b3a16-e59c\"",
@@ -1389,6 +1393,10 @@
     "etag": "\"6b2cc0ca-d07c\"",
     "last_modified": "Thu, 24 Dec 2026 06:50:50 GMT"
   },
+  "https://www.city.hanno.lg.jp/soshikikarasagasu/senkyokanriiinkai/kengisen/14812.html": {
+    "etag": "\"6b321fef-bc47\"",
+    "last_modified": "Mon, 28 Dec 2026 08:38:07 GMT"
+  },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/gyoseicenterkanrika/fujimichikugyoseicenter_kominkan/13584.html": {
     "etag": "\"6a79943b-bfd9\"",
     "last_modified": "Mon, 10 Aug 2026 09:04:59 GMT"
@@ -1570,8 +1578,8 @@
     "last_modified": "Wed, 23 Dec 2026 03:29:22 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13006.html": {
-    "etag": "\"6b2b397c-dac8\"",
-    "last_modified": "Wed, 23 Dec 2026 03:01:16 GMT"
+    "etag": "\"6b320bf8-dc91\"",
+    "last_modified": "Mon, 28 Dec 2026 07:12:56 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13166.html": {
     "etag": "\"6b2b3983-bbf1\"",
@@ -1778,8 +1786,8 @@
     "last_modified": "Tue, 18 Aug 2026 07:35:38 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/ijikanrika/kouen/12776.html": {
-    "etag": "\"6b2e2d43-c3a1\"",
-    "last_modified": "Fri, 25 Dec 2026 08:45:55 GMT"
+    "etag": "\"6b31be7b-c32f\"",
+    "last_modified": "Mon, 28 Dec 2026 01:42:19 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/ijikanrika/kouen/14269.html": {
     "etag": "\"6b2b3d0a-bc61\"",
@@ -1828,6 +1836,10 @@
   "https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/toshikeikakuka/kotsuseisaku/13855.html": {
     "etag": "\"6a557abf-c773\"",
     "last_modified": "Mon, 13 Jul 2026 23:54:39 GMT"
+  },
+  "https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/toshikeikakuka/koutuseisaku/14757.html": {
+    "etag": "\"6b31bcf7-c7a7\"",
+    "last_modified": "Mon, 28 Dec 2026 01:35:51 GMT"
   },
   "https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/toshikeikakuka/koutuseisaku/odekake/13101.html": {
     "etag": "\"6b2b3ede-c015\"",

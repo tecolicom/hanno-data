@@ -1,0 +1,40 @@
+uid: "oshirase-14812-a9ab4d@hanno.city.tecoli.com"
+summary: "ℹ️ 立候補予定者の皆さまへ"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/senkyokanriiinkai/kengisen/14812.html"
+dtstart: "2026-12-29"
+dtend: "2026-12-29"
+description: |-
+  🆕 新着掲載 (公開日: 2026-12-28)
+  
+  ## 立候補予定者説明会
+  
+  説明会の開催方法が変わります
+  
+  インターネットによるオンデマンド形式で開催します。
+  
+  (会場での説明会は実施しません)
+  
+  日時  令和9年2月9日(火曜日)   午後1時から
+  
+  参加方法「埼玉県電子申請・届出サービス」により参加登録をお願いします。
+  
+  【令和9年1月13日（水曜日）開始】
+  
+  詳しくは埼玉県庁HPを参照下さい。
+  
+  埼玉県庁HP 統一地方選挙のお知らせ
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/senkyokanriiinkai/kengisen/14812.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "14812"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/senkyokanriiinkai/kengisen/14812.html"
+  fetched_at: "2026-12-29T01:25:51.303831Z"
+  content_hash: "sha256-a9ab4da4878af6bb"
+  summary_method: "full"
+  publish_date: "2026-12-28"

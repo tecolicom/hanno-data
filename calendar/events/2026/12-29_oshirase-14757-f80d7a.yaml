@@ -1,0 +1,26 @@
+uid: "oshirase-14757-f80d7a@hanno.city.tecoli.com"
+summary: "ℹ️ 経験ゼロでもバス運転士になれる！～「埼玉県バス会社合同就職説明会」の開催～"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/toshikeikakuka/koutuseisaku/14757.html"
+dtstart: "2026-12-29"
+dtend: "2026-12-29"
+description: |-
+  🆕 新着掲載 (公開日: 2026-12-18)
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  令和9年2月6日(土曜日)11時00分から16時00分、ソシオスクエア1階のホールA＋B(秩父鉄道「ソシオ流通センター駅」から徒歩8分)で「埼玉県バス会社バス乗務員募集会社説明会」が開催されます。埼玉県内外のバス会社13社が参加。バス業界未経験者歓迎で、普通免許で応募可能な会社や大型二種免許取得支援制度のある会社も多数出展します。求人広告では分からない仕事内容について人事担当者に直接相談できます。受付時間は10時45分から15時30分まで。埼玉県で働きたい方の参加をお待ちしています。お問い合わせは株式会社アイデムコーポレーション(電話03-5323-6711)。
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/toshikeikakuka/koutuseisaku/14757.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "14757"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/toshikeikakuka/koutuseisaku/14757.html"
+  fetched_at: "2026-12-29T01:26:10.469993Z"
+  content_hash: "sha256-f80d7a05fe354281"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-18"

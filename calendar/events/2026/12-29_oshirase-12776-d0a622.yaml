@@ -1,0 +1,64 @@
+uid: "oshirase-12776-d0a622@hanno.city.tecoli.com"
+summary: "ℹ️ 公園における年末年始の駐車場開閉状況"
+url: "https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/ijikanrika/kouen/12776.html"
+dtstart: "2026-12-29"
+dtend: "2026-12-29"
+description: |-
+  🔄 内容更新 (公開日: 2026-12-28 / 前回掲載: 2026-12-26)
+  主な変更: 中央公園の1月2日～3日の開閉状況が明確化されました。
+  
+  AI による要約 (正確な情報は元記事をご確認ください)
+  
+  年末年始の駐車場開閉状況は以下の通りです。
+  
+  【阿須運動公園】
+  ・正面（テニスコート側）：開放（8時から18時）
+  ・西側（河川敷上流）：12月28日から1月4日まで閉鎖、1月5日から通常通り
+  ・市民体育館前：12月28日から1月4日まで閉鎖、1月5日から通常通り
+  
+  【トーベ・ヤンソンあけぼの子どもの森公園】
+  12月28日から1月6日まで休園。公園への立ち入りはできません。
+  
+  【岩沢運動公園】
+  12月28日から1月4日まで閉鎖、1月5日から通常通り
+  
+  【中央公園】
+  ・12月29日、30日：閉鎖
+  ・12月31日：8時から翌日まで開放
+  ・1月1日：前日より開放し18時閉鎖
+  ・1月2日、3日：閉鎖
+  ・1月4日から：通常通り開放（8時から21時30分）
+  ※車両が残っていても閉門します
+  
+  【あさひ山展望公園】
+  12月28日18時から1月3日まで閉鎖
+  
+  【美杉台公園】
+  12月28日から1月4日まで閉鎖、1月5日から通常通り
+  
+  【龍崖山公園】
+  開放
+  
+  【永田台中央公園】
+  開放
+  
+  【名栗ふれあい公園】
+  開放
+  
+  注意：夜間（21時から5時）の公園利用、路上駐車はご遠慮ください。
+  
+  飯能市公式サイト 新着情報: https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/ijikanrika/kouen/12776.html
+
+render:
+  gcal:
+    mode: single-allday
+
+source:
+  type: city-hanno-oshirase
+  id: "12776"
+  url: "https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/ijikanrika/kouen/12776.html"
+  fetched_at: "2026-12-29T01:25:56.215689Z"
+  content_hash: "sha256-d0a622da5f510f41"
+  summary_method: "llm-haiku-4-5"
+  publish_date: "2026-12-28"
+  supersedes: "oshirase-12776-d797b7@hanno.city.tecoli.com"
