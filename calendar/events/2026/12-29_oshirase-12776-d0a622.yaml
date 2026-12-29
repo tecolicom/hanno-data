@@ -62,3 +62,55 @@ source:
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-28"
   supersedes: "oshirase-12776-d797b7@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Parking lot closure status at Hanno parks during year-end and New Year holidays"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content updated (Published: December 28, 2026 / Previously posted: December 26, 2026)
+      Main change: Chuo Park's opening/closing status for January 2–3 has been clarified.
+      
+      Parking lot status during the year-end and New Year holiday period is as follows.
+      
+      【Asu Sports Park】
+      • Front (tennis court side): Open (8 AM to 6 PM)
+      • West side (riverside upstream): Closed December 28 to January 4; normal hours from January 5
+      • Civic Sports Hall entrance: Closed December 28 to January 4; normal hours from January 5
+      
+      【Tove Jansson Akebono Children's Forest Park】
+      Closed December 28 to January 6. No park entry allowed.
+      
+      【Iwasawa Sports Park】
+      Closed December 28 to January 4; normal hours from January 5
+      
+      【Chuo Park】
+      • December 29–30: Closed
+      • December 31: Open 8 AM through the following day
+      • January 1: Open from previous day, closes 6 PM
+      • January 2–3: Closed
+      • From January 4: Normal hours (8 AM to 9:30 PM)
+      ※ Gates will close even if vehicles remain in the lot
+      
+      【Asahiyama Observation Park】
+      Closed from 6 PM December 28 through January 3
+      
+      【Misugi-dai Park】
+      Closed December 28 to January 4; normal hours from January 5
+      
+      【Ryūgai-zan Park】
+      Open
+      
+      【Nagata-dai Chuo Park】
+      Open
+      
+      【Nagurie Fureai Park】
+      Open
+      
+      Note: Please refrain from using parks and parking on roads during nighttime hours (9 PM to 5 AM).
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/ijikanrika/kouen/12776.html
+    translation_hash: "sha256-4ed860b79b56c88a"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-29T01:27:32.337627Z"
+    format_version: 3

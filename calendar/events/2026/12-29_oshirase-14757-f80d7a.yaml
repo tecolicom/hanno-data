@@ -24,3 +24,18 @@ source:
   content_hash: "sha256-f80d7a05fe354281"
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-18"
+translations:
+  en:
+    summary: "ℹ️ Become a bus driver with zero experience! Saitama bus company job fair coming"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 New (Posted: December 18, 2026)
+      
+      On February 6, 2027 (Reiwa 9), from 11:00 a.m. to 4:00 p.m., the "Saitama Bus Company Bus Driver Recruitment Job Fair" will be held at Hall A + B on the 1st floor of Socio Square (8 minutes on foot from Chichibu Railway's Socio Distribution Center Station). Thirteen bus companies from within and outside Saitama Prefecture will participate. The event welcomes people with no bus industry experience. Many companies will be exhibiting, including those that accept applications with just an ordinary driver's license and those that offer large-vehicle license acquisition support programs. You can speak directly with human resources staff about job details that job ads don't cover. Reception is from 10:45 a.m. to 3:30 p.m. We look forward to seeing people interested in working in Saitama Prefecture. For inquiries, contact Aidem Corporation at 03-5323-6711.
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/tosikensetubu/toshikeikakuka/koutuseisaku/14757.html
+    translation_hash: "sha256-cd07987b09389a92"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-29T01:27:40.540725Z"
+    format_version: 3

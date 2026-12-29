@@ -33,3 +33,27 @@ source:
   category: "経営支援"
   summary_method: "llm-haiku-4-5"
   content_hash: "sha256-e836ab741648f7df"
+translations:
+  en:
+    summary: "💼 Information on 2026 Tax Filing Consultation and Submission Services"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      2026 Tax Filing Consultation Services
+      
+      Co-hosted by Hanno Chamber of Commerce and Industry and Hanno Blue Return Accounting Association. Certified tax accountants will provide consultation on income tax (blue return filing) and consumption tax filing, plus accept submissions. Available to members of the Chamber of Commerce or the Blue Return Accounting Association.
+      
+      Dates and Times:
+      • February 9 (Tuesday), 9:30 AM–12:00 PM and 1:30 PM–4:00 PM at Hanno Chamber of Commerce (tax office consultation available)
+      • February 17 (Wednesday), 1:30 PM–4:00 PM at Haraichiba District Administrative Center
+      • February 18 (Thursday), 1:30 PM–4:00 PM at Agano District Administrative Center
+      • February 25 (Thursday), 1:30 PM–4:00 PM at Seimei District Administrative Center
+      • February 26 (Friday), 1:00 PM–4:00 PM at Hanno Chamber of Commerce (tax office consultation available)
+      
+      Check-in opens 15–45 minutes before each session starts. If filing a consumption tax return, bring your taxable transaction calculation sheet. If using e-filing, a USB drive is recommended. You can also use e-Tax via My Number Card or smartphone. For details and inquiries, contact the Hanno Blue Return Accounting Association office.
+      
+      Source (Japanese): https://www.hanno-cci.or.jp/xo_event/xo_event-2922/
+    translation_hash: "sha256-998d9290be4c5eaa"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-29T01:27:27.038084Z"
+    format_version: 3

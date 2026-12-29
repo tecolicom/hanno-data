@@ -38,3 +38,34 @@ source:
   content_hash: "sha256-a9ab4da4878af6bb"
   summary_method: "full"
   publish_date: "2026-12-28"
+translations:
+  en:
+    summary: "ℹ️ Notice for Prospective Candidates"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🆕 New (Published: December 28, 2026)
+      
+      Prospective Candidate Briefing Session
+      
+      The briefing session format has changed.
+      
+      It will be held as an on-demand online session.
+      
+      (There will be no in-person briefing session)
+      
+      Date and time: February 9, 2027 (Reiwa 9), Tuesday, 1:00 p.m.
+      
+      How to participate: Please register through the "Saitama Prefecture Electronic Application and Notification Service."
+      
+      【Registration opens January 13, 2027 (Wednesday)】
+      
+      For details, please refer to the Saitama Prefecture website.
+      
+      Saitama Prefecture website – Unified Local Elections Notice
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/senkyokanriiinkai/kengisen/14812.html
+    translation_hash: "sha256-8d32baadf6d1a8f9"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-29T01:27:42.887106Z"
+    format_version: 3

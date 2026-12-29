@@ -25,3 +25,22 @@ source:
   fetched_at: "2026-12-29T01:25:41.231452Z"
   content_hash: "sha256-c605c6d1294ac43c"
   publish_date: "2026-12-26"
+translations:
+  en:
+    summary: "📝 Mayor: Year-end special alert encouragement visit to Saitama Prefecture Fire Association Saitama West Branch (Reiwa 8)"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      📝 Mayor's blog update (Published: December 26, 2026)
+      
+      On Saturday, December 26, 2026 (Reiwa 8), I visited Hanno Fire Department Division 3, Unit 1 (Yamatecho) as part of the year-end special alert encouragement visit for the Saitama Prefecture Fire Association Saitama West Branch. I offered encouragement to all the firefighters.
+      
+      We ask for your continued vigilance to keep our residents safe and secure.
+      
+      Photo: https://www.city.hanno.lg.jp/material/images/group/79/reiwa8nendosaitamakensyouboukyoukaisaitamaseibushibusaimatsutokubetsukeikaigekireijyunshi.jpg
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/shiseijoho/shichoshitsu/shichoblog/shisei2026/shisei202612/14820.html
+    translation_hash: "sha256-aac652f9d72959b1"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-29T01:27:44.871358Z"
+    format_version: 3

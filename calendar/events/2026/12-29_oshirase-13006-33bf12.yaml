@@ -44,3 +44,37 @@ source:
   summary_method: "llm-haiku-4-5"
   publish_date: "2026-12-28"
   supersedes: "oshirase-13006-cad229@hanno.city.tecoli.com"
+translations:
+  en:
+    summary: "ℹ️ Online Hanno City Hall"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      🔄 Content Update (Published: December 28, 2026 / Previous: December 23, 2026)
+      Main Change: Special moving-out procedures via My Number Portal now being accepted through Hanno City Electronic Application and Notification Service.
+      
+      This page collects online procedures and convenient services available in Hanno City.
+      
+      【Online Procedures Available】
+      Through Hanno City's Electronic Application and Notification Service, you can handle certain municipal applications and notifications 24 hours, 365 days via the internet. You can search procedures by category or keyword.
+      
+      My Number Portal was under emergency maintenance (as of December 22, 2026 Reiwa 8) and inaccessible, but as of December 28, 2026, special moving-out procedures only began being accepted through the Electronic Application and Notification Service.
+      
+      The Public Facility Reservation System lets you make reservations for public facilities, enter lottery applications, and check availability.
+      
+      【Convenient Services】
+      • Convenience store document issuance with My Number Card (get resident certificates, etc. 24 hours on weekdays and weekends, except during maintenance)
+      • Hanno City GIS (Geographic Information System) to view urban planning maps, hazard maps, and more
+      • Hanno City Email Distribution Service for municipal information delivered by email
+      • Road Emergency Hotline (#9910) accepts reports of road damage 24 hours (LINE reports also accepted)
+      • Procedure Navigator guides you through necessary steps by situation (moving in, marriage, etc.)
+      • "Neko no Me Dot Com" to check Citizen Affairs counter congestion and call numbers
+      
+      【Usage Results】(April 1, 2025 to March 31, 2026)
+      Online procedures: 155 cases (previous year 135); Total online procedure volume: 86,643 cases (previous year 78,262)
+      
+      Source (Japanese): https://www.city.hanno.lg.jp/soshikikarasagasu/sogoseisakubu/johosystem/13006.html
+    translation_hash: "sha256-d0c8b1141d10af90"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-29T01:27:37.202597Z"
+    format_version: 3
