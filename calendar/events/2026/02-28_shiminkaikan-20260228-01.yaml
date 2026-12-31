@@ -21,3 +21,17 @@ source:
   url: "https://www.city.hanno.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminkaikan/5889.html"
   fetched_at: "2026-12-31T23:02:57.053855Z"
   content_hash: "sha256-223f299359c33c79"
+translations:
+  en:
+    summary: "Professor Hideto Takahashi Saitama Medical University Retirement Memorial Concert"
+    description: |-
+      Automated translation (refer to source for accuracy)
+      
+      Venue: Hanno Civic Hall
+      
+      Location: Main Hall
+      Organizer: Natsumi Matsuo
+    translation_hash: "sha256-f61b86e9b0b0ace7"
+    model: "claude-haiku-4-5"
+    translated_at: "2026-12-31T23:04:44.566869Z"
+    format_version: 3
